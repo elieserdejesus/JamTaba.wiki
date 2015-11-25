@@ -231,7 +231,7 @@ If you type the chords separated by ‘|’ (or space) in the chat window or som
 
 Transposing the whole progression is also possible. Just use the ‘#’ and ‘b’ buttons and press the chat icon to post for others to see or use in the chat.
 
-Experimentation with combinations of chords and sepatarators can have interesting results.
+Experimentation with combinations of chords and sepatarators can be very interesting as shown below.
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/11402877/bfcb9334-9378-11e5-9331-77798e0a4fb2.png)
 
