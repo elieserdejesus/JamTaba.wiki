@@ -233,7 +233,7 @@ Transposing the whole progression is also possible. Just use the ‘#’ and ‘
 
 Experimentation with combinations of chords and sepatarators can have interesting results.
 
-- ![]()
+- ![](https://cloud.githubusercontent.com/assets/15310433/11402877/bfcb9334-9378-11e5-9331-77798e0a4fb2.png)
 
 ***
 - ![](https://cloud.githubusercontent.com/assets/15310433/11012170/32d257b8-84cf-11e5-99ea-f98d71d1285b.jpg)
