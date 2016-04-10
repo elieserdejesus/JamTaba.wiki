@@ -1,3 +1,5 @@
+Welcome to the Jamtaba Wiki. Here you'll find useful information to understand more what's Jamtaba about.
+
 ##What does **JamTaba** mean?
 
 JamTaba development was started in Brazil by Elieser A. de Jesus and ...
