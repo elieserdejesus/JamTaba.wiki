@@ -11,3 +11,8 @@ Transposing the whole progression is also possible. Just use the ‘#’ and ‘
 Experimentation with combinations of chords and sepatarators can be very interesting as shown below.
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/11402877/bfcb9334-9378-11e5-9331-77798e0a4fb2.png)
+
+***
+[PREVIOUS: The Chat Window] (https://github.com/jonjamcam/JamTaba/wiki/The-Chat-Window).
+
+[NEXT: View Modes] (https://github.com/jonjamcam/JamTaba/wiki/View-Modes).
