@@ -14,3 +14,8 @@ Once you click the ENTER button Jamtaba will ask you to type a Name or Alias for
 This will take to inside the room where you can start playing immediately.
 
 But before we explain what’s inside a Server, let’s check out another way to join a room. The PRIVATE SERVER.
+
+***
+[PREVIOUS: Recording your Jams in multitracks] (https://github.com/jonjamcam/JamTaba/wiki/Recording-your-Jams-in-multitracks).
+
+[NEXT: Joining a Private Server] (https://github.com/jonjamcam/JamTaba/wiki/Joining-a-Private-Server).
