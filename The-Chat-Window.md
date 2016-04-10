@@ -3,3 +3,8 @@ Jamtaba comes with a very intuitive and useful Chat interface. It is mostly used
 The Translation language can be changed too (see the “Tweaks” Page). Here’s what it looks like.
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/11015265/a9ce7d94-8536-11e5-9649-20b50b808c7b.jpg)
+
+***
+[PREVIOUS: Other Musicians Controls] (https://github.com/jonjamcam/JamTaba/wiki/Other-Musicians-Controls).
+
+[NEXT: Show Chords during a Jam] (https://github.com/jonjamcam/JamTaba/wiki/Show-Chords-during-a-Jam).
