@@ -1,6 +1,6 @@
 Jamtaba is currently available as Standalone for Windows (32/64 bits), VST plugin (Windows only) and Mac OSX 10.7+ (64bits only), so in order to install it, you must choose one.
 
-Download from [Jamtaba web Site](www.jamtaba.com) the correct version for your system and run the installer in your system.
+Download from the [Jamtaba web Site](http://www.jamtaba.com) the correct version for your system and run the installer in your system.
 
 ![](https://cloud.githubusercontent.com/assets/15310433/10999743/830ddd7c-847c-11e5-81f2-cec30c7fa715.jpg)
 
