@@ -1,15 +1,4 @@
-![output_xpo8v6](https://cloud.githubusercontent.com/assets/1283808/11020478/4ddda290-8620-11e5-8b6e-b77841268bb9.gif)
-
-
-# Welcome to the JamTaba wiki!
-
-
-***
-
-
-##What means **JamTaba**?
-
-####Quick history :####
+##What does **JamTaba** mean?
 
 JamTaba development was started in Brazil by Elieser A. de Jesus and ...
 the first Brazil inhabitants were Indians. 
@@ -29,10 +18,8 @@ and thus you entered in a ... ?
 **JamTaba** !
 
 As simple as that !
-***
-##USER GUIDE :
-![](https://cloud.githubusercontent.com/assets/1283808/10865530/6a6c96c2-800e-11e5-8b02-f241209d8d02.png)
 
+***
 [[**** Updated 2.0.14 User's Guide ****|Updated-Jamtaba-User's-Guide]].
 
 [[**** Old 2.0.6 Manual ****|Jamtaba's user guide]]  
