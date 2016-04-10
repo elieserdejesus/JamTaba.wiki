@@ -24,4 +24,4 @@ If you install more plugins you’ll need to add the path to the list using the 
 
 ![](https://cloud.githubusercontent.com/assets/15310433/11000062/51f889f6-847e-11e5-9703-4530438333c2.jpg)
 
-To access the VST menu you can use the F3 key instead (standalone only).
+To access the VST menu you can use the **F7** key instead (standalone only).
