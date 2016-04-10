@@ -7,7 +7,7 @@ JAMTABA is a software that allows anyone with a computer and an internet connect
 This user guide is meant to help you to configure Jamtaba and use it " as you want to " .
 Jamtaba is highly configurable , so let's start by having a look to the different parts that you will be able to configure or tweak .
 
-Installation
+[Installation] (https://github.com/jonjamcam/JamTaba/wiki/Installation)
 The Main Page (Overview)
 Setting up Jamtaba
 The Control Section
