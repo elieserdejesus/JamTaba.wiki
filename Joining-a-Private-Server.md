@@ -9,3 +9,8 @@ Now type the URL of the server and the port of your private Server. Also if you 
 Once you click OK Jamtaba opens the Server Window and you’re ready to play.
  
 Now it’s time to learn the basics in the Jam Room. Let’s have a quick look!
+
+***
+[PREVIOUS: Joining a Public Server] (https://github.com/jonjamcam/JamTaba/wiki/Joining-a-Public-Server).
+
+[Inside the Server in Detail] (https://github.com/jonjamcam/JamTaba/wiki/Inside-the-Server-in-Detail).
