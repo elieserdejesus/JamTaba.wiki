@@ -18,4 +18,9 @@ Now it’s time to configure your MIDI devices. Connect all your equipment and t
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/11000182/f1f3b73c-847e-11e5-8bd5-7249d0c56b22.jpg)
 
-This concludes the configuration of Jamtaba. Now it’s time to learn what’s in [the Control Section] (https://github.com/jonjamcam/JamTaba/wiki/The-Control-Section).
+This concludes the configuration of Jamtaba. Now it’s time to learn what’s in the control section.
+
+***
+[PREVIOUS: The Main Page (Overview)] (https://github.com/jonjamcam/JamTaba/wiki/The-Main-Page-(Overview)).
+
+ [NEXT: The Control Section] (https://github.com/jonjamcam/JamTaba/wiki/The-Control-Section).
