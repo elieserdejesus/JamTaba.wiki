@@ -33,7 +33,9 @@ As simple as that !
 ##USER GUIDE :
 ![](https://cloud.githubusercontent.com/assets/1283808/10865530/6a6c96c2-800e-11e5-8b02-f241209d8d02.png)
 
-[[**** READ ME ! ****|Jamtaba's user guide]]    
+[[**** Updated 2.0.14 User's Guide ****|Updated-Jamtaba-User's-Guide]]
+[[**** Old 2.0.6 Manual ****|Jamtaba's user guide]]  
+   
 ***
 ##FAQ : 
 + :bomb: **Minimum system requirements ?**
