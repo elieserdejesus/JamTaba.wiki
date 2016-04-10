@@ -7,5 +7,6 @@ In this section you will learn how to use all the powerful functions that Jamtab
 This are all the tools Jamtaba has to shape your sound. You can add Compressors, gates, effects and anything you want as much as your system can  handle. Remember, the more plugins you use the more CPU and MEMORY you will need, so keep some resources free for the actual jaming experience.
 
 ***
-[PREVIOUS: Setting up Jamtaba] (https://github.com/jonjamcam/JamTaba/wiki/Setting-up-Jamtaba)
+[PREVIOUS: Setting up Jamtaba] (https://github.com/jonjamcam/JamTaba/wiki/Setting-up-Jamtaba).
+
 [NEXT: Additional Channels and Subchannels] (https://github.com/jonjamcam/JamTaba/wiki/Additional-Channels-and-Subchannels).
