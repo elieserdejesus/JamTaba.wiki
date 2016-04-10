@@ -6,3 +6,8 @@ Most of the musicians that use the computer to work with audio (sound designers,
 The VST version of Jamtaba has the same functionality as the Standalone, except for the routing and VST plugins that are handled by the Host.
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/11016224/42e22f54-8559-11e5-8c2b-487a1c62cb4f.jpg)
+
+***
+[PREVIOUS: The Language Menu] (https://github.com/jonjamcam/JamTaba/wiki/The-Language-Menu).
+
+[NEXT: The Ninjam and Help Menus] (https://github.com/jonjamcam/JamTaba/wiki/The-Ninjam-and-Help-Menus).
