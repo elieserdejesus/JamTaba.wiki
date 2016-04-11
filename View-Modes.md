@@ -19,6 +19,6 @@ This will shrink the Jamtaba Window to a minimum without loosing important infor
 Use this mode when you need Jamtaba to only be shown in the screen. It will use the whole screen and you can combine it with any of the two modes above in order to get the best fit for your particular needs.
 
 ***
-[PREVIOUS: Show Chords during a Jam] (https://github.com/jonjamcam/JamTaba/wiki/Show-Chords-during-a-Jam).
+[PREVIOUS: The Language Menu] (https://github.com/jonjamcam/JamTaba/wiki/The-Language-Menu).
 
-[NEXT: The Language Menu] (https://github.com/jonjamcam/JamTaba/wiki/The-Language-Menu).
+[NEXT: The Ninjam and Help Menus] (https://github.com/jonjamcam/JamTaba/wiki/The-Ninjam-and-Help-Menus).
