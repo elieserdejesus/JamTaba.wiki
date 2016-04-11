@@ -15,6 +15,6 @@ Now it’s time to learn the basics of the Jam Room. Let’s have a quick look!
 
 * [[NEXT: Inside the Server in Detail|Inside-the-Server-in-Detail]].
 
-* [[Back to Jamtaba User's Guide Menu|Jamtaba-User's-Guide]].
+* [[Back to Jamtaba's user guide menu|Jamtaba's-user-guide]].
 
 * [[Back to Wiki|Home]].
