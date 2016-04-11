@@ -18,3 +18,29 @@ It's free !
 Vst and Au are different techs , we can't work on that actually .
 Hopefully there is some solutions that will allow you to use Jamtaba2 plugin version on mac : 
 http://www.synthtopia.com/content/2012/12/28/free-app-lets-you-run-windows-vsts-in-your-mac-daw/   
+
+***
+
+##How can i help ?
+If you want to contribute , please join Elieser , Jonjamcam or Ezee  .
+You can also submit ideas or report issues here : https://github.com/elieserdejesus/JamTaba/issues
+
+We have a temporary chat where we use to discuss , feel free to join us at :
+http://makeitezeeah.esy.es/jamtabachat/
+
+If you are a coder , feel free to look at our Doxygen doc : 
+http://makeitezeeah.esy.es/Jamtaba2/master/html/index.html
+
+Thanks and good jams ! 
+  
+![](https://cloud.githubusercontent.com/assets/1283808/10866255/c9875120-8026-11e5-8192-e91297f1de41.jpg)
+Jamtaba's Team
+
+***
+
+
+ *Okay , just a useful link about the markdown syntax we use here :* 
+https://guides.github.com/features/mastering-markdown/
+
+***
+* [[Back to Wiki|Home]].
