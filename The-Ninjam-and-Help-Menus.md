@@ -15,8 +15,10 @@ Here Click this option to see the current version of Jamtaba.
 - ![](https://cloud.githubusercontent.com/assets/15310433/14415511/503e46d2-ff76-11e5-9905-b6a76517c299.jpg)
 
 ***
-[PREVIOUS: View Modes] (https://github.com/jonjamcam/JamTaba/wiki/View-Modes)
+* [[PREVIOUS: View Modes|View-Modes]].
 
-[NEXT: Jamtaba VST Plugin] (https://github.com/jonjamcam/JamTaba/wiki/Jamtaba-VST-Plugin).
+* [[NEXT: Jamtaba VST Plugin|Jamtaba-VST-Plugin]].
 
-[Back to Jamtaba User's Guide Menu] (https://github.com/jonjamcam/JamTaba/wiki/Jamtaba-User's-Guide).
+* [[Back to Jamtaba User's Guide Menu|Jamtaba-User's-Guide]].
+
+* [[Back to Wiki|Home]].
