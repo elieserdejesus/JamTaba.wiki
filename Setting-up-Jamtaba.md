@@ -2,7 +2,7 @@ First go to the **Preferences** Menu. It is located in the upper left corner bel
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/14414139/1fe03b9c-ff64-11e5-9de2-f62227ab5c67.jpg)
 
-Now Jamtaba needs to know what Audio Device to use. You can use any USB and FIREWIRE interface on the market or your computer’s built in soundcard. Select the **Audio **option to continue (or press **F5** in standalone version).
+Now Jamtaba needs to know what Audio Device to use. You can use any USB and FIREWIRE interface on the market or your computer’s built in soundcard. Select the **Audio** option to continue (or press **F5** in standalone version).
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/14414158/84719eca-ff64-11e5-9d8c-c629fdc39045.jpg)
 
