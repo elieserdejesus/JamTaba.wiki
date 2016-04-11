@@ -23,6 +23,6 @@ Use this mode when you need Jamtaba to only be shown in the screen. It will use 
 
 * [[NEXT: The Ninjam and Help Menus|The-Ninjam-and-Help-Menus]].
 
-* [[Back to Jamtaba User's Guide Menu|Jamtaba-User's-Guide]].
+* [[Back to Jamtaba's user guide menu|Jamtaba's-user-guide]].
 
 * [[Back to Wiki|Home]].
