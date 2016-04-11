@@ -1,8 +1,6 @@
-Under construction...
+Welcome to the Jamtaba Experience User's Guide..
 
-Welcome to the Jamtaba Experience..
-
-JAMTABA is a software that allows anyone with a computer and an internet connection to play music online with others all around the world.
+Here you will find detailed information about all the powerful features that Jamtaba has. Click on any specific topic or you can start from the beginning to learn everything.
 
 * [Installation] (https://github.com/jonjamcam/JamTaba/wiki/Installation).
 * [The Main Page (Overview)] (https://github.com/jonjamcam/JamTaba/wiki/The-Main-Page-(Overview)).
