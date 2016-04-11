@@ -15,6 +15,12 @@ Menu or click **Load Preset** to use a previously stored file.
 
 If you need to use a clean track, just click **Reset Track Controls** and start from scratch.
 
+* _**The Midi Tools Button**_
+
+If you press this button you’ll find options to configure the split keyboard function of Jamtaba. This menu will allow you to use one Midi interface to control several midi tracks by selecting which range of keys will control a specific track.
+
+- ![](https://cloud.githubusercontent.com/assets/15310433/14416678/4bbf38ac-ff83-11e5-9cf2-e3600d087b24.jpg)
+
 ***
 [PREVIOUS: The Control Section] (https://github.com/jonjamcam/JamTaba/wiki/The-Control-Section).
 
