@@ -15,6 +15,6 @@ Here Click this option to see the current version of Jamtaba.
 - ![](https://cloud.githubusercontent.com/assets/15310433/14415511/503e46d2-ff76-11e5-9905-b6a76517c299.jpg)
 
 ***
-[PREVIOUS: The Language Menu] (https://github.com/jonjamcam/JamTaba/wiki/The-Language-Menu).
+[PREVIOUS: View Modes] (https://github.com/jonjamcam/JamTaba/wiki/View-Modes)
 
 [NEXT: Jamtaba VST Plugin] (https://github.com/jonjamcam/JamTaba/wiki/Jamtaba-VST-Plugin).
