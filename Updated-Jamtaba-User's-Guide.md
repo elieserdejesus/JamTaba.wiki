@@ -2,7 +2,7 @@ Under construction...
 
 Welcome to the Jamtaba Experience..
 
-JAMTABA is a software that allows anyone with a computer and an internet connection to play music online with other all around the world.
+JAMTABA is a software that allows anyone with a computer and an internet connection to play music online with others all around the world.
 
 * [Installation] (https://github.com/jonjamcam/JamTaba/wiki/Installation).
 * [The Main Page (Overview)] (https://github.com/jonjamcam/JamTaba/wiki/The-Main-Page-(Overview)).
@@ -22,5 +22,5 @@ JAMTABA is a software that allows anyone with a computer and an internet connect
 * [Local automute entering a Room] (https://github.com/jonjamcam/JamTaba/wiki/Local-automute-entering-a-Room)
 * [View Modes] (https://github.com/jonjamcam/JamTaba/wiki/View-Modes).
 * [The Language Menu] (https://github.com/jonjamcam/JamTaba/wiki/The-Language-Menu).
-* [Jamtaba VST Plugin] (https://github.com/jonjamcam/JamTaba/wiki/Jamtaba-VST-Plugin).
 * [The Ninjam and Help Menus] (https://github.com/jonjamcam/JamTaba/wiki/The-Ninjam-and-Help-Menus).
+* [Jamtaba VST Plugin] (https://github.com/jonjamcam/JamTaba/wiki/Jamtaba-VST-Plugin).
