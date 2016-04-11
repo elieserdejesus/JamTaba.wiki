@@ -20,7 +20,7 @@ and thus you entered in a ... ?
 As simple as that !
 
 ***
-* [NEXT: Installation] (https://github.com/jonjamcam/JamTaba/wiki/Installation).
+* [[NEXT: Installation|Installation]].
 
 * [[Back to Jamtaba User's Guide Menu|Jamtaba-User's-Guide]].
 
