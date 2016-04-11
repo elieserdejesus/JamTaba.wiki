@@ -3,11 +3,11 @@ What’s a Public Server?
 By now you should know that a _Server_ provides rooms where musicians enter to play music.
 Public Servers are provided for free for anyone to join by Generous People. They are very few and may be located all around the world. The most used are ninjamer.com and ninbot.com.
 
-Joining a Public Server is very easy. Just click the **ENTER** button of the Server you want to join in the Main Page. Each Server has a LISTEN and an ENTER button.
+Joining a Public Server is very easy. Just click the **ENTER** button of the Server you want to join in the Main Page. Each Server has a **LISTEN** and an **ENTER** button.
 
 If you’re not sure what kind of music is being played inside the Room then, before entering, press the **LISTEN** button to know if the jam suits your style and skill. You will be able to listen in real time.
 
-Once you click the ENTER button Jamtaba will ask you to type a name or alias for others to identify you. A suggestion matching your computer’s name will appear, but you can type any name you want up to 16 characters. 
+Once you click the **ENTER** button Jamtaba will ask you to type a name or alias for others to identify you. A suggestion matching your computer’s name will appear, but you can type any name you want up to 16 characters. 
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/14445560/4ec4b83c-0024-11e6-9125-83ee4b4828f5.jpg)
 
