@@ -2,7 +2,7 @@
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/11233376/aedf4ba2-8d9b-11e5-8ba9-b4306aea92d8.jpg)
 
-If you type the chords separated by ‘|’ (or space) in the chat window or someone else writes them down, Jamtaba will recognize this syntax and display a dialog box asking if you want to use the progression. Just click the box to load it.
+If you type the chords separated by ‘|’,‘!’,‘I’,‘l’(or space) in the chat window or someone else writes them down, Jamtaba will recognize this syntax and display a dialog box asking if you want to use the progression. Just click the box to load it.
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/11233388/d18e8672-8d9b-11e5-96d4-de625daa2ca3.jpg)
 
@@ -15,4 +15,4 @@ Experimentation with combinations of chords and sepatarators can be very interes
 ***
 [PREVIOUS: The Chat Window] (https://github.com/jonjamcam/JamTaba/wiki/The-Chat-Window).
 
-[NEXT: Local Automute entering a Room] (https://github.com/jonjamcam/JamTaba/wiki/Local-Automute-entering-a-Room).
+[NEXT: Local automute entering a Room] (https://github.com/jonjamcam/JamTaba/wiki/Local-automute-entering-a-Room).
