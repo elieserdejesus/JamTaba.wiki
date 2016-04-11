@@ -19,6 +19,6 @@ Here Click this option to see the current version of Jamtaba.
 
 * [[NEXT: Jamtaba VST Plugin|Jamtaba-VST-Plugin]].
 
-* [[Back to Jamtaba User's Guide Menu|Jamtaba-User's-Guide]].
+* [[Back to Jamtaba's user guide menu|Jamtaba's-user-guide]].
 
 * [[Back to Wiki|Home]].
