@@ -4,7 +4,7 @@ The Metronome is the most important element of the whole Jamming Experience. Her
 
 But before we continue it’s important for you to know how the jamming experience actually works, so you can understand what role the metronome plays and why it’s so critical.
 
-* **_Jamming in a Ninjam Room_**:
+* **_Jamming in a Ninjam Room:_**
 
 The best explanation of how this technology works is found in the ninjam website ( http://www.cockos.com/ninjam/ ). There we can read the following:
 
