@@ -18,7 +18,7 @@ Here you will find detailed information about all the powerful features that Jam
 * [The autotranslate chat function] (https://github.com/jonjamcam/JamTaba/wiki/The-autotranslate-chat-function)
 * [Showing Chord Progressions during a Jam] (https://github.com/jonjamcam/JamTaba/wiki/Showing-Chord-Progressions-during-a-Jam).
 * [Local automute entering a Room] (https://github.com/jonjamcam/JamTaba/wiki/Local-automute-entering-a-Room)
-* [Multiple languages] (https://github.com/jonjamcam/JamTaba/wiki/The-Language-Menu).
+* [Jam in your own language!] (https://github.com/jonjamcam/JamTaba/wiki/The-Language-Menu).
 * [View Modes] (https://github.com/jonjamcam/JamTaba/wiki/View-Modes).
 * [The Ninjam and Help Menus] (https://github.com/jonjamcam/JamTaba/wiki/The-Ninjam-and-Help-Menus).
 * [Jamtaba VST Plugin] (https://github.com/jonjamcam/JamTaba/wiki/Jamtaba-VST-Plugin).
