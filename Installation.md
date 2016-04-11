@@ -28,4 +28,7 @@ Use the Clear cache to delete all the plugins already detected. And if you have 
 
  To access the VST menu you can use the **F7** key instead (standalone only).
 
+***
+[PREVIOUS:Introduction] (https://github.com/jonjamcam/JamTaba/wiki/Introduction).
+
 [NEXT: The Main Page (Overview)] (https://github.com/jonjamcam/JamTaba/wiki/The-Main-Page-(Overview))
