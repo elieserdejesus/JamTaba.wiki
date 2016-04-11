@@ -7,4 +7,4 @@ The Translation language can be changed too (see the “Tweaks” Page). Here’
 ***
 [PREVIOUS: Other Musicians Controls] (https://github.com/jonjamcam/JamTaba/wiki/Other-Musicians-Controls).
 
-[NEXT: Showing Chord Progressions during a Jam] (https://github.com/jonjamcam/JamTaba/wiki/Showing-Chord-Progressions-during-a-Jam).
+[NEXT:The autotranslate chat function] (https://github.com/jonjamcam/JamTaba/wiki/The-autotranslate-chat-function).
