@@ -4,7 +4,7 @@ Here you will find more information about the ninjam community.
 
 The Help Menu
 
- Finally let’s adress the help menu. Here you will find useful information about other aspects of Jamtaba, such as history, who’s involved in the development, the Wiki page that has more updated information and an online version of this manual in case new improvements are included that can’t be explained here.  At the bottom of the menu there’s a link if you want to contribute with opinions and suggestions.
+ Finally let’s adress the help menu. Here you will find useful information about other aspects of Jamtaba, such as history, who’s involved in the development, the Wiki page that has more updated information and an online version of this manual in case new improvements are included that can’t be explained here.  At the bottom of the menu there’s a link if you want to contribute with opinions and suggestions. You can press **F1 **to access directly
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/14415507/49b81a36-ff76-11e5-841d-70b4c5508386.jpg)
 
