@@ -19,3 +19,5 @@ But before we explain what’s inside a Server, let’s check out another way to
 [PREVIOUS: Recording your Jams in multitracks] (https://github.com/jonjamcam/JamTaba/wiki/Recording-your-Jams-in-multitracks).
 
 [NEXT: Joining a Private Server] (https://github.com/jonjamcam/JamTaba/wiki/Joining-a-Private-Server).
+
+[Back to Jamtaba User's Guide Menu] (https://github.com/jonjamcam/JamTaba/wiki/Jamtaba-User's-Guide).
