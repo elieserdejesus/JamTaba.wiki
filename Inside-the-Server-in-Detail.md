@@ -10,3 +10,5 @@ Now let’s describe in detail what you will find inside the Jam Room.
 [PREVIOUS: Joining a Private Server] (https://github.com/jonjamcam/JamTaba/wiki/Joining-a-Private-Server).
 
 [NEXT: The Metronome use Explained] (https://github.com/jonjamcam/JamTaba/wiki/The-Metronome-use-Explained).
+
+[Back to Jamtaba User's Guide Menu] (https://github.com/jonjamcam/JamTaba/wiki/Jamtaba-User's-Guide).
