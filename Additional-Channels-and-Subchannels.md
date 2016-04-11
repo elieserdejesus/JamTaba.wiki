@@ -22,8 +22,10 @@ If you press this button you’ll find options to configure the split keyboard f
 - ![](https://cloud.githubusercontent.com/assets/15310433/14416678/4bbf38ac-ff83-11e5-9cf2-e3600d087b24.jpg)
 
 ***
-[PREVIOUS: The Control Section] (https://github.com/jonjamcam/JamTaba/wiki/The-Control-Section).
+* [[PREVIOUS: The Control Section|The-Control-Section]].
 
-[NEXT:Recording your Jams in multitracks] (https://github.com/jonjamcam/JamTaba/wiki/Recording-your-Jams-in-multitracks).
+* [[NEXT:Recording your Jams in multitracks|Recording-your-Jams-in-multitracks]].
 
-[Back to Jamtaba User's Guide Menu] (https://github.com/jonjamcam/JamTaba/wiki/Jamtaba-User's-Guide).
+* [[Back to Jamtaba User's Guide Menu|Jamtaba-User's-Guide]].
+
+* [[Back to Wiki|Home]].
