@@ -1,4 +1,4 @@
-First go to the PREFERENCES Menu. It is located in the upper left corner below the Jamtaba Icon.
+First go to the **Preferences** Menu. It is located in the upper left corner below the Jamtaba Icon.
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/14414139/1fe03b9c-ff64-11e5-9de2-f62227ab5c67.jpg)
 
