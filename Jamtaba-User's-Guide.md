@@ -2,6 +2,7 @@ Welcome to the Jamtaba Experience User's Guide..
 
 Here you will find detailed information about all the powerful features that Jamtaba has for you. Click on any specific topic or take the whole tour and start from the beginning. Happy reading!
 
+* [Introduction] (https://github.com/jonjamcam/JamTaba/wiki/Introduction).
 * [Installation] (https://github.com/jonjamcam/JamTaba/wiki/Installation).
 * [The Main Page (Overview)] (https://github.com/jonjamcam/JamTaba/wiki/The-Main-Page-(Overview)).
 * [Setting up Jamtaba] (https://github.com/jonjamcam/JamTaba/wiki/Setting-up-Jamtaba).
