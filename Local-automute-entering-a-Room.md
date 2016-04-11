@@ -9,8 +9,10 @@ To prevent sending unwanted sounds, Jamtaba handles this automatically and doesn
  It is possible to adjust how many intervals Jamtaba does this by going  to the preferences menu and selecting between 1-4 measures. = is disble and the default by installation is 2. At least 1 is reccom-mended.
 
 ***
-[PREVIOUS: Showing Chord Progressions during a Jam] (https://github.com/jonjamcam/JamTaba/wiki/Showing-Chord-Progressions-during-a-Jam).
+* [[PREVIOUS: Showing Chord Progressions during a Jam|Showing-Chord-Progressions-during-a-Jam]].
 
-[NEXT: The Language Menu] (https://github.com/jonjamcam/JamTaba/wiki/The-Language-Menu).
+* [[NEXT: The Language Menu|The-Language-Menu]].
 
-[Back to Jamtaba User's Guide Menu] (https://github.com/jonjamcam/JamTaba/wiki/Jamtaba-User's-Guide).
+* [[Back to Jamtaba User's Guide Menu|Jamtaba-User's-Guide]].
+
+* [[Back to Wiki|Home]].
