@@ -14,3 +14,5 @@ Next we will explain how to enter a room and start to jam with other people. Thi
 [PREVIOUS: Additional Channels and Subchannels] (https://github.com/jonjamcam/JamTaba/wiki/Additional-Channels-and-Subchannels).
 
 [NEXT: Joining a Public Server] (https://github.com/jonjamcam/JamTaba/wiki/Joining-a-Public-Server).
+
+[Back to Jamtaba User's Guide Menu] (https://github.com/jonjamcam/JamTaba/wiki/Jamtaba-User's-Guide).
