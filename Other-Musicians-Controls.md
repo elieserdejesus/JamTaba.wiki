@@ -8,3 +8,5 @@ This is useful because not everyone has the same perception of a â€œcorrect mixâ
 [PREVIOUS: Voting BPI/BPM] (https://github.com/jonjamcam/JamTaba/wiki/Voting-BPI-BPM).
 
 [NEXT: The Chat Window] (https://github.com/jonjamcam/JamTaba/wiki/The-Chat-Window).
+
+[Back to Jamtaba User's Guide Menu] (https://github.com/jonjamcam/JamTaba/wiki/Jamtaba-User's-Guide).
