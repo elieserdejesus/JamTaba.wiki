@@ -6,6 +6,15 @@ There’s an option for removing channels and sub channels too!
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/11006108/aba97e3e-84a0-11e5-9a9c-f7027f81b2bf.jpg)
 
+_**Input Channel Presets**_
+
+Presets are very useful when you want to keep your input channel’s configuration for later use. To do this, just click **Save Preset** and choose a name for the file and the location in your Hard Disk. To Load a Preset choose from the side
+Menu or click **Load Preset** to use a previously stored file.
+
+- ![](https://cloud.githubusercontent.com/assets/15310433/14414311/79e56466-ff67-11e5-8ab2-0956f5e72d80.jpg)
+
+If you need to use a clean track, just click **Reset Track Controls** and start from scratch.
+
 ***
 [PREVIOUS: The Control Section] (https://github.com/jonjamcam/JamTaba/wiki/The-Control-Section).
 
