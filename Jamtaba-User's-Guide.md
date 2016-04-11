@@ -3,23 +3,23 @@ Welcome to the Jamtaba Experience User's Guide..
 Here you will find detailed information about all the powerful features that Jamtaba has for you. Click on any specific topic or take the whole tour and start from the beginning. Happy reading!
 
 * [[Introduction|Introduction]].
-* [[Installation|Installation].
-* [[The Main Page (Overview)|The-Main-Page-(Overview)].
-* [[Setting up Jamtaba|Setting-up-Jamtaba].
-* [[The Control Section|The-Control-Section].
-* [[Additional Channels and Subchannels|Additional-Channels-and-Subchannels].
-* [[Recording your Jams in multitracks|Recording-your-Jams-in-multitracks].
-* [[Joining a Public Server|Joining-a-Public-Server].
-* [[Joining a Private Server|Joining-a-Private-Server].
-* [[Inside the Server in Detail|Inside-the-Server-in-Detail].
-* [[The Metronome use Explained|The-Metronome-use-Explained].
-* [[Voting BPI/BPM|Voting-BPI-BPM].
-* [[Other Musicians Controls|Other-Musicians-Controls].
-* [[The Chat Window|The-Chat-Window].
-* [[The autotranslate chat function|The-autotranslate-chat-function].
-* [[Showing Chord Progressions during a Jam|Showing-Chord-Progressions-during-a-Jam].
-* [[Local automute entering a Room|Local-automute-entering-a-Room].
-* [[Jam in your own language!|The-Language-Menu].
-* [[View Modes|View-Modes].
-* [[The Ninjam and Help Menus|The-Ninjam-and-Help-Menus].
-* [[Jamtaba VST Plugin|Jamtaba-VST-Plugin].
+* [[Installation|Installation]].
+* [[The Main Page (Overview)|The-Main-Page-(Overview)]].
+* [[Setting up Jamtaba|Setting-up-Jamtaba]].
+* [[The Control Section|The-Control-Section]].
+* [[Additional Channels and Subchannels|Additional-Channels-and-Subchannels]].
+* [[Recording your Jams in multitracks|Recording-your-Jams-in-multitracks]].
+* [[Joining a Public Server|Joining-a-Public-Server]].
+* [[Joining a Private Server|Joining-a-Private-Server]].
+* [[Inside the Server in Detail|Inside-the-Server-in-Detail]].
+* [[The Metronome use Explained|The-Metronome-use-Explained]].
+* [[Voting BPI/BPM|Voting-BPI-BPM]].
+* [[Other Musicians Controls|Other-Musicians-Controls]].
+* [[The Chat Window|The-Chat-Window]].
+* [[The autotranslate chat function|The-autotranslate-chat-function]].
+* [[Showing Chord Progressions during a Jam|Showing-Chord-Progressions-during-a-Jam]].
+* [[Local automute entering a Room|Local-automute-entering-a-Room]].
+* [[Jam in your own language!|The-Language-Menu]].
+* [[View Modes|View-Modes]].
+* [[The Ninjam and Help Menus|The-Ninjam-and-Help-Menus]].
+* [[Jamtaba VST Plugin|Jamtaba-VST-Plugin]].
