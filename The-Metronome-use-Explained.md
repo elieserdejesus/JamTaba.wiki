@@ -29,6 +29,6 @@ The important thing to remember is that every player HAS to follow the metronome
 
 * [[NEXT: Voting BPI/BPM|Voting-BPI-BPM]].
 
-* [[Back to Jamtaba User's Guide Menu|Jamtaba-User's-Guide]].
+* [[Back to Jamtaba's user guide menu|Jamtaba's-user-guide]].
 
 * [[Back to Wiki|Home]].
