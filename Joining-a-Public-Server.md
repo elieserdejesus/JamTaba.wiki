@@ -7,13 +7,15 @@ Joining a Public Server is very easy. Just click the **ENTER** button of the Ser
 
 If you’re not sure what kind of music is being played inside the Room then, before entering, press the **LISTEN** button to know if the jam suits your style and skill. You will be able to listen in real time.
 
-Once you click the ENTER button Jamtaba will ask you to type a Name or Alias for others to identify you. Choose one and click OK.
+Once you click the ENTER button Jamtaba will ask you to type a name or alias for others to identify you. A suggestion matching your computer’s name will appear, but you can type any name you want up to 16 characters. 
 
-- ![](https://cloud.githubusercontent.com/assets/15310433/10875660/e4a69c70-8113-11e5-9dc3-9d570b3dc8c2.jpg)
+- ![](https://cloud.githubusercontent.com/assets/15310433/14445560/4ec4b83c-0024-11e6-9125-83ee4b4828f5.jpg)
 
-This will take to inside the room where you can start playing immediately.
+ This must be done only once and the name you choose will be saved for later use. Another way to enter your user name is to type it directly in the user name’s box. This box can be used to change your user name when not connected to a server, but it will be locked if you try to change it during during a live session. 
 
-But before we explain what’s inside a Server, let’s check out another way to join a room. The PRIVATE SERVER.
+- ![](https://cloud.githubusercontent.com/assets/15310433/14445565/597512a4-0024-11e6-8ebf-f5eddf5b1145.jpg)
+
+Now before we explain what’s inside a Server, let’s check out another way to join a room. The **Private Server**.
 
 ***
 * [[PREVIOUS: Recording your Jams in multitracks|Recording-your-Jams-in-multitracks]].
