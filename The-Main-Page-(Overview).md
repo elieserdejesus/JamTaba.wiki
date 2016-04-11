@@ -7,3 +7,5 @@ In the image below, the green text box means you can click a button only and Red
 [PREVIOUS: Installation] (https://github.com/jonjamcam/JamTaba/wiki/Installation).
 
 [NEXT: Setting up Jamtaba] (https://github.com/jonjamcam/JamTaba/wiki/Setting-up-Jamtaba).
+
+[Back to Jamtaba User's Guide Menu] (https://github.com/jonjamcam/JamTaba/wiki/Jamtaba-User's-Guide).
