@@ -8,6 +8,8 @@ The VST version of Jamtaba has the same functionality as the Standalone, except 
 - ![](https://cloud.githubusercontent.com/assets/15310433/11016224/42e22f54-8559-11e5-8c2b-487a1c62cb4f.jpg)
 
 ***
-[PREVIOUS: The Ninjam and Help Menus] (https://github.com/jonjamcam/JamTaba/wiki/The-Ninjam-and-Help-Menus).
+* [[PREVIOUS: The Ninjam and Help Menus|The-Ninjam-and-Help-Menus]].
 
-[Back to Jamtaba User's Guide Menu] (https://github.com/jonjamcam/JamTaba/wiki/Jamtaba-User's-Guide).
+* [[Back to Jamtaba User's Guide Menu|Jamtaba-User's-Guide]].
+
+* [[Back to Wiki|Home]].
