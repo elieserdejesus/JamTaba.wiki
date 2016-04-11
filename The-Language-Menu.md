@@ -1,8 +1,10 @@
 under construction...
 
 ***
-[PREVIOUS: Local automute entering a Room] (https://github.com/jonjamcam/JamTaba/wiki/Local-automute-entering-a-Room).
+* [[PREVIOUS: Local automute entering a Room|Local-automute-entering-a-Room]].
 
-[NEXT: View Modes] (https://github.com/jonjamcam/JamTaba/wiki/View-Modes).
+* [[NEXT: View Modes|View-Modes]].
 
-[Back to Jamtaba User's Guide Menu] (https://github.com/jonjamcam/JamTaba/wiki/Jamtaba-User's-Guide).
+* [[Back to Jamtaba User's Guide Menu|Jamtaba-User's-Guide]].
+
+* [[Back to Wiki|Home]].
