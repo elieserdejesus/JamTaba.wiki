@@ -32,3 +32,5 @@ Use the Clear cache to delete all the plugins already detected. And if you have 
 [PREVIOUS:Introduction] (https://github.com/jonjamcam/JamTaba/wiki/Introduction).
 
 [NEXT: The Main Page (Overview)] (https://github.com/jonjamcam/JamTaba/wiki/The-Main-Page-(Overview))
+
+[Back to Jamtaba User's Guide Menu] (https://github.com/jonjamcam/JamTaba/wiki/Jamtaba-User's-Guide).
