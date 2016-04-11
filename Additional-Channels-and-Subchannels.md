@@ -11,7 +11,7 @@ _**Input Channel Presets**_
 Presets are very useful when you want to keep your input channel’s configuration for later use. To do this, just click **Save Preset** and choose a name for the file and the location in your Hard Disk. To Load a Preset choose from the side
 Menu or click **Load Preset** to use a previously stored file.
 
-- ![](https://cloud.githubusercontent.com/assets/15310433/14414311/79e56466-ff67-11e5-8ab2-0956f5e72d80.jpg)
+- ![](https://cloud.githubusercontent.com/assets/15310433/14414328/ba870ce0-ff67-11e5-800d-3593a87d5289.jpg)
 
 If you need to use a clean track, just click **Reset Track Controls** and start from scratch.
 
