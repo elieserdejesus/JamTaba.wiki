@@ -15,4 +15,4 @@ Experimentation with combinations of chords and sepatarators can be very interes
 ***
 [PREVIOUS: The Chat Window] (https://github.com/jonjamcam/JamTaba/wiki/The-Chat-Window).
 
-[NEXT: View Modes] (https://github.com/jonjamcam/JamTaba/wiki/View-Modes).
+[NEXT: Local Automute entering a Room] (https://github.com/jonjamcam/JamTaba/wiki/Local-Automute-entering-a-Room).
