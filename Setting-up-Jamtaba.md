@@ -6,7 +6,7 @@ Now Jamtaba needs to know what Audio Device to use. You can use any USB and FIRE
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/14414158/84719eca-ff64-11e5-9d8c-c629fdc39045.jpg)
 
-**Device**: This is your soundcard. Prefer ASIO drivers if possible. You can use ASIO4ALL if your souncard doesn’t have ASIO drivers.
+**Audio Device**: This is your soundcard. Prefer ASIO drivers if possible. You can use ASIO4ALL if your souncard doesn’t have ASIO drivers.
 
 **Inputs and outputs**: This is where you select which inputs and outputs you will be using. Jamtaba supports multichannel soundcards, so it will use as many as you have if you select them. 
 
@@ -14,9 +14,13 @@ Now Jamtaba needs to know what Audio Device to use. You can use any USB and FIRE
 
 **Buffer size**: Use the lowest value possible. If you hear dropouts and clicks, then try increasing one step at a time until the sound is clear. Smaller values use more CPU, but reduce the overall latency of the system. You can tweak this parameter along with the Sample Rate to achieve the best configuration possible for your system. Don’t be afraid to experiment!
 
-Now it’s time to configure your MIDI devices. Connect all your equipment and turn them on. Next step is to select the **MIDI** tab in the preferences Menu (or press **F6** in standalone version). Jamtaba will activate all the devices that appear in the list automatically, but you can uncheck anyone of them that you don’t want to use with Jamtaba.
+**ASIO panel**: Use this button to open your device's specific ASIO driver configuration window.
+
+Now it’s time to configure your MIDI devices. Connect all your equipment and turn them on. Next step is to select the **MIDI** tab in the preferences Menu (or press **F6** in standalone version). Jamtaba will activate all the devices that appear in the list automatically, but you can uncheck any of them that you don’t want to use with Jamtaba.
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/14414180/edf64684-ff64-11e5-965f-98013dfc1393.jpg)
+
+If you need to connect MIDI devices after you launched Jamtaba, just press F6 (open the MIDI Preferences) anytime and the new ones will be detected auomatically. Press Ok and they wil become available in your local track
 
 This concludes the configuration of Jamtaba. Now it’s time to learn what’s in the control section.
 
