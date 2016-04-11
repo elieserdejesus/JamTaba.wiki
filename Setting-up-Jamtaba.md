@@ -6,15 +6,15 @@ Now Jamtaba needs to know what Audio Device to use. You can use any USB and FIRE
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/14414158/84719eca-ff64-11e5-9d8c-c629fdc39045.jpg)
 
-**Audio Device**: This is your soundcard. Prefer ASIO drivers if possible. You can use ASIO4ALL if your souncard doesn’t have ASIO drivers.
+**Audio Device:** This is your soundcard. Prefer ASIO drivers if possible. You can use ASIO4ALL if your souncard doesn’t have ASIO drivers.
 
-**Inputs and outputs**: This is where you select which inputs and outputs you will be using. Jamtaba supports multichannel soundcards, so it will use as many as you have if you select them. 
+**Inputs and outputs:** This is where you select which inputs and outputs you will be using. Jamtaba supports multichannel soundcards, so it will use as many as you have if you select them. 
 
-**Sample Rate**: This depends on your hardware. Use at least 44100 HZ (CD quality). Your latency will be less with higher sample rates, but you will also need more CPU resources.
+**Sample Rate:** This depends on your hardware. Use at least 44100 HZ (CD quality). Your latency will be less with higher sample rates, but you will also need more CPU resources.
 
-**Buffer size**: Use the lowest value possible. If you hear dropouts and clicks, then try increasing one step at a time until the sound is clear. Smaller values use more CPU, but reduce the overall latency of the system. You can tweak this parameter along with the Sample Rate to achieve the best configuration possible for your system. Don’t be afraid to experiment!
+**Buffer size:** Use the lowest value possible. If you hear dropouts and clicks, then try increasing one step at a time until the sound is clear. Smaller values use more CPU, but reduce the overall latency of the system. You can tweak this parameter along with the Sample Rate to achieve the best configuration possible for your system. Don’t be afraid to experiment!
 
-**ASIO panel**: Use this button to open your device's specific ASIO driver configuration window.
+**ASIO panel:** Use this button to open your device's specific ASIO driver configuration window.
 
 Now it’s time to configure your MIDI devices. Connect all your equipment and turn them on. Next step is to select the **MIDI** tab in the preferences Menu (or press **F6** in standalone version). Jamtaba will activate all the devices that appear in the list automatically, but you can uncheck any of them that you don’t want to use with Jamtaba.
 
@@ -27,4 +27,4 @@ This concludes the configuration of Jamtaba. Now it’s time to learn what’s i
 ***
 [PREVIOUS: The Main Page (Overview)] (https://github.com/jonjamcam/JamTaba/wiki/The-Main-Page-(Overview)).
 
- [NEXT: The Control Section] (https://github.com/jonjamcam/JamTaba/wiki/The-Control-Section).
+[NEXT: The Control Section] (https://github.com/jonjamcam/JamTaba/wiki/The-Control-Section).
