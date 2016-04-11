@@ -10,3 +10,5 @@ These are all the tools Jamtaba has at the moment to shape your sound. You can a
 [PREVIOUS: Setting up Jamtaba] (https://github.com/jonjamcam/JamTaba/wiki/Setting-up-Jamtaba).
 
 [NEXT: Additional Channels and Subchannels] (https://github.com/jonjamcam/JamTaba/wiki/Additional-Channels-and-Subchannels).
+
+[Back to Jamtaba User's Guide Menu] (https://github.com/jonjamcam/JamTaba/wiki/Jamtaba-User's-Guide).
