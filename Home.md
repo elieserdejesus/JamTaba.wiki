@@ -2,3 +2,6 @@
 
 Here you'll find useful information to understand more what's Jamtaba about.
 
+* [[Jamtaba User's Guide|Jamtaba-User's-Guide]].
+
+
