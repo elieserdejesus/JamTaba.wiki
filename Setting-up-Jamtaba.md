@@ -28,3 +28,5 @@ This concludes the configuration of Jamtaba. Now it’s time to learn what’s i
 [PREVIOUS: The Main Page (Overview)] (https://github.com/jonjamcam/JamTaba/wiki/The-Main-Page-(Overview)).
 
 [NEXT: The Control Section] (https://github.com/jonjamcam/JamTaba/wiki/The-Control-Section).
+
+[Back to Jamtaba User's Guide Menu] (https://github.com/jonjamcam/JamTaba/wiki/Jamtaba-User's-Guide).
