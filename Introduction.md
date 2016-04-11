@@ -22,3 +22,5 @@ As simple as that !
 ***
 [NEXT: Installation] (https://github.com/jonjamcam/JamTaba/wiki/Installation).
 
+[Back to Jamtaba User's Guide Menu] (https://github.com/jonjamcam/JamTaba/wiki/Jamtaba-User's-Guide).
+
