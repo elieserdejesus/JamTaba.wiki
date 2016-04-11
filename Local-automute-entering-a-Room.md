@@ -11,4 +11,4 @@ To prevent sending unwanted sounds, Jamtaba handles this automatically and doesn
 ***
 [PREVIOUS: Showing Chord Progressions during a Jam] (https://github.com/jonjamcam/JamTaba/wiki/Showing-Chord-Progressions-during-a-Jam).
 
-[NEXT: View Modes] (https://github.com/jonjamcam/JamTaba/wiki/View-Modes).
+[NEXT: The Language Menu] (https://github.com/jonjamcam/JamTaba/wiki/The-Language-Menu).
