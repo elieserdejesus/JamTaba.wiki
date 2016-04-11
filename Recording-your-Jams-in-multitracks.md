@@ -11,8 +11,10 @@ If you need to use them you will need another program like Reaper that can read 
 Next we will explain how to enter a room and start to jam with other people. This is where the fun begins!
 
 ***
-[PREVIOUS: Additional Channels and Subchannels] (https://github.com/jonjamcam/JamTaba/wiki/Additional-Channels-and-Subchannels).
+* [[PREVIOUS: Additional Channels and Subchannels|Additional-Channels-and-Subchannels]].
 
-[NEXT: Joining a Public Server] (https://github.com/jonjamcam/JamTaba/wiki/Joining-a-Public-Server).
+* [[NEXT: Joining a Public Server|Joining-a-Public-Server]].
 
-[Back to Jamtaba User's Guide Menu] (https://github.com/jonjamcam/JamTaba/wiki/Jamtaba-User's-Guide).
+* [[Back to Jamtaba User's Guide Menu|Jamtaba-User's-Guide]].
+
+* [[Back to Wiki|Home]].
