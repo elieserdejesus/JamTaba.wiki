@@ -9,3 +9,5 @@ The VST version of Jamtaba has the same functionality as the Standalone, except 
 
 ***
 [PREVIOUS: The Ninjam and Help Menus] (https://github.com/jonjamcam/JamTaba/wiki/The-Ninjam-and-Help-Menus).
+
+[NEXT: Back to Jamtaba User's Guide] (https://github.com/jonjamcam/JamTaba/wiki/Jamtaba-User's-Guide)
