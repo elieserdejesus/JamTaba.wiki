@@ -24,10 +24,8 @@ and thus you entered in a ... ?
 As simple as that !
 
 ***
-[[**** Updated 2.0.14 User's Guide ****|Updated-Jamtaba-User's-Guide]].
+[[**** Jamtaba User's Guide ****|Updated-Jamtaba-User's-Guide]].
 
-[[**** Old 2.0.6 Manual ****|Jamtaba's user guide]]  
-   
 ***
 ##FAQ : 
 + :bomb: **Minimum system requirements ?**
