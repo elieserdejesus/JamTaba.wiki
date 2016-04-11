@@ -8,6 +8,6 @@ In the image below, the green text box means you can click a button only and Red
 
 * [[NEXT: Setting up Jamtaba|Setting-up-Jamtaba]].
 
-* [[Back to Jamtaba User's Guide Menu|Jamtaba-User's-Guide]].
+* [[Back to Jamtaba's user guide menu|Jamtaba's-user-guide]].
 
 * [[Back to Wiki|Home]].
