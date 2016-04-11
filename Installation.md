@@ -19,12 +19,12 @@ Once the installation is complete, close the installer and run the software.
 
 The first thing Jamtaba will do the first time is launched is scan for VST plugins in the folder you specified. If  you have many plugins this may take a while, but it is done only once.
 
-- ![](https://cloud.githubusercontent.com/assets/15310433/11000005/fe209152-847d-11e5-876e-7f5635445585.jpg)
+- ![](https://cloud.githubusercontent.com/assets/15310433/14414117/7dba9ede-ff63-11e5-8cf3-5003fb665334.jpg)
 
 If you install more plugins you’ll need to add the path to the list using the (+) button and scan again pressing Refresh. To remove a path press the (-) button in the left of every folder.
 Use the Clear cache to delete all the plugins already detected. And if you have any non-working plugins, just add them to the Black list. Remove from black list is also allowed.
 
-- ![](https://cloud.githubusercontent.com/assets/15310433/11000062/51f889f6-847e-11e5-9703-4530438333c2.jpg)
+- ![](https://cloud.githubusercontent.com/assets/15310433/14414116/729e0752-ff63-11e5-824f-1219a3f62751.jpg)
 
  To access the VST menu you can use the **F7** key instead (standalone only).
 
