@@ -8,3 +8,5 @@ The typical way to vote in the chat window is to use the following format : **!v
 [PREVIOUS: The Metronome use Explained] (https://github.com/jonjamcam/JamTaba/wiki/The-Metronome-use-Explained).
 
 [NEXT: Other Musicians Controls] (https://github.com/jonjamcam/JamTaba/wiki/Other-Musicians-Controls).
+
+[Back to Jamtaba User's Guide Menu] (https://github.com/jonjamcam/JamTaba/wiki/Jamtaba-User's-Guide).
