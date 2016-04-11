@@ -5,8 +5,10 @@ The Translation language can be changed too (see the “Tweaks” Page). Here’
 - ![](https://cloud.githubusercontent.com/assets/15310433/11015265/a9ce7d94-8536-11e5-9649-20b50b808c7b.jpg)
 
 ***
-[PREVIOUS: Other Musicians Controls] (https://github.com/jonjamcam/JamTaba/wiki/Other-Musicians-Controls).
+* [[PREVIOUS: Other Musicians Controls|Other-Musicians-Controls]].
 
-[NEXT:The autotranslate chat function] (https://github.com/jonjamcam/JamTaba/wiki/The-autotranslate-chat-function).
+* [[NEXT:The autotranslate chat function|The-autotranslate-chat-function]].
 
-[Back to Jamtaba User's Guide Menu] (https://github.com/jonjamcam/JamTaba/wiki/Jamtaba-User's-Guide).
+* [[Back to Jamtaba User's Guide Menu|Jamtaba-User's-Guide]].
+
+* [[Back to Wiki|Home]].
