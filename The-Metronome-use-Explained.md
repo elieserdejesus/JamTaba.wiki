@@ -25,8 +25,10 @@ The important thing to remember is that every player HAS to follow the metronome
 - ![](https://cloud.githubusercontent.com/assets/15310433/11018551/682ae5ea-85ad-11e5-83b8-8bfd0d76dd1a.jpg)
 
 ***
-[PREVIOUS: Inside the Server in Detail] (https://github.com/jonjamcam/JamTaba/wiki/Inside-the-Server-in-Detail).
+* [[PREVIOUS: Inside the Server in Detail|Inside-the-Server-in-Detail]].
 
-[NEXT: Voting BPI/BPM] (https://github.com/jonjamcam/JamTaba/wiki/Voting-BPI-BPM).
+* [[NEXT: Voting BPI/BPM|Voting-BPI-BPM]].
 
-[Back to Jamtaba User's Guide Menu] (https://github.com/jonjamcam/JamTaba/wiki/Jamtaba-User's-Guide).
+* [[Back to Jamtaba User's Guide Menu|Jamtaba-User's-Guide]].
+
+* [[Back to Wiki|Home]].
