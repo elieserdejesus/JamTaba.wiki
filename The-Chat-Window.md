@@ -7,4 +7,4 @@ The Translation language can be changed too (see the “Tweaks” Page). Here’
 ***
 [PREVIOUS: Other Musicians Controls] (https://github.com/jonjamcam/JamTaba/wiki/Other-Musicians-Controls).
 
-[NEXT: Show Chords during a Jam] (https://github.com/jonjamcam/JamTaba/wiki/Show-Chords-during-a-Jam).
+[NEXT: Show Chord Progressions during a Jam] (https://github.com/jonjamcam/JamTaba/wiki/Showing-Chord-Progressions-during-a-Jam).
