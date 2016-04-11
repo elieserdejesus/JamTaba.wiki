@@ -20,7 +20,7 @@ JAMTABA is a software that allows anyone with a computer and an internet connect
 * [The autotranslate chat function] (https://github.com/jonjamcam/JamTaba/wiki/The-autotranslate-chat-function)
 * [Showing Chord Progressions during a Jam] (https://github.com/jonjamcam/JamTaba/wiki/Showing-Chord-Progressions-during-a-Jam).
 * [Local automute entering a Room] (https://github.com/jonjamcam/JamTaba/wiki/Local-automute-entering-a-Room)
-* [View Modes] (https://github.com/jonjamcam/JamTaba/wiki/View-Modes).
 * [The Language Menu] (https://github.com/jonjamcam/JamTaba/wiki/The-Language-Menu).
+* [View Modes] (https://github.com/jonjamcam/JamTaba/wiki/View-Modes).
 * [The Ninjam and Help Menus] (https://github.com/jonjamcam/JamTaba/wiki/The-Ninjam-and-Help-Menus).
 * [Jamtaba VST Plugin] (https://github.com/jonjamcam/JamTaba/wiki/Jamtaba-VST-Plugin).
