@@ -13,6 +13,6 @@ Experimentation with combinations of chords and sepatarators can be very interes
 - ![](https://cloud.githubusercontent.com/assets/15310433/11402877/bfcb9334-9378-11e5-9331-77798e0a4fb2.png)
 
 ***
-[PREVIOUS: The Chat Window] (https://github.com/jonjamcam/JamTaba/wiki/The-Chat-Window).
+[PREVIOUS: The autotranslate chat function] (https://github.com/jonjamcam/JamTaba/wiki/The-autotranslate-chat-function).
 
 [NEXT: Local automute entering a Room] (https://github.com/jonjamcam/JamTaba/wiki/Local-automute-entering-a-Room).
