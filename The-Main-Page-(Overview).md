@@ -4,8 +4,10 @@ In the image below, the green text box means you can click a button only and Red
 - ![](https://cloud.githubusercontent.com/assets/15310433/14414091/ff56d8aa-ff62-11e5-9697-22a092b0aa05.jpg)
 
 ***
-[PREVIOUS: Installation] (https://github.com/jonjamcam/JamTaba/wiki/Installation).
+* [[PREVIOUS: Installation|Installation]].
 
-[NEXT: Setting up Jamtaba] (https://github.com/jonjamcam/JamTaba/wiki/Setting-up-Jamtaba).
+* [[NEXT: Setting up Jamtaba|Setting-up-Jamtaba]].
 
-[Back to Jamtaba User's Guide Menu] (https://github.com/jonjamcam/JamTaba/wiki/Jamtaba-User's-Guide).
+* [[Back to Jamtaba User's Guide Menu|Jamtaba-User's-Guide]].
+
+* [[Back to Wiki|Home]].
