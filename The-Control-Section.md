@@ -11,6 +11,6 @@ These are all the tools Jamtaba has at the moment to shape your sound. You can a
 
 * [[NEXT: Additional Channels and Subchannels|Additional-Channels-and-Subchannels]].
 
-* [[Back to Jamtaba User's Guide Menu|Jamtaba-User's-Guide]].
+* [[Back to Jamtaba's user guide menu|Jamtaba's-user-guide]].
 
 * [[Back to Wiki|Home]].
