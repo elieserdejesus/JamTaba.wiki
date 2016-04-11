@@ -2,7 +2,7 @@ Jamtaba has a very flexible user display with three different ways for you to ch
 
 * _**Full View Mode:**_
 
-- ![](https://cloud.githubusercontent.com/assets/15310433/11012180/737ee092-84cf-11e5-97d1-c535d9e4bdb1.jpg)
+- ![](https://cloud.githubusercontent.com/assets/15310433/14425345/dcf3fa7c-ffbc-11e5-8aae-b462938f7ea6.jpg)
 
 This is the default mode. The screen can be maximized or sized. so it can be used with other windows.
 
