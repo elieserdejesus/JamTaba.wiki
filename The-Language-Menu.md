@@ -1,6 +1,6 @@
 under construction...
 
 ***
-[PREVIOUS: View Modes] (https://github.com/jonjamcam/JamTaba/wiki/View-Modes).
+[PREVIOUS: Local automute entering a Room] (https://github.com/jonjamcam/JamTaba/wiki/Local-automute-entering-a-Room).
 
-[NEXT: The Ninjam and Help Menus] (https://github.com/jonjamcam/JamTaba/wiki/The-Ninjam-and-Help-Menus).
+[NEXT: View Modes] (https://github.com/jonjamcam/JamTaba/wiki/View-Modes).
