@@ -23,3 +23,6 @@ Here you will find detailed information about all the powerful features that Jam
 * [[View Modes|View-Modes]].
 * [[The Ninjam and Help Menus|The-Ninjam-and-Help-Menus]].
 * [[Jamtaba VST Plugin|Jamtaba-VST-Plugin]].
+
+***
+* [[Back to Wiki|Home]].
