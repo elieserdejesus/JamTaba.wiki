@@ -22,9 +22,7 @@ As simple as that !
 ***
 [NEXT: Installation] (https://github.com/jonjamcam/JamTaba/wiki/Installation).
 
-***
-
-*[[Back to Jamtaba User's Guide Menu|Jamtaba-User's-Guide]].
+* [[Back to Jamtaba User's Guide Menu|Jamtaba-User's-Guide]].
 
 * [[Back to Wiki|Home]].
 
