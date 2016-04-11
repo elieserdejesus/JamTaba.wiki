@@ -29,6 +29,6 @@ This concludes the configuration of Jamtaba. Now it’s time to learn what’s i
 
 * [[NEXT: The Control Section|The-Control-Section]].
 
-* [[Back to Jamtaba User's Guide Menu|Jamtaba-User's-Guide]].
+* [[Back to Jamtaba's user guide menu|Jamtaba's-user-guide]].
 
 * [[Back to Wiki|Home]].
