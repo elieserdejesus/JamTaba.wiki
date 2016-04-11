@@ -33,6 +33,6 @@ Use the Clear cache to delete all the plugins already detected. And if you have 
 
 * [[NEXT: The Main Page (Overview)|The-Main-Page-(Overview)]].
 
-* [[Back to Jamtaba User's Guide Menu|Jamtaba-User's-Guide]].
+* [[Back to Jamtaba's user guide menu|Jamtaba's-user-guide]].
 
 * [[Back to Wiki|Home]].
