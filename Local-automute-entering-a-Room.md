@@ -11,6 +11,6 @@
 
 * [[NEXT: The Language Menu|The-Language-Menu]].
 
-* [[Back to Jamtaba User's Guide Menu|Jamtaba-User's-Guide]].
+* [[Back to Jamtaba's user guide menu|Jamtaba's-user-guide]].
 
 * [[Back to Wiki|Home]].
