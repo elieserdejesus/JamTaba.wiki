@@ -13,7 +13,7 @@ Experimentation with combinations of chords and sepatarators can be very interes
 - ![](https://cloud.githubusercontent.com/assets/15310433/11402877/bfcb9334-9378-11e5-9331-77798e0a4fb2.png)
 
 ***
-* [[PREVIOUS: Showing Chord Progressions during a Jam|Showing-Chord-Progressions-during-a-Jam]].
+* [[PREVIOUS: The autotranslate chat function|The-autotranslate-chat-function]].
 
 * [[NEXT: Local automute entering a Room|Local-automute-entering-a-Room]].
 
