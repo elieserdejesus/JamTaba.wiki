@@ -17,7 +17,8 @@ JAMTABA is a software that allows anyone with a computer and an internet connect
 * [Voting BPI/BPM] (https://github.com/jonjamcam/JamTaba/wiki/Voting-BPI-BPM).
 * [Other Musicians Controls] (https://github.com/jonjamcam/JamTaba/wiki/Other-Musicians-Controls).
 * [The Chat Window] (https://github.com/jonjamcam/JamTaba/wiki/The-Chat-Window).
-* [Show Chords during a Jam] (https://github.com/jonjamcam/JamTaba/wiki/Show-Chords-during-a-Jam).
+* [Showing Chord Progressions during a Jam] (https://github.com/jonjamcam/JamTaba/wiki/Showing-Chord-Progressions-during-a-Jam).
+* [Local automute entering a Room] (https://github.com/jonjamcam/JamTaba/wiki/Local-automute-entering-a-Room)
 * [View Modes] (https://github.com/jonjamcam/JamTaba/wiki/View-Modes).
 * [The Language Menu] (https://github.com/jonjamcam/JamTaba/wiki/The-Language-Menu).
 * [Jamtaba VST Plugin] (https://github.com/jonjamcam/JamTaba/wiki/Jamtaba-VST-Plugin).
