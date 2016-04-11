@@ -18,3 +18,5 @@ Here Click this option to see the current version of Jamtaba.
 [PREVIOUS: View Modes] (https://github.com/jonjamcam/JamTaba/wiki/View-Modes)
 
 [NEXT: Jamtaba VST Plugin] (https://github.com/jonjamcam/JamTaba/wiki/Jamtaba-VST-Plugin).
+
+[Back to Jamtaba User's Guide Menu] (https://github.com/jonjamcam/JamTaba/wiki/Jamtaba-User's-Guide).
