@@ -8,7 +8,7 @@ The Help Menu
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/14415507/49b81a36-ff76-11e5-841d-70b4c5508386.jpg)
 
-* _**Current Version**_
+* _**Current Version:**_
 
 Here Click this option to see the current version of Jamtaba.
 
