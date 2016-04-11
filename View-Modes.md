@@ -22,3 +22,5 @@ Use this mode when you need Jamtaba to only be shown in the screen. It will use 
 [PREVIOUS: The Language Menu] (https://github.com/jonjamcam/JamTaba/wiki/The-Language-Menu).
 
 [NEXT: The Ninjam and Help Menus] (https://github.com/jonjamcam/JamTaba/wiki/The-Ninjam-and-Help-Menus).
+
+[Back to Jamtaba User's Guide Menu] (https://github.com/jonjamcam/JamTaba/wiki/Jamtaba-User's-Guide).
