@@ -19,8 +19,10 @@ This will shrink the Jamtaba Window to a minimum without loosing important infor
 Use this mode when you need Jamtaba to only be shown in the screen. It will use the whole screen and you can combine it with any of the two modes above in order to get the best fit for your particular needs.
 
 ***
-[PREVIOUS: The Language Menu] (https://github.com/jonjamcam/JamTaba/wiki/The-Language-Menu).
+* [[PREVIOUS: The Language Menu|The-Language-Menu]].
 
-[NEXT: The Ninjam and Help Menus] (https://github.com/jonjamcam/JamTaba/wiki/The-Ninjam-and-Help-Menus).
+* [[NEXT: The Ninjam and Help Menus|The-Ninjam-and-Help-Menus]].
 
-[Back to Jamtaba User's Guide Menu] (https://github.com/jonjamcam/JamTaba/wiki/Jamtaba-User's-Guide).
+* [[Back to Jamtaba User's Guide Menu|Jamtaba-User's-Guide]].
+
+* [[Back to Wiki|Home]].
