@@ -20,9 +20,6 @@ and thus you entered in a ... ?
 As simple as that !
 
 ***
-[[Jamtaba User's Guide|Jamtaba-User's-Guide]].
-
-***
 ##FAQ : 
 + :bomb: **Minimum system requirements ?**
 (From what we know now from users ) : 
