@@ -9,6 +9,6 @@ To prevent sending unwanted sounds, Jamtaba handles this automatically and doesn
  It is possible to adjust how many intervals Jamtaba does this by going  to the preferences menu and selecting between 1-4 measures. = is disble and the default by installation is 2. At least 1 is reccom-mended.
 
 ***
-[PREVIOUS: Local automute entering a Room] (https://github.com/jonjamcam/JamTaba/wiki/Local-automute-entering-a-Room)
+[PREVIOUS: Showing Chord Progressions during a Jam] (https://github.com/jonjamcam/JamTaba/wiki/Showing-Chord-Progressions-during-a-Jam).
 
 [NEXT: View Modes] (https://github.com/jonjamcam/JamTaba/wiki/View-Modes).
