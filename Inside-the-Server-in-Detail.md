@@ -11,6 +11,6 @@ Now let’s describe in detail what you will find inside the Jam Room.
 
 * [[NEXT: The Metronome use Explained|The-Metronome-use-Explained]].
 
-* [[Back to Jamtaba User's Guide Menu|Jamtaba-User's-Guide]].
+* [[Back to Jamtaba's user guide menu|Jamtaba's-user-guide]].
 
 * [[Back to Wiki|Home]].
