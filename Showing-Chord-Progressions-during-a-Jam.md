@@ -13,8 +13,10 @@ Experimentation with combinations of chords and sepatarators can be very interes
 - ![](https://cloud.githubusercontent.com/assets/15310433/11402877/bfcb9334-9378-11e5-9331-77798e0a4fb2.png)
 
 ***
-[PREVIOUS: Showing Chord Progressions during a Jam] (https://github.com/jonjamcam/JamTaba/wiki/Showing-Chord-Progressions-during-a-Jam).
+* [[PREVIOUS: Showing Chord Progressions during a Jam|Showing-Chord-Progressions-during-a-Jam]].
 
-[NEXT: Local automute entering a Room] (https://github.com/jonjamcam/JamTaba/wiki/Local-automute-entering-a-Room).
+* [[NEXT: Local automute entering a Room|Local-automute-entering-a-Room]].
 
-[Back to Jamtaba User's Guide Menu] (https://github.com/jonjamcam/JamTaba/wiki/Jamtaba-User's-Guide).
+* [[Back to Jamtaba User's Guide Menu|Jamtaba-User's-Guide]].
+
+* [[Back to Wiki|Home]].
