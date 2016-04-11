@@ -14,3 +14,5 @@ Now it’s time to learn the basics of the Jam Room. Let’s have a quick look!
 [PREVIOUS: Joining a Public Server] (https://github.com/jonjamcam/JamTaba/wiki/Joining-a-Public-Server).
 
 [NEXT: Inside the Server in Detail] (https://github.com/jonjamcam/JamTaba/wiki/Inside-the-Server-in-Detail).
+
+[Back to Jamtaba User's Guide Menu] (https://github.com/jonjamcam/JamTaba/wiki/Jamtaba-User's-Guide).
