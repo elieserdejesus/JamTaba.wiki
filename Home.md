@@ -24,7 +24,7 @@ and thus you entered in a ... ?
 As simple as that !
 
 ***
-[[**** Jamtaba User's Guide ****|Updated-Jamtaba-User's-Guide]].
+[[**** Jamtaba User's Guide ****|Jamtaba-User's-Guide]].
 
 ***
 ##FAQ : 
