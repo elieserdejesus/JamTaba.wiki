@@ -1,6 +1,6 @@
 The Metronome is the most important element of the whole Jamming Experience. Here’s the most common shape used as an example, but you can choose many others.
 
-- ![](https://cloud.githubusercontent.com/assets/15310433/11012069/9f59a4f6-84cd-11e5-8408-164d2b3ac588.jpg)
+- ![](https://cloud.githubusercontent.com/assets/15310433/14449255/7a3ffeb8-0047-11e6-9e17-4dab8617ea9d.jpg)
 
 But before we continue it’s important for you to know how the jamming experience actually works, so you can understand what role the metronome plays and why it’s so critical.
 
@@ -20,9 +20,9 @@ Jammin’ in a ninjam room is a unique experience, but is non real time playing 
 
 The important thing to remember is that every player HAS to follow the metronome in order to be in sync with the others. Following the BPM (beats per minute) and BPI (beats per interval) are extremely important too for Ninjam to sound real. Keep this in mind as we walk you through the detailed explanation of the controls Jamtaba has.
 
-- ![](https://cloud.githubusercontent.com/assets/15310433/11015532/26e5b3c4-8541-11e5-9a12-2530f29adb84.jpg)
+- ![](https://cloud.githubusercontent.com/assets/15310433/14449342/447b4ac0-0048-11e6-8195-f20e3f249854.jpg)
 
-- ![](https://cloud.githubusercontent.com/assets/15310433/11018551/682ae5ea-85ad-11e5-83b8-8bfd0d76dd1a.jpg)
+- ![](https://cloud.githubusercontent.com/assets/15310433/14449335/354d175e-0048-11e6-8b7a-e19d1394e077.jpg)
 
 ***
 * [[PREVIOUS: Inside the Server in Detail|Inside-the-Server-in-Detail]].
