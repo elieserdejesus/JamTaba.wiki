@@ -16,7 +16,6 @@ Here you will find detailed information about all the powerful features that Jam
 * [[Voting BPI/BPM|Voting-BPI-BPM]].
 * [[Other Musicians Controls|Other-Musicians-Controls]].
 * [[The Chat Window|The-Chat-Window]].
-* [[The autotranslate chat function|The-autotranslate-chat-function]].
 * [[Showing Chord Progressions during a Jam|Showing-Chord-Progressions-during-a-Jam]].
 * [[Local automute entering a Room|Local-automute-entering-a-Room]].
 * [[The Language Menu|The-Language-Menu]].
