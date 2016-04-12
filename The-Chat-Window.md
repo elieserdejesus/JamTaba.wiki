@@ -7,7 +7,7 @@ The Translation language is changed automatically when you choose another langua
 ***
 * [[PREVIOUS: Other Musicians Controls|Other-Musicians-Controls]].
 
-* [[NEXT:The autotranslate chat function|The-autotranslate-chat-function]].
+* [[NEXT: Showing Chord Progressions during a Jam|Showing-Chord-Progressions-during-a-Jam]].
 
 * [[Back to Jamtaba's user guide menu|Jamtaba's-user-guide]].
 
