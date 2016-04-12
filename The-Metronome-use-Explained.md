@@ -41,7 +41,7 @@ _**Metronome floating window:**_
 - ![](https://cloud.githubusercontent.com/assets/15310433/14449872/c7595e5e-004e-11e6-9e0a-3ce4ccd1b5c0.jpg)
 
 ***
-* [[PREVIOUS: Inside the Server in Detail|Inside-the-Server-in-Detail]].
+* [[PREVIOUS: Inside a Ninjam Server|Inside-a-Ninjam-Server]].
 
 * [[NEXT: Voting BPI/BPM|Voting-BPI-BPM]].
 
