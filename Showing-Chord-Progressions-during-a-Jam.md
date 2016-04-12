@@ -11,7 +11,7 @@ Transposing the whole progression is also possible. Just use the ‘#’ and ‘
 Experimentation with combinations of chords and sepatarators can be very interesting as shown below.
 
 ***
-* [[PREVIOUS: The autotranslate chat function|The-autotranslate-chat-function]].
+* [[PREVIOUS: The Chat Window|The-Chat-Window]].
 
 * [[NEXT: Local automute entering a Room|Local-automute-entering-a-Room]].
 
