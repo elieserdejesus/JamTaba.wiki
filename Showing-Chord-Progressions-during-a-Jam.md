@@ -10,7 +10,7 @@ Transposing the whole progression is also possible. Just use the ‘#’ and ‘
 
 Experimentation with combinations of chords and sepatarators can be very interesting as shown below.
 
-- ![](https://cloud.githubusercontent.com/assets/15310433/11402877/bfcb9334-9378-11e5-9331-77798e0a4fb2.png)
+- ![](https://cloud.githubusercontent.com/assets/15310433/14446525/61b0a59c-002d-11e6-8562-a729c77fe66b.png)
 
 ***
 * [[PREVIOUS: The autotranslate chat function|The-autotranslate-chat-function]].
