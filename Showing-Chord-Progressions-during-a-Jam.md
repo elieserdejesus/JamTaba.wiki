@@ -4,13 +4,11 @@
 
 If you type the chords separated by ‘|’,‘!’,‘I’,‘l’(or space) in the chat window or someone else writes them down, Jamtaba will recognize this syntax and display a dialog box asking if you want to use the progression. Just click the box to load it.
 
-- ![](https://cloud.githubusercontent.com/assets/15310433/11233388/d18e8672-8d9b-11e5-96d4-de625daa2ca3.jpg)
+- ![](https://cloud.githubusercontent.com/assets/15310433/14446525/61b0a59c-002d-11e6-8562-a729c77fe66b.png)
 
 Transposing the whole progression is also possible. Just use the ‘#’ and ‘b’ buttons and press the chat icon to post for others to see or use in the chat.
 
 Experimentation with combinations of chords and sepatarators can be very interesting as shown below.
-
-- ![](https://cloud.githubusercontent.com/assets/15310433/14446525/61b0a59c-002d-11e6-8562-a729c77fe66b.png)
 
 ***
 * [[PREVIOUS: The autotranslate chat function|The-autotranslate-chat-function]].
