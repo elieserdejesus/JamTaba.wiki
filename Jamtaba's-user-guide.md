@@ -11,7 +11,7 @@ Here you will find detailed information about all the powerful features that Jam
 * [[Recording your Jams in multitracks|Recording-your-Jams-in-multitracks]].
 * [[Joining a Public Server|Joining-a-Public-Server]].
 * [[Joining a Private Server|Joining-a-Private-Server]].
-* [[Inside the Server in Detail|Inside-the-Server-in-Detail]].
+* [[Inside a Ninjam Server (Overview)|Inside-a-Ninjam-Server_(Overview)]].
 * [[The Metronome use Explained|The-Metronome-use-Explained]].
 * [[Voting BPI/BPM|Voting-BPI-BPM]].
 * [[Other Musicians Controls|Other-Musicians-Controls]].
