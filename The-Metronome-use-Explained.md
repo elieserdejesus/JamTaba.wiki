@@ -24,6 +24,22 @@ The important thing to remember is that every player HAS to follow the metronome
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/14449335/354d175e-0048-11e6-8b7a-e19d1394e077.jpg)
 
+_**Custom Metronome Sounds:**_
+
+ If you ‘re tired of click sounds for the metronome, Jamtaba has two ways to make it sound better.
+
+ To do this open the Metronome Preferences Menu (or press F9 in standalone). You can also use the 'wheel' button next to the metronome volume.
+
+- ![](https://cloud.githubusercontent.com/assets/15310433/14449760/65898970-004d-11e6-9148-baf0c0d6166f.jpg)
+
+ Here you can choose the built-in sounds or load your own. Wav and Ogg files are allowed and the resolution should be 16 bits.
+
+_**Metronome floating window:**_
+
+ If you need a big resizable metronome just click the floating window icon and move the window even to a second monitor.
+
+- ![](https://cloud.githubusercontent.com/assets/15310433/14449872/c7595e5e-004e-11e6-9e0a-3ce4ccd1b5c0.jpg)
+
 ***
 * [[PREVIOUS: Inside the Server in Detail|Inside-the-Server-in-Detail]].
 
