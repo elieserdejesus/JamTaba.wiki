@@ -2,7 +2,7 @@ Jamtaba comes with a very intuitive and useful Chat interface. It is mostly used
 
 The Translation language can be changed too (see the “Tweaks” Page). Here’s what it looks like.
 
-- ![](https://cloud.githubusercontent.com/assets/15310433/11015265/a9ce7d94-8536-11e5-9649-20b50b808c7b.jpg)
+- ![](https://cloud.githubusercontent.com/assets/15310433/14450292/8632dc02-0053-11e6-9d2b-7c04ebae4042.jpg)
 
 ***
 * [[PREVIOUS: Other Musicians Controls|Other-Musicians-Controls]].
