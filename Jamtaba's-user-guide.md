@@ -19,7 +19,7 @@ Here you will find detailed information about all the powerful features that Jam
 * [[The autotranslate chat function|The-autotranslate-chat-function]].
 * [[Showing Chord Progressions during a Jam|Showing-Chord-Progressions-during-a-Jam]].
 * [[Local automute entering a Room|Local-automute-entering-a-Room]].
-* [[Jam in your own language!|The-Language-Menu]].
+* [[The Language Menu|The-Language-Menu]].
 * [[View Modes|View-Modes]].
 * [[The Ninjam and Help Menus|The-Ninjam-and-Help-Menus]].
 * [[Jamtaba VST Plugin|Jamtaba-VST-Plugin]].
