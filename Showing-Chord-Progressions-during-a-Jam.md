@@ -1,6 +1,6 @@
  Jamtaba has a special feature that helps you jam comfortably when a chord progression is being played in a room. 
 
-- ![](https://cloud.githubusercontent.com/assets/15310433/11233376/aedf4ba2-8d9b-11e5-8ba9-b4306aea92d8.jpg)
+- ![](https://cloud.githubusercontent.com/assets/15310433/14446325/00d1dfcc-002b-11e6-820a-f5726c1dfa1f.jpg)
 
 If you type the chords separated by ‘|’,‘!’,‘I’,‘l’(or space) in the chat window or someone else writes them down, Jamtaba will recognize this syntax and display a dialog box asking if you want to use the progression. Just click the box to load it.
 
