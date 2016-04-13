@@ -1,8 +1,8 @@
-Jamtaba comes with a very intuitive and useful Chat interface. It is mostly used by users inside the Server to talk about the jam and for voting too, but it can be used for anything you want. Some servers allow guests (peolpe listening to the jam via streaming, but not plaing) to chat with the musicians during a Jam session.
+ Jamtaba comes with a very intuitive and useful Chat interface. It is mostly used by users inside the Server to talk about the jam and for voting too, but it can be used for anything you want.
 
-The Translation language is changed automatically when you choose another language from the Language menu. Here’s what it looks like.
+ Some servers allow guests (people listening to the jam via streaming, but not playing) to chat with the musicians during a Jam session. Here’s what it looks like.
 
-- ![](https://cloud.githubusercontent.com/assets/15310433/14450292/8632dc02-0053-11e6-9d2b-7c04ebae4042.jpg)
+- ![](https://cloud.githubusercontent.com/assets/15310433/14483016/f8a289b6-0118-11e6-9f78-379a53542361.jpg)
 
 ***
 * [[PREVIOUS: Other Musicians Controls|Other-Musicians-Controls]].
