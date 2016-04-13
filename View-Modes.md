@@ -8,7 +8,7 @@ This is the default mode. The screen can be maximized or sized. so it can be use
 
 * _**Mini Mode:**_
 
-If you need more room in your screen for instruments, effects, etc and you think Jamtaba is taking too much space, then go to the **View Mode Menu** and select **Mini View**.
+If you need more room in your screen for instruments, effects, etc and you think Jamtaba is taking too much space, then go to the **View Mode Menu** and select **Mini View**. This mode is not desiged to be used with the window maximized. 
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/14416687/573524f8-ff83-11e5-95e4-8b7c35754e29.jpg)
 
