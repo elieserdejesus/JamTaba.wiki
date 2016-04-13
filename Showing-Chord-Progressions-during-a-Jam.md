@@ -1,10 +1,10 @@
  Jamtaba has a special feature that helps you jam comfortably when a chord progression is being played in a room. 
 
-- ![](https://cloud.githubusercontent.com/assets/15310433/14446325/00d1dfcc-002b-11e6-820a-f5726c1dfa1f.jpg)
+- ![](https://cloud.githubusercontent.com/assets/15310433/14483098/ccb131e4-0119-11e6-8e8c-e5b8878a2593.jpg)
 
 If you type the chords separated by ‘|’,‘!’,‘I’,‘l’(or space) in the chat window or someone else writes them down, Jamtaba will recognize this syntax and display a dialog box asking if you want to use the progression. Just click the box to load it.
 
-- ![](https://cloud.githubusercontent.com/assets/15310433/14446525/61b0a59c-002d-11e6-8562-a729c77fe66b.png)
+- ![](https://cloud.githubusercontent.com/assets/15310433/14483125/229fdf9c-011a-11e6-9e79-d80fd1048946.jpg)
 
 Transposing the whole progression is also possible. Just use the ‘#’ and ‘b’ buttons and press the chat icon to post for others to see or use in the chat.
 
