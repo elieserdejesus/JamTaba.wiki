@@ -9,7 +9,7 @@ In the language of some Indians the word **oca** means house, and the word **tab
 
 In **JamTaba** you can choose between several rooms/homes to **jam**,
 
-![](https://cloud.githubusercontent.com/assets/15310433/11022181/08408df8-8637-11e5-94dc-b483f6803b06.jpg)
+![](https://cloud.githubusercontent.com/assets/15310433/14491638/79acc13e-0150-11e6-8387-64bb4803153d.jpg)
 
 so you can think that you are in a **taba** (group of houses/rooms) dedicated to **jam** sessions, 
 
