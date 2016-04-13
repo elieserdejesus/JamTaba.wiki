@@ -28,7 +28,7 @@ _**Custom Metronome Sounds:**_
 
  If you ‘re tired of click sounds for the metronome, Jamtaba has two ways to make it sound better.
 
- To do this open the Metronome Preferences Menu (or press **F9 ** in standalone). You can also use the 'wheel' button next to the metronome volume.
+ To do this open the Metronome Preferences Menu (or press **F9** in standalone). You can also use the 'wheel' button next to the metronome volume.
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/14449760/65898970-004d-11e6-9148-baf0c0d6166f.jpg)
 
