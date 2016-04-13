@@ -4,6 +4,10 @@ For example in classical music, the tempo is conducted by the director using a b
 
 The typical way to vote in the chat window is to use the following format : **!vote BPI 32** or **!vote BPM 110**. In Jamtaba when you use the BPI/ BPM box it sends the request to the room automatically, so you don’t need to type that in the chat. 
 
+If you want to know the BPM and BPI from a server, this information is located here:
+
+![](https://cloud.githubusercontent.com/assets/15310433/14483421/4e5ed55e-011d-11e6-80ac-c682ae53a1c2.jpg)
+
 ***
 * [[PREVIOUS: The Metronome use Explained|The-Metronome-use-Explained]].
 
