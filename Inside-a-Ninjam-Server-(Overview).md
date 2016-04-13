@@ -2,7 +2,7 @@ Now that you are familiarized with the overall structure of the software, here w
  
 Let’s start with an overview of what you’ll see once you join any server (Public or Private).
 
-- ![](https://cloud.githubusercontent.com/assets/15310433/11011919/e41dd938-84cb-11e5-8d2a-417df3c051fd.jpg)
+- ![](https://cloud.githubusercontent.com/assets/15310433/14483824/611494a0-0121-11e6-9192-64ed749476fd.jpg)
 
 Now let’s describe in detail what you will find inside the Jam Room.
 
