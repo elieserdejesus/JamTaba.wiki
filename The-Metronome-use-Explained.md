@@ -36,7 +36,7 @@ _**Custom Metronome Sounds:**_
 
  Here you can choose the built-in sounds or load your own. Wav and Ogg files are allowed and the resolution should be 16 bits.
 
-- [](https://cloud.githubusercontent.com/assets/15310433/14581375/0511edee-03c2-11e6-9893-397b8bcc3465.jpg)
+- ![](https://cloud.githubusercontent.com/assets/15310433/14581375/0511edee-03c2-11e6-9893-397b8bcc3465.jpg)
 
 _**Metronome floating window:**_
 
