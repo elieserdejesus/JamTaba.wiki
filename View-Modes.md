@@ -10,9 +10,11 @@ This is the default mode. The screen can be maximized or sized. so it can be use
 
 If you need more room in your screen for instruments, effects, etc and you think Jamtaba is taking too much space, then go to the **View Mode Menu** and select **Mini View**. This mode is not desiged to be used with the window maximized. 
 
-- ![](https://cloud.githubusercontent.com/assets/15310433/14416687/573524f8-ff83-11e5-95e4-8b7c35754e29.jpg)
+- ![](https://cloud.githubusercontent.com/assets/15310433/14581248/1476e59a-03be-11e6-84b4-1191e89da492.jpg)
 
-This will shrink the Jamtaba Window to a minimum without loosing important information like the metronome or the Chat.
+This will shrink the Jamtaba Window to a minimum without loosing important information like the metronome or the Chat. Here's how it looks like:
+
+- ![](https://cloud.githubusercontent.com/assets/15310433/14416687/573524f8-ff83-11e5-95e4-8b7c35754e29.jpg)
 
 * _**Full Screen Mode (F11):**_
 
