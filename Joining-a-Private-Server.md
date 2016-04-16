@@ -4,7 +4,7 @@ A Private Server works the same way as a Public Server, but the difference is th
 
 Now type the URL of the server and the port of your private Server. Also if you need a password, you have to enter it here.
 
-- ![](https://cloud.githubusercontent.com/assets/15310433/14414489/1a6e9b44-ff6a-11e5-82af-289487b2ae0c.jpg)
+[[/images/private server login.jpg|private server login]]
 
 Once you click OK Jamtaba opens the Server Window and you’re ready to play.
  
