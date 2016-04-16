@@ -1,6 +1,6 @@
 The Metronome is the most important element of the whole Jamming Experience. Here’s the most common shape used as an example, but you can choose many others.
 
-[[/images/metro1 new.jpg|metronome]]
+[[/images/meteo3.jpg|metronome]]
 
 But before we continue it’s important for you to know how the jamming experience actually works, so you can understand what role the metronome plays and why it’s so critical.
 
