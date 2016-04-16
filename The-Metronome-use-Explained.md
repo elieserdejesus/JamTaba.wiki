@@ -22,7 +22,7 @@ The important thing to remember is that every player **HAS** to follow the metro
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/14449342/447b4ac0-0048-11e6-8195-f20e3f249854.jpg)
 
- To change the BPM and BPI just type bpm-bpi into the box directly or use the suggested most common values that appear in the combo boxes. This boxes show the actual values being used during the jam. More information on this in the next chapter [[Voting BPI/BPM|Voting-BPI-BPM]]. 
+ To change the BPM and BPI just type bpm-bpi into the box directly or use the suggested most common values that appear in the combo boxes. This boxes show the actual values being used during the jam. More information on this see [[Voting BPI/BPM|Voting-BPI-BPM]]. 
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/14449335/354d175e-0048-11e6-8b7a-e19d1394e077.jpg)
 
