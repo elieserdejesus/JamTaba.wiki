@@ -6,7 +6,7 @@ The typical way to vote in the chat window is to use the following format : **!v
 
 If you want to know the BPM and BPI from a server, this information is located here:
 
-![](https://cloud.githubusercontent.com/assets/15310433/14483421/4e5ed55e-011d-11e6-80ac-c682ae53a1c2.jpg)
+[[/images/room info.jpg|room info]]
 
 ***
 * [[PREVIOUS: The Metronome use Explained|The-Metronome-use-Explained]].
