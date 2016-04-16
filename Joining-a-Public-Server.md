@@ -9,11 +9,11 @@ If you’re not sure what kind of music is being played inside the Room then, be
 
 Once you click the **ENTER** button Jamtaba will ask you to type a name or alias for others to identify you. A suggestion matching your computer’s name will appear, but you can type any name you want up to 16 characters. 
 
-- ![](https://cloud.githubusercontent.com/assets/15310433/14445560/4ec4b83c-0024-11e6-9125-83ee4b4828f5.jpg)
+[[/images/first time login.jpg|recording preferences]]
 
  This must be done only once and the name you choose will be saved for later use. Another way to enter your user name is to type it directly in the user name’s box. This box can be used to change your user name when not connected to a server, but it will be locked if you try to change it during during a live session. 
 
-- ![](https://cloud.githubusercontent.com/assets/15310433/14445565/597512a4-0024-11e6-8ebf-f5eddf5b1145.jpg)
+[[/images/type name here.jpg|recording preferences]]
 
 Now before we explain what’s inside a Server, let’s check out another way to join a room. The **Private Server**.
 
