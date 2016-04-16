@@ -5,7 +5,7 @@ But why use Jamtaba as VST plugin if I have the Standalone version?
 Most of the musicians that use the computer to work with audio (sound designers, studio engineers, etc.) already have their favorite D.A.W. running and probably there’s where most work is done, so there’s no need to change that with Jamtaba. Just open the plugin inside Cubase, Reaper or Studio One and start Jamming!
 The VST version of Jamtaba has the same functionality as the Standalone, except for the routing and VST plugins that are handled by the Host.
 
-[[/images/reaper handle in-out.ext|ins-outs]]
+[[/images/reaper handle in-out.jpg|ins-outs]]
 
 ***
 * [[PREVIOUS: The Ninjam and Help Menus|The-Ninjam-and-Help-Menus]].
