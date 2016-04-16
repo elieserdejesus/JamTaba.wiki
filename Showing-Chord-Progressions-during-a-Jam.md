@@ -2,7 +2,7 @@
 
 [[/images/new chords_full.jpg|chords bar]]
 
-If you type the chords separated by '|','!','I','l' (or space) in the chat window or someone else writes them down, Jamtaba will recognize this syntax and display a dialog box asking if you want to use the progression. Just click the box to load it.
+If you type the chords separated by |, !, I, l (or space) in the chat window or someone else writes them down, Jamtaba will recognize this syntax and display a dialog box asking if you want to use the progression. Just click the box to load it.
 
 [[/images/chat chords new_full.jpg|chat enter chords]]
 
