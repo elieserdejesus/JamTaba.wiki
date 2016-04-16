@@ -11,7 +11,7 @@ There’s an option for removing channels and sub channels too!
 Presets are very useful when you want to keep your input channel’s configuration for later use. To do this, just click **Save Preset** and choose a name for the file and the location in your Hard Disk. To Load a Preset choose from the side
 Menu or click **Load Preset** to use a previously stored file.
 
-[[/images/midi tools.jpg|midi tools]]
+[[/images/presets menu2.jpg|presets menu2]]
 
 If you need to use a clean track, just click **Reset Track Controls** and start from scratch.
 
@@ -19,7 +19,7 @@ If you need to use a clean track, just click **Reset Track Controls** and start 
 
 If you press this button you’ll find options to configure the split keyboard function of Jamtaba. This menu will allow you to use one Midi interface to control several midi tracks by selecting which range of keys will control a specific track.
 
-[[/images/control_full1.jpg|control section 1]]
+[[/images/midi tools.jpg|midi tools]]
 
 ***
 * [[PREVIOUS: The Control Section|The-Control-Section]].
