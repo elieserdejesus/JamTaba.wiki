@@ -34,9 +34,7 @@ _**Custom Metronome Sounds:**_
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/14449760/65898970-004d-11e6-9148-baf0c0d6166f.jpg)
 
- Here you can choose the built-in sounds or load your own. Wav and Ogg files are allowed and the resolution should be 16 bits.
-
-- ![](https://cloud.githubusercontent.com/assets/15310433/14581375/0511edee-03c2-11e6-9893-397b8bcc3465.jpg)
+ Here you can choose the built-in sounds or load your own. Wav and Ogg files are allowed and the resolution should be 16 bits. The built-in sounds are Clave, Ninjam, Default and TicToc.
 
 _**Metronome floating window:**_
 
