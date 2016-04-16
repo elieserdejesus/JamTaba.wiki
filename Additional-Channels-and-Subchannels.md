@@ -11,7 +11,7 @@ There’s an option for removing channels and sub channels too!
 Presets are very useful when you want to keep your input channel’s configuration for later use. To do this, just click **Save Preset** and choose a name for the file and the location in your Hard Disk. To Load a Preset choose from the side
 Menu or click **Load Preset** to use a previously stored file.
 
-[[/images/presets menu2.jpg|presets menu]]
+[[/images/midi tools.jpg|midi tools]]
 
 If you need to use a clean track, just click **Reset Track Controls** and start from scratch.
 
