@@ -18,7 +18,7 @@ This will shrink the Jamtaba Window to a minimum without loosing important infor
 
 * _**Full Screen Mode (F11):**_
 
-Use this mode when you need Jamtaba to use the whole screen. It is possible to combine this mode with any of the two modes above in order to get the best fit for your particular needs.
+Use this mode when you need Jamtaba to use the whole screen. It is possible to combine this mode with any of the two other modes above in order to get the best fit for your particular needs.
 
 ***
 * [[PREVIOUS: The Language Menu|The-Language-Menu]].
