@@ -2,7 +2,7 @@
 
  Some servers allow guests (people listening to the jam via streaming, but not playing) to chat with the musicians during a Jam session. Here’s what it looks like.
 
-- ![](https://cloud.githubusercontent.com/assets/15310433/14483016/f8a289b6-0118-11e6-9f78-379a53542361.jpg)
+[[/images/chat wind new_full.jpg|ALT TEXT]]
 
 ***
 * [[PREVIOUS: Other Musicians Controls|Other-Musicians-Controls]].
