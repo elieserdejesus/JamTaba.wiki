@@ -4,14 +4,14 @@ To add a second channel, just click on the wheel at the right side of the text b
 
 There’s an option for removing channels and sub channels too!
 
-- ![](https://cloud.githubusercontent.com/assets/15310433/14414311/79e56466-ff67-11e5-8ab2-0956f5e72d80.jpg)
+[[/images/presets menu.jpg|presets menu]]
 
 * _**Input Channel Presets:**_
 
 Presets are very useful when you want to keep your input channel’s configuration for later use. To do this, just click **Save Preset** and choose a name for the file and the location in your Hard Disk. To Load a Preset choose from the side
 Menu or click **Load Preset** to use a previously stored file.
 
-- ![](https://cloud.githubusercontent.com/assets/15310433/14414328/ba870ce0-ff67-11e5-800d-3593a87d5289.jpg)
+[[/images/presets menu2.jpg|presets menu]]
 
 If you need to use a clean track, just click **Reset Track Controls** and start from scratch.
 
@@ -19,7 +19,7 @@ If you need to use a clean track, just click **Reset Track Controls** and start 
 
 If you press this button you’ll find options to configure the split keyboard function of Jamtaba. This menu will allow you to use one Midi interface to control several midi tracks by selecting which range of keys will control a specific track.
 
-- ![](https://cloud.githubusercontent.com/assets/15310433/14416678/4bbf38ac-ff83-11e5-9cf2-e3600d087b24.jpg)
+[[/images/control_full1.jpg|control section 1]]
 
 ***
 * [[PREVIOUS: The Control Section|The-Control-Section]].
