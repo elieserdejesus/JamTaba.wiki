@@ -4,7 +4,7 @@
 
  To prevent sending unwanted sounds, Jamtaba handles this automatically and doesn’t transmit you signal the first two intervals. You can choose to warm up or check your levels at this time because others will not hear you (Yellow Xmit button). Once the initial phase is completed, the Transmit button will turn Green and you’re sound will begin to be sent to the room.
 
-![preparing](https://cloud.githubusercontent.com/assets/15310433/14432416/74bfb6de-ffe0-11e5-94fa-ec171990c108.jpg)
+![](https://cloud.githubusercontent.com/assets/15310433/14432416/74bfb6de-ffe0-11e5-94fa-ec171990c108.jpg)
 
 ***
 * [[PREVIOUS: Showing Chord Progressions during a Jam|Showing-Chord-Progressions-during-a-Jam]].
