@@ -20,11 +20,11 @@ Jammin’ in a ninjam room is a unique experience, but is non real time playing 
 
 The important thing to remember is that every player **HAS** to follow the metronome in order to be in sync with the others. Following the BPM (beats per minute) and BPI (beats per interval) are extremely important too for Ninjam to sound real. Keep this in mind as we walk you through the detailed explanation of the controls Jamtaba has.
 
-- ![](https://cloud.githubusercontent.com/assets/15310433/14449342/447b4ac0-0048-11e6-8195-f20e3f249854.jpg)
+- ![](https://cloud.githubusercontent.com/assets/15310433/14581349/2dd4310c-03c1-11e6-9fce-650e5dd5c8ba.jpg)
 
  To change the BPM and BPI just type bpm-bpi into the box directly or use the suggested most common values that appear in the combo boxes. This boxes show the actual values being used during the jam. More information on this see [[Voting BPI/BPM|Voting-BPI-BPM]]. 
 
-- ![](https://cloud.githubusercontent.com/assets/15310433/14449335/354d175e-0048-11e6-8b7a-e19d1394e077.jpg)
+- ![](https://cloud.githubusercontent.com/assets/15310433/14581351/35488a64-03c1-11e6-8cfb-40a30bab4e83.jpg)
 
 _**Custom Metronome Sounds:**_
 
