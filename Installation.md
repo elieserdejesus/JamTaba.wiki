@@ -17,7 +17,7 @@ Once the installation is complete, close the installer and run the software.
 - ![](https://cloud.githubusercontent.com/assets/15310433/10999810/de1024d2-847c-11e5-8831-fb52e59c5712.jpg)
 
 
-The first thing Jamtaba will do the first time is launched is scan for VST plugins in the folder you specified. If  you have many plugins this may take a while, but it is done only once.
+ The first thing Jamtaba will do the first time is launched is scan for VST plugins in the folder specified during the installation. If  you have many plugins this may take a while, but it is done only once. To cancel the Scan press X.
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/14414117/7dba9ede-ff63-11e5-8cf3-5003fb665334.jpg)
 
