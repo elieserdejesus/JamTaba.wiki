@@ -7,7 +7,7 @@ Joining a Public Server is very easy. Just click the **ENTER** button of the Ser
 
 If you’re not sure what kind of music is being played inside the Room then, before entering, press the **LISTEN** button to know if the jam suits your style and skill. You will be able to listen in real time.
 
-Once you click the **ENTER** button Jamtaba will ask you to type a name or alias for others to identify you. A suggestion matching your computer’s name will appear, but you can type any name you want up to 16 characters. 
+Once you click the **ENTER** button Jamtaba will ask you to type a name or alias for others to identify you. A suggestion matching your computer’s name will appear, but you can type any name you want up to 16 characters using letters, numbers, hyphens and underscores. If you use the spacebar, the spaces will be replaced for underscores.
 
 [[/images/first time login.jpg|first time login]]
 
