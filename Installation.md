@@ -1,4 +1,4 @@
-Jamtaba is currently available as a VST plugin (x86/x64 Windows only) and as Standalone version for Windows (32/64 bits), , Mac OSX 10.7+ (64bits only) and Linux (64 bit only), so in order to install it, you must know what's the OS that your computer has.
+Jamtaba is currently available as a VST plugin (x86/x64 Windows only) and as Standalone version for Windows (32/64 bits), , Mac OSX 10.7+ (64bits only) and Linux (64 bit only), so in order to install it, you must know what's the OS that your computer is running.
 
 Download from www.Jamtaba.com the correct version for your system and run the installer in your system.
 
