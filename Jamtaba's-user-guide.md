@@ -23,6 +23,6 @@ Here you will find detailed information about all the powerful features that Jam
 * [[The Ninjam and Help Menus|The-Ninjam-and-Help-Menus]].
 * [[Jamtaba VST Plugin|Jamtaba-VST-Plugin]].
 
-A PDF version of this manual can be found here: [[/files/Jamtaba User's Guide 2.0.14.pdf|Jamtaba User's Guide 2.0.14]]
+A PDF version of this manual can be found here: [Jamtaba User's Guide ](files/Jamtaba User's Guide.pdf "Jamtaba User's Guide ")2.0.14]]
 ***
 * [[Back to Wiki|Home]].
