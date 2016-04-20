@@ -1,4 +1,4 @@
-Jamtaba supports a wide range of different Languages. Currently you can use Jamtaba in English, Portuguese, Japanese and Spanish.
+Jamtaba supports a wide range of different Languages. Currently you can use Jamtaba in English, French, Portuguese, Japanese and Spanish.
 
  This means that every item available will be shown in the language you choose, not only the menus. For example, if you choose Japanese, the translation in the chat will change too so all chat messages (in any language) wil be translated to Japanese, including the auto translate function!
  
