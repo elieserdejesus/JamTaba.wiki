@@ -6,7 +6,7 @@ There’s an option for removing channels and sub channels too!
 
 [[/images/presets menu.jpg|presets menu]]
 
-When you start Jamtaba for the first time, the instrument name for one or two channels will be blank showing "channel name" in your local tracks. Just enter what's your instrument's name for others to see during a jam. You can type anything else if you want such as web page.
+When you start Jamtaba for the first time, the instrument name for one or two channels will be blank showing "channel name" in your local tracks. Just enter what's your instrument's name for others to see during a jam or anything you want (i.e Web Page, Twitter or facebook adress, etc).
 
 * _**Input Channel Presets:**_
 
