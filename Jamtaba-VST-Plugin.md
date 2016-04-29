@@ -9,9 +9,11 @@ The VST version of Jamtaba has the same functionality as the Standalone, except 
 
 _**Host Sync:**_
 
-If you need to sync you host application to the BPM of the current jam, just click the SYNC button and follow the instructions. This feature is useful if you want to use backtracks, loops, etc. during a jam session and works with almost any host out there including Cubase, Reaper, Studio One, etc. It works in the same way as the sync feature of the standalone version explained here at the end: [[The Metronome use Explained|The-Metronome-use-Explained]].
+If you need to sync you host application to the BPM of the current jam, just click the SYNC button and follow the instructions. This feature is useful if you want to use backtracks, loops, etc. during a jam session and works with almost any host out there including Cubase, Reaper, Studio One, etc.
 
 [[/images/reaper sync.jpg|reaper sync]]
+
+ This feature is very similar to the sync function of the standalone version explained here at the end: [[The Metronome use Explained|The-Metronome-use-Explained]].
  
 ***
 * [[PREVIOUS: The Ninjam and Help Menus|The-Ninjam-and-Help-Menus]].
