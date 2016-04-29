@@ -22,7 +22,7 @@ Here you will find detailed information about all the powerful features that Jam
 * [[View Modes|View-Modes]].
 * [[Themes|Themes]].
 * [[The Ninjam and Help Menus|The-Ninjam-and-Help-Menus]].
-* [[Jamtaba VST Plugin|Jamtaba-VST-Plugin]].
+* [[Jamtaba VST Plugin|Jamtaba VST Plugin (Windows only)]].
 
 ***
 * [[Back to Wiki|Home]].
