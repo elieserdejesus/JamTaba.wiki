@@ -42,6 +42,10 @@ _**Metronome floating window:**_
 
 [[/images/floating metro window.jpg|floating metro window]]
 
+_**Automatic tempo sync for VSTi:**_
+
+If your VSTi are capable of receiving sync information, then Jamtaba will automatically lock the tempo and position to the current jam. This means that for example, if you use a Drums plugin that has midi patterns and allow sync, you just need to press play and all the tempo sync will happen in the background automatically!
+
 ***
 * [[PREVIOUS: Inside a Ninjam Server (Overview)|Inside-a-Ninjam-Server-(Overview)]].
 
