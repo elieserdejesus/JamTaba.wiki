@@ -7,6 +7,12 @@ The VST version of Jamtaba has the same functionality as the Standalone, except 
 
 [[/images/reaper handle in-out.jpg|ins-outs]]
 
+_**Host Sync:**_
+
+If you need to sync you host application to the BPM of the current jam, just click the SYNC button and follow the instructions. This feature is useful if you want to use backtracks, loops, etc. during a jam session.
+
+[[/images/reaper sync.jpg|reaper sync]]
+ 
 ***
 * [[PREVIOUS: The Ninjam and Help Menus|The-Ninjam-and-Help-Menus]].
 
