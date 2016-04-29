@@ -20,6 +20,7 @@ Here you will find detailed information about all the powerful features that Jam
 * [[Local automute entering a Room|Local-automute-entering-a-Room]].
 * [[The Language Menu|The-Language-Menu]].
 * [[View Modes|View-Modes]].
+* [[Themes|Themes]].
 * [[The Ninjam and Help Menus|The-Ninjam-and-Help-Menus]].
 * [[Jamtaba VST Plugin|Jamtaba-VST-Plugin]].
 
