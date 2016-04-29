@@ -15,7 +15,7 @@ Here Click this option to see the current version of Jamtaba.
 [[/images/current.jpg|current]]
 
 ***
-* [[PREVIOUS: View Modes|View-Modes]].
+* [[PREVIOUS: Themes|Themes]].
 
 * [[NEXT: Jamtaba VST Plugin|Jamtaba-VST-Plugin]].
 
