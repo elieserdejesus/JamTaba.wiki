@@ -5,13 +5,13 @@ But why use Jamtaba as VST plugin if I have the Standalone version?
 Most of the musicians that use the computer to work with audio (sound designers, studio engineers, etc.) already have their favorite D.A.W. running and probably there’s where most work is done, so there’s no need to change that with Jamtaba. Just open the plugin inside Cubase, Reaper or Studio One and start Jamming!
 The VST version of Jamtaba has the same functionality as the Standalone, except for the routing and VST plugins that are handled by the Host.
 
-[[/images/reaper handle in-out.jpg|ins-outs]]
+[[/images/Jamtaba_Manual/reaper handle in-out.jpg|ins-outs]]
 
 _**Host Sync:**_
 
 If you need to sync you host application to the BPM of the current jam, just click the SYNC button and follow the instructions. It is useful if you want to use backtracks, loops, etc. during a jam session.
 
-[[/images/reaper sync.jpg|reaper sync]]
+[[/images/Jamtaba_Manual/reaper sync.jpg|reaper sync]]
 
  This feature is very similar to the sync function of the standalone version explained here at the end: [[The Metronome use Explained|The-Metronome-use-Explained]].
  
