@@ -4,6 +4,7 @@ Themes are an easy way to change how Jamtaba will look like.
 
 [[/images/theme menu.jpg|theme menu]]
 
+For more information see the [[Theme Developer's Manual|Theme-Developer's-Manual]].
 ***
 * [[PREVIOUS: View Modes|View-Modes]].
 
