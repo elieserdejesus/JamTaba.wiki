@@ -2,7 +2,7 @@ Jamtaba can save your jams for later use including all other participants. All t
 
 To configure this option first check the “**Save multi tracks**” box and select the correct path in the **Recording** Tab under the **Preferences** menu (or **F8** in standalone version) pressing the **browse** button and press OK at the bottom of the dialog box.
 
-[[/images/pref rec.jpg|recording preferences]]
+[[/images/Jamtaba_Manual/pref rec.jpg|recording preferences]]
 
 Now all your jams will be recorded automatically and stored in your local Hard Disk.
 
