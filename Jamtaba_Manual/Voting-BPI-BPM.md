@@ -6,7 +6,7 @@ The typical way to vote in the chat window is to use the following format : **!v
 
 If you want to know the BPM and BPI from a server, this information is located here:
 
-[[/images/room info.jpg|room info]]
+[[/images/Jamtaba_Manual/room info.jpg|room info]]
 
 ***
 * [[PREVIOUS: The Metronome use Explained|The-Metronome-use-Explained]].
