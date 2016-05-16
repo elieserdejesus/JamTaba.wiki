@@ -1,6 +1,6 @@
 In this section we will explain what Themes are for, what structure they use inside QT and how to build them.
 
-*[[BaseTrack.css|BaseTrack]
+* [[BaseTrack|BaseTrack]
 
 * [[NinjamWindow.css|NinjamWindow].
 
