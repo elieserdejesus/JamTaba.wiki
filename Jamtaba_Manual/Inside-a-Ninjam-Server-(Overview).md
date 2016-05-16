@@ -2,7 +2,7 @@ Now that you are familiarized with the overall structure of the software, here w
  
 Let’s start with an overview of what you’ll see once you join any server (Public or Private).
 
-[[/images/inside server_FULL.jpg|inside server]]
+[[/images/Jamtaba_Manual/inside server_FULL.jpg|inside server]]
 
 Now let’s describe in detail what you will find inside the Jam Room.
 
