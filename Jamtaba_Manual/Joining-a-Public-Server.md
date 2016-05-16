@@ -9,11 +9,11 @@ If you’re not sure what kind of music is being played inside the Room then, be
 
 Once you click the **ENTER** button Jamtaba will ask you to type a name or alias for others to identify you. A suggestion matching your computer’s name will appear, but you can type any name you want up to 16 characters using letters, numbers, hyphens and underscores. If you use the spacebar, the spaces will be replaced for underscores.
 
-[[/images/first time login.jpg|first time login]]
+[[/images/Jamtaba_Manual/first time login.jpg|first time login]]
 
  This must be done only once and the name you choose will be saved for later use. Another way to enter your user name is to type it directly in the user name’s box. This box can be used to change your user name when not connected to a server, but it will be locked if you try to change it during during a live session. 
 
-[[/images/type name here.jpg|type name here]]
+[[/images/Jamtaba_Manual/type name here.jpg|type name here]]
 
 Now before we explain what’s inside a Server, let’s check out another way to join a room. The **Private Server**.
 
