@@ -1,18 +1,18 @@
 Here you will find more information about the ninjam community.
 
-[[/images/ninjam menu.jpg|ninjam menu]]
+[[/images/Jamtaba_Manual/ninjam menu.jpg|ninjam menu]]
 
 The Help Menu
 
  Finally let’s adress the help menu. Here you will find useful information about other aspects of Jamtaba, such as history, who’s involved in the development, the Wiki page that has more updated information and an online version of this manual in case new improvements are included that can’t be explained here.  At the bottom of the menu there’s a link if you want to contribute with opinions and suggestions. You can press **F1 **to access directly
 
-[[/images/help menu.jpg|help menu]]
+[[/images/Jamtaba_Manual/help menu.jpg|help menu]]
 
 * _**Current Version:**_
 
 Here Click this option to see the current version of Jamtaba.
 
-[[/images/current.jpg|current]]
+[[/images/Jamtaba_Manual/current.jpg|current]]
 
 ***
 * [[PREVIOUS: Themes|Themes]].
