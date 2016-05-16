@@ -2,29 +2,29 @@ Jamtaba is currently available as a VST plugin (x86/x64 Windows only) and as Sta
 
 Download from www.Jamtaba.com the correct version for your system and run the installer.
 
-[[/images/install snap1.jpg|installation 1]]
+[[/images/Jamtaba_Manual/install snap1.jpg|installation 1]]
 
 Follow the instructions on the screen and provide the right path in order to install the software correctly.
 
-[[/images/install snap2.jpg|installation 2]]
+[[/images/Jamtaba_Manual/install snap2.jpg|installation 2]]
 
 In order for VST plugins to work in Jamtaba it’s important that the correct path is chosen here. This path will be used to install the VST Plugin version of Jamtaba too.
 
-[[/images/install snap3.jpg|installation 3]]
+[[/images/Jamtaba_Manual/install snap3.jpg|installation 3]]
 
 Once the installation is complete, close the installer and run the software.
 
-[[/images/install snap8.jpg|installation 4]]
+[[/images/Jamtaba_Manual/install snap8.jpg|installation 4]]
 
 
  The first thing Jamtaba will do the first time is launched is scan for VST plugins in the folder specified during the installation. If  you have many plugins this may take a while, but it is done only once. To cancel the Scan press X.
 
-[[/images/vst scanning.jpg|VST scanning dialog box]]
+[[/images/Jamtaba_Manual/vst scanning.jpg|VST scanning dialog box]]
 
 If you install more plugins you’ll need to add the path to the list using the (+) button and scan again pressing Refresh. To remove a path press the (-) button in the left of every folder.
 Use the Clear cache to delete all the plugins already detected. And if you have any non-working plugins, just add them to the Black list. Remove from black list is also allowed.
 
-[[/images/pref.jpg|VST preferences]]
+[[/images/Jamtaba_Manual/pref.jpg|VST preferences]]
 
  To access the VST menu you can use the **F7** key instead (standalone only).
 
