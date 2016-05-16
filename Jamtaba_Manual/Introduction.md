@@ -5,11 +5,11 @@ the first Brazil inhabitants were Indians.
 
 In the language of some Indians the word **oca** means house, and the word **taba** means a group/bundle of houses.
 
-[[/images/oca.png|ocaras]]
+[[/images/Jamtaba_Manual/oca.png|ocaras]]
 
 In **JamTaba** you can choose between several rooms/homes to **jam**,
 
-[[/images/intro_image_FULL.jpg|room view]]
+[[/images/Jamtaba_Manual/intro_image_FULL.jpg|room view]]
 
 so you can think that you are in a **taba** (group of houses/rooms) dedicated to **jam** sessions, 
 
