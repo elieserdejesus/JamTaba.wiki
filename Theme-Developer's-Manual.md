@@ -2,21 +2,21 @@ In this section we will explain what Themes are for, what structure they use ins
 
 *[[BaseTrack.css|BaseTrack]
 
-*[[NinjamWindow.css|NinjamWindow]
+* [[NinjamWindow.css|NinjamWindow].
 
-*[[LocalTrack.css|LocalTrack]
+* [[LocalTrack.css|LocalTrack].
 
-*[[Dialogs.css|Dialogs]
+* [[Dialogs.css|Dialogs].
 
-*[[General.css|General]
+* [[General.css|General].
 
-*[[MainWindow.css|MainWindow]
+* [[MainWindow.css|MainWindow].
 
-*[[PublicRooms.css|PublicRooms]
+* [[PublicRooms.css|PublicRooms].
 
-*[[Chat.css|Chat]
+* [[Chat.css|Chat].
 
-*[[Chords.css|Chords]
+* [[Chords.css|Chords].
 
 ***
 *[[Back to Wiki|Home]]
