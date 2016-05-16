@@ -2,7 +2,7 @@ Jamtaba puts in your hands all you need to create your own mix on the fly.
 
 This is useful because not everyone has the same perception of the different instruments. It’s all about individual taste. With Jamtaba everyone can have it’s own local mix to be able to play comfortably.
 
-[[/images/Musicians_FULL.jpg|other musicians]]
+[[/images/Jamtaba_Manual/Musicians_FULL.jpg|other musicians]]
 
 Another great feature that comes with Jamtaba is that all the final positions of volume, pan, mute and boost of each individual track during a Jam are stored in a file for later use. This information is saved automatically. 
 
