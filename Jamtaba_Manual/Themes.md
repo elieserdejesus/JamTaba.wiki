@@ -1,10 +1,9 @@
-....UNDER CONSTRUCTION....
+Themes are an easy way to change how Jamtaba will look like. Just click the Theme Menu and choose one.
 
-Themes are an easy way to change how Jamtaba will look like.
+[[/images/Jamtaba_Manual/theme menu.jpg|theme menu]]
 
-[[/images/theme menu.jpg|theme menu]]
+For more information on how to create a theme, see the [[Theme Developer's Manual|Theme-Developer's-Manual]].
 
-For more information see the [[Theme Developer's Manual|Theme-Developer's-Manual]].
 ***
 * [[PREVIOUS: View Modes|View-Modes]].
 
