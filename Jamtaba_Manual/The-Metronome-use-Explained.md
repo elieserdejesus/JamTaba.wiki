@@ -1,6 +1,6 @@
 The Metronome is the most important element of the whole Jamming Experience. Here’s the most common shape used as an example, but you can choose many others.
 
-[[/images/meteo3.jpg|metronome]]
+[[/images/Jamtaba_Manual/meteo3.jpg|metronome]]
 
 But before we continue it’s important for you to know how the jamming experience actually works, so you can understand what role the metronome plays and why it’s so critical.
 
@@ -20,11 +20,11 @@ Jammin’ in a ninjam room is a unique experience, but is non real time playing 
 
 The important thing to remember is that every player **HAS** to follow the metronome in order to be in sync with the others. Following the BPM (beats per minute) and BPI (beats per interval) are extremely important too for Ninjam to sound real. Keep this in mind as we walk you through the detailed explanation of the controls Jamtaba has.
 
-[[/images/metro2_full.jpg|metronome2]]
+[[/images/Jamtaba_Manual/metro2_full.jpg|metronome2]]
 
  To change the BPM and BPI just type bpm-bpi into the box directly or use the suggested most common values that appear in the combo boxes. This boxes show the actual values being used during the jam. More information on this see [[Voting BPI/BPM|Voting-BPI-BPM]]. 
 
-[[/images/metro3_full.jpg|metronome3]]
+[[/images/Jamtaba_Manual/metro3_full.jpg|metronome3]]
 
 _**Custom Metronome Sounds:**_
 
@@ -32,7 +32,7 @@ _**Custom Metronome Sounds:**_
 
  To do this open the **Metronome Preferences** Menu (or press **F9** in standalone). You can also use the 'wheel' button next to the metronome volume.
 
-[[/images/metro pref.jpg|metronome preferences]]
+[[/images/Jamtaba_Manual/metro pref.jpg|metronome preferences]]
 
  Here you can choose the built-in sounds or load your own. Wav and Ogg files are allowed and the resolution should be 16 bits. The built-in sounds are Clave, Ninjam, Default and TicToc.
 
@@ -40,7 +40,7 @@ _**Metronome floating window:**_
 
  If you need a big resizable metronome just click the floating window icon and move the window even to a second monitor.
 
-[[/images/floating metro window.jpg|floating metro window]]
+[[/images/Jamtaba_Manual/floating metro window.jpg|floating metro window]]
 
 _**Automatic tempo sync for VSTi:**_
 
