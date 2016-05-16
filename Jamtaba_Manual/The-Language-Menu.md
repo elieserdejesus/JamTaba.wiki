@@ -1,6 +1,6 @@
 Jamtaba supports a wide range of different Languages. Currently you can choose to use Jamtaba in English, French, Portuguese, Japanese, German and Spanish.
 
-[[/images/language menu.jpg|language menu]]
+[[/images/Jamtaba_Manual/language menu.jpg|language menu]]
 
  This means that every item available will be shown in the language you choose, not only the menus. For example, if you choose Japanese, the translation in the chat will change too so all chat messages (in any language) wil be translated to Japanese, including the auto translate function!
  
@@ -8,11 +8,11 @@ Some examples:
 
 Japanese:
 
-[[/images/jamtaba japanese.png|jamtaba japanese]]
+[[/images/Jamtaba_Manual/jamtaba japanese.png|jamtaba japanese]]
 
 Spanish:
 
-[[/images/jamtaba español.png|jamtaba español]]
+[[/images/Jamtaba_Manual/jamtaba español.png|jamtaba español]]
 ***
 * [[PREVIOUS: Local automute entering a Room|Local-automute-entering-a-Room]].
 
