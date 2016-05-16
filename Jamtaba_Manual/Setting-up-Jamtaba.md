@@ -1,10 +1,10 @@
 First go to the **Preferences** Menu. It is located in the upper left corner below the Jamtaba Icon.
 
-[[/images/pref menu 2.0.14.jpg|preferences menu]]
+[[/images/Jamtaba_Manual/pref menu 2.0.14.jpg|preferences menu]]
 
 Now Jamtaba needs to know what Audio Device to use. You can use any USB and FIREWIRE interface on the market or your computer’s built in soundcard. Select the **Audio** option to continue (or press **F5** in standalone version).
 
-[[/images/audio fref 2.0.14.jpg|audio preferences]]
+[[/images/Jamtaba_Manual/audio fref 2.0.14.jpg|audio preferences]]
 
 **Audio Device:** This is your soundcard. Prefer ASIO drivers if possible. You can use ASIO4ALL if your souncard doesn’t have ASIO drivers.
 
@@ -18,7 +18,7 @@ Now Jamtaba needs to know what Audio Device to use. You can use any USB and FIRE
 
 Now it’s time to configure your MIDI devices. Connect all your equipment and turn them on. Next step is to select the **MIDI** tab in the **Preferences Menu** (or press **F6** in standalone version). Jamtaba will activate all the devices that appear in the list automatically, but you can uncheck any of them that you don’t want to use with Jamtaba.
 
-[[/images/midi pref 2.0.14.jpg|midi preferences]]
+[[/images/Jamtaba_Manual/midi pref 2.0.14.jpg|midi preferences]]
 
 If you need to connect MIDI devices after you launched Jamtaba, just press F6 (open the MIDI Preferences) anytime and the new ones will be detected auomatically. Press Ok and they wil become available in your local track
 
