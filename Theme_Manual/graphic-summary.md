@@ -1,5 +1,5 @@
 ***
-* [[PREVIOUS: The basics syntax of a .css file|css-syntax]].
+* [[PREVIOUS: The basic syntax of a .css file|css-syntax]].
 
 * [[NEXT: Overview of the most important items for theme creation|Overview]].
 
