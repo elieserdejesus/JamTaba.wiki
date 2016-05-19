@@ -12,6 +12,8 @@ The new prefix must have the following syntax: /style/themes/YOUR THEME NAME:
 
 [[/images/Theme_Manual/inside_QT_plain_text_editor.jpg|plain text editor]]
 
+Now it's time to create the new .css files that will contain your specific changes.
+
 ***
 * [[Previous: What is a theme?|What-is-a-theme]].
 
