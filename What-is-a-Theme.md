@@ -23,5 +23,9 @@ This instructions are contained inside .css files that can added to existing one
 These files are distributed in two folders:Common and Themes. The common folder is loaded first with all the basic instructions for a blank theme. Now if you want to change any parameter, this is done in the specific "theme" folder that contains a second set of this same files. This ones will override the "common" settings if this are the same.
 
 ***
+***
+*[[Back to the Theme Developer's Manual|Theme Developer's Manual]].
+
+*[[Back to Wiki|Home]]
 
 
