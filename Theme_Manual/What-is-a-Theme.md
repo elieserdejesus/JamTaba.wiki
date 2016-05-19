@@ -27,7 +27,7 @@ This instructions are contained inside .css files that can added to existing one
 More information about QT stylesheets here: http://doc.qt.io/qt-5/stylesheet.html
 
 ***
-* [[NEXT: How are themes created?|How-are-themes-created]].
+* [[NEXT: How themes are created?|How-themes-are-created]].
 
 * [[Back to the Theme Developer's Manual|Theme Developer's Manual]].
 
