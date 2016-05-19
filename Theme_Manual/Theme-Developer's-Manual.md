@@ -2,7 +2,7 @@ In this section we will explain what Themes are for, what structure they use ins
 
 Part I:
 * [[What is a theme?|What-is-a-theme]].
-* [[How Themes are created?|How-Themes-are-created]].
+* [[How themes are created?|How-themes-are-created]].
 
 Part II:
 * [[The basics syntax of a .css file|css-syntax]].
