@@ -7,11 +7,14 @@ Part I:
 * [[How to create you own theme|Theme-creation]].
 
 Part II:
-*[[The basics syntax of a .css file|css-syntax]].
-*[[Show graphically where the changes apply|graphic-summary]].
+* [[The basics syntax of a .css file|css-syntax]].
+
+* [[Show graphically where the changes apply|graphic-summary]].
 
 Part III:
-*[[Overview of the most important items for theme creation|Overview]].
+* [[Overview of the most important items for theme creation|Overview]].
 
 ***
+*[[Back to the Theme Developer's Manual|Theme Developer's Manual]].
+
 *[[Back to Wiki|Home]]
