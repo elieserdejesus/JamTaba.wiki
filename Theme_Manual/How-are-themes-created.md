@@ -12,7 +12,21 @@ The new prefix must have the following syntax: /style/themes/YOUR THEME NAME:
 
 [[/images/Theme_Manual/inside_QT_plain_text_editor.jpg|plain text editor]]
 
-Now it's time to create the new .css files that will contain your specific changes.
+Now it's time to create the new .css files that will contain your specific changes. The recommendation for this is to use another already created theme as a template and copy the files to the new folder using a file manager (i.e. windows explorer).
+
+If you want to create this files from scratch, then be sure all files have the .css extension and are inside your newly created folder. Once you do this, right click on the new prefix and select "add existing files".
+
+[[/images/Theme_Manual/newprefix3.jpg|new prefix4]]
+
+The process is now complete and you should see all the files inside the new prefix this way:
+
+[[/images/Theme_Manual/newprefix3.jpg|new prefix3]]
+
+If you followed carefully this steps, then the compiler should add a new entry to the theme menu like this:
+
+[[/images/Theme_Manual/theme_new_entry.jpg|theme new entry]]
+
+Now it's time to edit the content of this .css files.
 
 ***
 * [[Previous: What is a theme?|What-is-a-theme]].
