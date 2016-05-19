@@ -4,7 +4,7 @@ In this section we will explain what Themes are for, what structure they use ins
 
 * [[How themes are created?|How-themes-are-created]].
 
-* [[The basics syntax of a .css file|css-syntax]].
+* [[The basic syntax of a .css file|css-syntax]].
 
 * [[Show graphically where the changes apply|graphic-summary]].
 
