@@ -1,6 +1,6 @@
 the basic structure a new theme needs in order to appear in the theme menu is:
 
-1.- Create a new prefix right clicking the Jamtaba.qrc file and selection new prefix:
+1.- Create a new prefix right clicking the Jamtaba.qrc file and selecting Add Prefix:
 
 [[/images/Theme_Manual/newprefix.jpg|new prefix]]
 
