@@ -1,4 +1,8 @@
 ***
-*[[Back to the Theme Developer's Manual|Theme Developer's Manual]].
+* [[PREVIOUS: The basics syntax of a .css file|css-syntax]].
 
-*[[Back to Wiki|Home]]
+* [[NEXT: Overview of the most important items for theme creation|Overview]].
+
+* [[Back to the Theme Developer's Manual|Theme Developer's Manual]].
+
+* [[Back to Wiki|Home]]
