@@ -29,7 +29,7 @@ More information about QT stylesheets here: http://doc.qt.io/qt-5/stylesheet.htm
 ***
 * [[NEXT: How are themes created?|How-are-themes-created]].
 
-*[[Back to the Theme Developer's Manual|Theme Developer's Manual]].
+* [[Back to the Theme Developer's Manual|Theme Developer's Manual]].
 
-*[[Back to Wiki|Home]]
+* [[Back to Wiki|Home]]
 
