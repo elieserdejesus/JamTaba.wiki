@@ -20,9 +20,12 @@ This instructions are contained inside .css files that can added to existing one
 
 * [[Chords.css|Chords]].
 
-These files are distributed in two folders:Common and Themes. The common folder is loaded first with all the basic instructions for a blank theme. Now if you want to change any parameter, this is done in the specific "theme" folder that contains a second set of this same files. This ones will override the "common" settings if this are the same.
+ These nine files are distributed in two folders:Common and Themes, for a total of 18. The common folder is loaded first with all the basic instructions to create a blank theme.
 
-***
+ Now if you want to change some parameters, this is done in the specific "theme" folder that contains a second set of this same files. This ones will override the "common" settings if they are the same.
+
+More information about QT stylesheets here: http://doc.qt.io/qt-5/stylesheet.html
+
 ***
 *[[Back to the Theme Developer's Manual|Theme Developer's Manual]].
 
