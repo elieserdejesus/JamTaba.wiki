@@ -8,7 +8,6 @@ Part I:
 
 Part II:
 * [[The basics syntax of a .css file|css-syntax]].
-
 * [[Show graphically where the changes apply|graphic-summary]].
 
 Part III:
