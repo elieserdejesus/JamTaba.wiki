@@ -1,7 +1,7 @@
 ***
 * [[Previous: What is a theme?|What-is-a-theme]].
 
-* [[NEXT: How are themes created?|How-are-themes-created]].
+* [[NEXT: Where are .css files located?|Where-are-css-files-located]].
 
 * [[Back to the Theme Developer's Manual|Theme Developer's Manual]].
 
