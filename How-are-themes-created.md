@@ -1,3 +1,10 @@
+the basic structure a new theme needs in order to appear in the theme menu is:
+
+1.- 
+2.- Open the Jamtaba.qrc file with plain text editor and create an additional "alias" entry inside with all the path matching the previously created prefix:
+
+[[/images/Theme_Manual/inside_QT_plain_text_editor.jpg|plain text editor]]
+
 ***
 * [[Previous: What is a theme?|What-is-a-theme]].
 
