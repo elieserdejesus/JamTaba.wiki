@@ -31,7 +31,7 @@ Now it's time to edit the content of this .css files.
 ***
 * [[Previous: What is a theme?|What-is-a-theme]].
 
-* [[NEXT: The basics syntax of a .css file|css-syntax]].
+* [[NEXT: The basic syntax of a .css file|css-syntax]].
 
 * [[Back to the Theme Developer's Manual|Theme Developer's Manual]].
 
