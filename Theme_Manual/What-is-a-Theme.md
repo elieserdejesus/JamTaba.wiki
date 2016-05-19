@@ -1,24 +1,6 @@
 A theme is a set of instructions using the QT framework to customize the specific aspects that modify the look of each window (colors, fonts, etc.)
 
-This instructions are contained inside .css files that can added to existing ones. Each theme is constituted of two sets of nine .css files:
-
-* [[BaseTrack.css|BaseTrack]].
-
-* [[NinjamWindow.css|NinjamWindow]].
-
-* [[LocalTrack.css|LocalTrack]].
-
-* [[Dialogs.css|Dialogs]].
-
-* [[General.css|General]].
-
-* [[MainWindow.css|MainWindow]].
-
-* [[PublicRooms.css|PublicRooms]].
-
-* [[Chat.css|Chat]].
-
-* [[Chords.css|Chords]].
+This instructions are contained inside .css files that can added to existing ones. Each theme is constituted of two sets of nine .css files: [[BaseTrack.css|BaseTrack]], [[NinjamWindow.css|NinjamWindow]], [[LocalTrack.css|LocalTrack]], [[Dialogs.css|Dialogs]], [[General.css|General]], [[MainWindow.css|MainWindow]], [[PublicRooms.css|PublicRooms]], [[Chat.css|Chat]] and [[Chords.css|Chords]].
 
  These nine files are distributed in two folders:Common and Themes, for a total of 18. The common folder is loaded first with all the basic instructions to create a blank theme.
 
