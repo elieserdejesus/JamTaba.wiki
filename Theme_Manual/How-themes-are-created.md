@@ -29,7 +29,7 @@ If you followed carefully this steps, then the compiler should add a new entry t
 Now it's time to edit the content of this .css files.
 
 ***
-* [[Previous: What is a theme?|What-is-a-theme]].
+* [[PREVIOUS: What is a theme?|What-is-a-theme]].
 
 * [[NEXT: The basic syntax of a .css file|css-syntax]].
 
