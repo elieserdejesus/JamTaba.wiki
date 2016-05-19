@@ -16,7 +16,7 @@ Now it's time to create the new .css files that will contain your specific chang
 
 If you want to create this files from scratch, then be sure all files have the .css extension and are inside your newly created folder. Once you do this, right click on the new prefix and select "add existing files".
 
-[[/images/Theme_Manual/newprefix3.jpg|new prefix4]]
+[[/images/Theme_Manual/newprefix4.jpg|new prefix4]]
 
 The process is now complete and you should see all the files inside the new prefix this way:
 
