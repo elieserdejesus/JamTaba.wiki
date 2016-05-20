@@ -1,10 +1,10 @@
-A theme is a set of instructions using the QT framework to customize the specific aspects that modify the look of each window (colors, fonts, etc.)
+A theme is basically a set of instructions using the QT framework to customize the specific aspects that modify the look of each window inside Jamtaba (colors, fonts, etc.).
 
-This instructions are contained inside .css files that can added to existing ones. Each theme is constituted of two sets of nine .css files: [[BaseTrack.css|BaseTrack]], [[NinjamWindow.css|NinjamWindow]], [[LocalTrack.css|LocalTrack]], [[Dialogs.css|Dialogs]], [[General.css|General]], [[MainWindow.css|MainWindow]], [[PublicRooms.css|PublicRooms]], [[Chat.css|Chat]] and [[Chords.css|Chords]].
+This instructions are contained inside .css files that can be added to existing ones. A theme is constituted of one set of nine .css files: [[BaseTrack.css|BaseTrack]], [[NinjamWindow.css|NinjamWindow]], [[LocalTrack.css|LocalTrack]], [[Dialogs.css|Dialogs]], [[General.css|General]], [[MainWindow.css|MainWindow]], [[PublicRooms.css|PublicRooms]], [[Chat.css|Chat]] and [[Chords.css|Chords]]. These nine files are placed inside the folder "Themes".
 
- These nine files are distributed in two folders:Common and Themes, for a total of 18. The common folder is loaded first with all the basic instructions to create a blank theme.
+ The common folder is loaded first with all the basic instructions to create a blank theme and the files inside this folder should not be modified.
 
- Now if you want to change some parameters, this is done in the specific "theme" folder that contains a second set of this same files. This ones will override the "common" settings if they are the same.
+ Now if you want to change some parameters, this is done in the specific "theme" folder that contains the set of nine of this same files. This ones will override the "common" settings.
 
 More information about QT stylesheets here: http://doc.qt.io/qt-5/stylesheet.html
 
