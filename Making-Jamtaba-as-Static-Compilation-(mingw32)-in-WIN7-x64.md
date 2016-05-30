@@ -1,4 +1,4 @@
-Static in QT 5.5.1:
+Static (to build the VST plugin) in QT 5.5.1:
 
 This tutorial is based on the method described in this video:
 
@@ -26,11 +26,11 @@ http://qt.mirror.constant.com/archive/qt/5.5/5.5.1/qt-opensource-windows-x86-min
 
 [[/images/QT CMD.jpg|qt cmd]]
 
- and go back one directory using cd.. and then to the `src\qtbase directory` (type **cd src** and then **cd qtbase* to get there).
+ and go back one directory using cd.. and then to the **src\qtbase directory** (type **cd src** and then **cd qtbase** to get there).
 
 Type:
 
-`set Path=C:\Qt\Qt5.5.1\Tools\mingw492_32\bin;C:\Windows\System32;C:\Windows;C:\Python34;C:\Ruby22-x64;C:\Strawberry\perl`
+**set Path=C:\Qt\Qt5.5.1\Tools\mingw492_32\bin;C:\Windows\System32;C:\Windows;C:\Python34;C:\Ruby22-x64;C:\Strawberry\perl**
 
 Be careful to set your own paths. The ones above may be different.
 
