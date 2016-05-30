@@ -6,27 +6,29 @@ https://www.youtube.com/watch?v=Oyb20BAgx0U .
 
  with some modifications related to the Jamtaba specific build.
 ***
-**1.-** Download:
+**1.-** Download and install **QT** complete with all options checked.
 
 http://qt.mirror.constant.com/archive/qt/5.5/5.5.1/qt-opensource-windows-x86-mingw492-5.5.1.exe
 
 ***
-**2.-** First install **QT** complete with all options checked.
-***
-**3.-** Go to `C:\Qt\Qt5.5.1\5.5\Src\qtbase\mkspecs\win32-g++` and edit the **qmake.conf** file. Look for the line `QMAKE_LFLAGS = ` and add `-static` .
+**2.-** Go to `C:\Qt\Qt5.5.1\5.5\Src\qtbase\mkspecs\win32-g++` and edit the **qmake.conf** file. Look for the line `QMAKE_LFLAGS = ` and add `-static` .
 
  It should read something like this:
 
 `QMAKE_LFLAGS = -static` 
 
 ***
-**4.-** Run the QT CMD in the start menu:
+**3.-** Run the QT CMD in the start menu:
 
 [[/images/QT_CMD.jpg|qt cmd]]
 
  and go back one directory using cd.. and then to the **src\qtbase directory** (type **cd src** and then **cd qtbase** to get there).
 
 Type:
+
+**set Path=C:\Qt\Qt5.5.1\Tools\mingw492_32\bin;C:\Windows\System32;C:\Windows;C:\Python34;C:\Ruby22-x64;C:\Strawberry\perl**
+
+and then:
 
 **configure -release -opengl desktop -opensource -confirm-license -static -no-sql-psql -no-sql-mysql -no-sql-odbc -no-sql-tds -no-sql-oci -no-sql-db2 -no-sql-sqlite -no-sql-sqlite2 -no-sql-ibase -no-audio-backend -no-cups -no-nis -no-dbus -nomake examples -nomake tests -platform win32-g++**
 
