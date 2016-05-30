@@ -5,7 +5,6 @@ This tutorial is based on the method described in this video:
 https://www.youtube.com/watch?v=Oyb20BAgx0U .
 
  with some modifications related to the Jamtaba specific build.
-
 ***
 **1.-** Download:
 
@@ -13,7 +12,6 @@ http://qt.mirror.constant.com/archive/qt/5.5/5.5.1/qt-opensource-windows-x86-min
 
 ***
 **2.-** Install **QT** first complete with all options checked, then the rest of the above.
-
 ***
 **3.-** Go to `C:\Qt\Qt5.5.1\5.5\Src\qtbase\mkspecs\win32-g++` and edit the **qmake.conf** file:
 
