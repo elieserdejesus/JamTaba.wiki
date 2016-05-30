@@ -29,7 +29,7 @@ NOTE: For x86 look for the correct phyton, pearl and ruby releases.
 ***
 **4.-** Run the QT CMD in the start menu:
 
-[[/images/QT CMD.jpg|qt cmd]]
+[[/images/QT_CMD.jpg|qt cmd]]
 
  and go back one directory using cd.. and then to the **src\qtbase directory** (type **cd src** and then **cd qtbase** to get there).
 
