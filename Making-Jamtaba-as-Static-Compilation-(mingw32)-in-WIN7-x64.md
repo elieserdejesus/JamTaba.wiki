@@ -22,7 +22,11 @@ http://qt.mirror.constant.com/archive/qt/5.5/5.5.1/qt-opensource-windows-x86-min
 `QMAKE_LFLAGS = -static -static-libgcc` 
 
 ***
-**4.-** Run the QT CMD in the start menu and go back one directory using cd.. and then to the `src\qtbase directory` (type **cd src** and then **cd qtbase* to get there).
+**4.-** Run the QT CMD in the start menu:
+
+[[/images/QT CMD.jpg|qt cmd]]
+
+ and go back one directory using cd.. and then to the `src\qtbase directory` (type **cd src** and then **cd qtbase* to get there).
 
 Type: `set Path=C:\Qt\Qt5.5.1\Tools\mingw492_32\bin;C:\Windows\System32;C:\Windows;C:\Python34;C:\Ruby22-x64;C:\Strawberry\perl`
 
