@@ -42,7 +42,7 @@ Be careful to set your own paths. The ones above may be different.
 ***
 **5.-** Next type:
 
-`configure -static -release -opensource`
+**configure -static -release -opengl desktop -opensource**
 
  and wait until the process finishes....
 
