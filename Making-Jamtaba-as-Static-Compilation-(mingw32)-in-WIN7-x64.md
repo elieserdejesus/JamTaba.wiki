@@ -15,7 +15,7 @@ http://qt.mirror.constant.com/archive/qt/5.5/5.5.1/qt-opensource-windows-x86-min
 ***
 **3.-** Go to `C:\Qt\Qt5.5.1\5.5\Src\qtbase\mkspecs\win32-g++` and edit the **qmake.conf** file:
 
-`"QMAKE_LFLAGS = "` and add `"-static -static-libgcc"` .
+`QMAKE_LFLAGS = ` and add `-static -static-libgcc` .
 
  It should read something like this: .
 
@@ -28,7 +28,9 @@ http://qt.mirror.constant.com/archive/qt/5.5/5.5.1/qt-opensource-windows-x86-min
 
  and go back one directory using cd.. and then to the `src\qtbase directory` (type **cd src** and then **cd qtbase* to get there).
 
-Type: `set Path=C:\Qt\Qt5.5.1\Tools\mingw492_32\bin;C:\Windows\System32;C:\Windows;C:\Python34;C:\Ruby22-x64;C:\Strawberry\perl`
+Type:
+
+`set Path=C:\Qt\Qt5.5.1\Tools\mingw492_32\bin;C:\Windows\System32;C:\Windows;C:\Python34;C:\Ruby22-x64;C:\Strawberry\perl`
 
 Be careful to set your own paths. The ones above may be different.
 
