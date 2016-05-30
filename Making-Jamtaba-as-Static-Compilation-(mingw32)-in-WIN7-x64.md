@@ -42,12 +42,12 @@ Be careful to set your own paths. The ones above may be different.
 ***
 **5.-** Next type:
 
-`configure -release -opensource -confirm-license -static -no-sql-psql -no-sql-mysql -no-sql-odbc -no-sql-tds -no-sql-oci -no-sql-db2 -no-sql-sqlite -no-sql-sqlite2 -no-sql-ibase -no-audio-backend -no-cups -no-nis -no-dbus -nomake examples -nomake tests -platform win32-g++`
+`configure -static -release -opensource`
 
  and wait until the process finishes....
 
 ***
-**6.-** Next type `mingw32-make` and wait. It can take from 30 minutes to hours to finish!
+**6.-** Next type `mingw32-make sub-src` and wait. It can take from 30 minutes to hours to finish!
 
 ***
 **7.-** Run QT and go to the **tools-> Options menu**. In the QT versions tab, select Add and select the file **qmake.exe** from this directory `C:\Qt\Qt5.5.1\5.5\Src\qtbase\bin`
