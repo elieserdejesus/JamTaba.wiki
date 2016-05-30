@@ -6,6 +6,6 @@ Here you'll find useful information to understand more what's Jamtaba about.
 
 * [[Theme Developer's Manual|Theme-Developer's-Manual]].
 
-* [[Making Jamtaba as Static Compilation (mingw32)|Making Jamtaba as Static Compilation (mingw32)]].
+* [[Making Jamtaba as Static Compilation (mingw32) in WIN7 x64|Making Jamtaba as Static Compilation (mingw32) in WIN7 x64]].
 
 * [[f.a.q|f.a.q]].
