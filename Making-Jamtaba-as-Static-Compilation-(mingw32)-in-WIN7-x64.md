@@ -20,7 +20,7 @@ D) http://strawberryperl.com/download/5.22.0.1/strawberry-perl-5.22.0.1-64bit.ms
 NOTE: For **x86** look for the correct **phyton**, **pearl** and **ruby** releases.
 
 ***
-**2.-** Install **QT** first complete with all options checked, them the rest of the above.
+**2.-** Install **QT** first complete with all options checked, then the rest of the above.
 
 ***
 **3.-** Go to `C:\Qt\Qt5.5.1\5.5\Src\qtbase\mkspecs\win32-g++` and edit the **qmake.conf** file:
