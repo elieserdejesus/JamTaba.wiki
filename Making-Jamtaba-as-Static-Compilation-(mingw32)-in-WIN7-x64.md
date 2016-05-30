@@ -70,5 +70,7 @@ d) Debugger : GNU gdb 7.8.
 e) Qt version: Qt 5.5.1 (Src).
 
 ***
+ An alternative way for compiling QT in Static can be found here : https://www.youtube.com/watch?v=chMNUzpN4pw .
+***
 
 * [[Back to Wiki|Home]]
