@@ -8,8 +8,15 @@ https://www.youtube.com/watch?v=Oyb20BAgx0U .
 ***
 **1.-** Download:
 
-http://qt.mirror.constant.com/archive/qt/5.5/5.5.1/qt-opensource-windows-x86-mingw492-5.5.1.exe .
+http://qt.mirror.constant.com/archive/qt/5.5/5.5.1/qt-opensource-windows-x86-mingw492-5.5.1.exe
 
+https://www.python.org/ftp/python/3.4.3/python-3.4.3.amd64.msi
+
+http://dl.bintray.com/oneclick/rubyinstaller/rubyinstaller-2.2.3-x64.exe
+
+http://strawberryperl.com/download/5.22.0.1/strawberry-perl-5.22.0.1-64bit.msi
+
+NOTE: For x86 look for the correct phyton, pearl and ruby releases.
 ***
 **2.-** Install **QT** first complete with all options checked, then the rest of the above.
 ***
