@@ -11,7 +11,7 @@ https://www.youtube.com/watch?v=Oyb20BAgx0U .
 http://qt.mirror.constant.com/archive/qt/5.5/5.5.1/qt-opensource-windows-x86-mingw492-5.5.1.exe
 
 ***
-**2.-** First install **QT** complete with all options checked, then the rest of the above.
+**2.-** First install **QT** complete with all options checked.
 ***
 **3.-** Go to `C:\Qt\Qt5.5.1\5.5\Src\qtbase\mkspecs\win32-g++` and edit the **qmake.conf** file. Look for the line `QMAKE_LFLAGS = ` and add `-static` .
 
