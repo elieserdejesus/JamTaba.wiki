@@ -37,7 +37,7 @@ NOTE: For **x86** look for the correct **phyton**, **pearl** and **ruby** releas
 ***
 **5.-** Set paths:
 
-Once in the CMD console go back one directory using cd.. and then to the src\qtbase directory (type cd src and then cd qtbase to get there )
+Once in the CMD console go back one directory using cd.. and then to the `src\qtbase directory` (type **cd src** and then **cd qtbase* to get there).
 
 Type: `set Path=C:\Qt\Qt5.5.1\Tools\mingw492_32\bin;C:\Windows\System32;C:\Windows;C:\Python34;C:\Ruby22-x64;C:\Strawberry\perl` .
 
