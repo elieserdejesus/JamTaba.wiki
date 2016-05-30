@@ -4,7 +4,7 @@ This tutorial is based on the method described in this video:
 
 https://www.youtube.com/watch?v=Oyb20BAgx0U .
 
- with some modifications relatrd to the Jamtaba specific build.
+ with some modifications related to the Jamtaba specific build.
 
 **1.-** Download:
 
@@ -57,4 +57,5 @@ d) Debugger : GNU gdb 7.8.
 e) Qt version: Qt 5.5.1 (Src).
 
 ***
-* [[Back to the Wiki Page|Home]].
+
+* [[Back to Wiki|Home]]
