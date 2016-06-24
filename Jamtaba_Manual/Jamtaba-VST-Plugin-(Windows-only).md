@@ -18,6 +18,8 @@ If you need to sync you host application to the BPM of the current jam, just cli
 ***
 * [[PREVIOUS: The Ninjam and Help Menus|The-Ninjam-and-Help-Menus]].
 
+* [[NEXT: Apendix|Apendix]].
+
 * [[Back to Jamtaba's user guide menu|Jamtaba's-user-guide]].
 
 * [[Back to Wiki|Home]].
