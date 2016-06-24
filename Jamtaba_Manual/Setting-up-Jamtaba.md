@@ -8,13 +8,15 @@ Now Jamtaba needs to know what Audio Device to use. You can use any USB and FIRE
 
 **Audio Device:** This is your soundcard. Prefer ASIO drivers if possible. You can use ASIO4ALL if your souncard doesn’t have ASIO drivers.
 
-**Inputs and outputs:** This is where you select which inputs and outputs you will be using. Jamtaba supports multichannel soundcards, so it will use as many as you have if you select them. 
+**ASIO panel:** Use this button to open your device's specific ASIO driver configuration window.
 
-**Sample Rate:** This depends on your hardware. Use at least 44100 HZ (CD quality). Your latency will be less with higher sample rates, but you will also need more CPU resources.
+**Inputs and outputs:** This is where you select which inputs and outputs you will be using. Jamtaba supports multichannel soundcards, so it will use as many as you have if you select them. 
 
 **Buffer size:** Use the lowest value possible. If you hear dropouts and clicks, then try increasing one step at a time until the sound is clear. Smaller values use more CPU, but reduce the overall latency of the system. You can tweak this parameter along with the Sample Rate to achieve the best configuration possible for your system. Don’t be afraid to experiment!
 
-**ASIO panel:** Use this button to open your device's specific ASIO driver configuration window.
+**Sample Rate:** This depends on your hardware. Use at least 44100 HZ (CD quality). Your latency will be less with higher sample rates, but you will also need more CPU resources.
+
+**Encoder Quality:** Here you can choose the Ogg Vorbis encoding quality for the local audio. Choose depending on what kind of internet upload speed you have. If you have a standard internet connection, choose NORMAL. If your upload speed is more than 256Kbps you're safe to choose HIGH. On the other hand if you get disconnected often from Jams or you experience other users audio cuts, then try LOW.
 
 Now it’s time to configure your MIDI devices. Connect all your equipment and turn them on. Next step is to select the **MIDI** tab in the **Preferences Menu** (or press **F6** in standalone version). Jamtaba will activate all the devices that appear in the list automatically, but you can uncheck any of them that you don’t want to use with Jamtaba.
 
