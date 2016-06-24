@@ -25,7 +25,7 @@ If you need to connect MIDI devices after you launched Jamtaba, just press F6 (o
 This concludes the configuration of Jamtaba. Now it’s time to learn what’s in the control section.
 
 ***
-* [[PREVIOUS: The Main Page (Overview)|The-Main-Page-(Overview)]].
+* [[PREVIOUS: The Main Window (Overview)|The-Main-Window-(Overview)]].
 
 * [[NEXT: The Control Section|The-Control-Section]].
 
