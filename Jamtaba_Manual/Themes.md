@@ -5,7 +5,7 @@ Themes are an easy way to change how Jamtaba will look like. Just click the Them
 For more information on how to create a theme, see the [[Theme Developer's Manual|Theme-Developer's-Manual]].
 
 ***
-* [[PREVIOUS: View Modes|View-Modes]].
+* [[PREVIOUS: Metering|Metering]].
 
 * [[NEXT: The Ninjam and Help Menus|The-Ninjam-and-Help-Menus]].
 
