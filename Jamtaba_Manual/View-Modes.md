@@ -25,7 +25,7 @@ Use this mode when you need Jamtaba to use the whole screen. It is possible to c
 ***
 * [[PREVIOUS: The Language Menu|The-Language-Menu]].
 
-* [[NEXT: Themes|Themes]].
+* [[NEXT: Metering|Metering]].
 
 * [[Back to Jamtaba's user guide menu|Jamtaba's-user-guide]].
 
