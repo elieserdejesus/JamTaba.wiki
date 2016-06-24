@@ -8,7 +8,13 @@ If you type the chords separated by I, l, !, | (or space) in the chat window or 
 
 Transposing the whole progression is also possible. Just use the ‘#’ and ‘b’ buttons and press the chat icon to post for others to see or use in the chat.
 
-Experimentation with combinations of chords and sepatarators can be very interesting as shown below.
+Experimentation with combinations of chords and sepatarators can be very interesting as shown above.
+
+Finally when you enter a server and others have been using chords in the last hour, a message showing you the chord will appear in the chat window a the top.
+
+[[/images/Jamtaba_Manual/last_chords_used.jpg|last_chords_used]]
+
+ You can click the button to add the progression to your own client.
 
 ***
 * [[PREVIOUS: The Chat Window|The-Chat-Window]].
