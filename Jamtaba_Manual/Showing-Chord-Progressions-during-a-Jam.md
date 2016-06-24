@@ -10,7 +10,9 @@ Transposing the whole progression is also possible. Just use the ‘#’ and ‘
 
 Experimentation with combinations of chords and sepatarators can be very interesting as shown above.
 
-Finally when you enter a server and others have been using chord progressions in the last hour, a message showing you the same chords will appear in the chat window a the top.
+* _**Showing last used chords (if available):**_
+
+ When you enter a server and others have been using chord progressions in the last hour, a message showing you the same chords will appear in the chat window a the top.
 
 [[/images/Jamtaba_Manual/last_chords_used.jpg|last_chords_used]]
 
