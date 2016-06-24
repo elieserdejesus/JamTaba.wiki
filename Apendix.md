@@ -9,7 +9,7 @@ It is possible to set any value between -0.1 and 0.3 directly in the Jamtaba.Jso
 [[/images/Jamtaba_Manual/enc_qual.jpg|encoder quality]].
 
 ***
-* [[PREVIOUS: Jamtaba VST Plugin.|Jamtaba-VST-Plugin]].
+* [[PREVIOUS: Jamtaba VST Plugin|Jamtaba VST Plugin (Windows only)]].
 
 * [[Back to Jamtaba's user guide menu|Jamtaba's-user-guide]].
 
