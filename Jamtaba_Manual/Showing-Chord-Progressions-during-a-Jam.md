@@ -16,7 +16,7 @@ When you enter a server and others have been using chord progressions in the las
 
 [[/images/Jamtaba_Manual/last_chords_used.jpg|last_chords_used]]
 
- You can click the button to add the progression to your own client.
+ You can click the button and "download" the progression to youe local Jamtaba. In this case, as explained above, the progression will be in sync with the whole jam.
 
 ***
 * [[PREVIOUS: The Chat Window|The-Chat-Window]].
