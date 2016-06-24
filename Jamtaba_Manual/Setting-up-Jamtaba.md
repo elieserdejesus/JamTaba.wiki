@@ -16,7 +16,7 @@ Now Jamtaba needs to know what Audio Device to use. You can use any USB and FIRE
 
 **Sample Rate:** This depends on your hardware. Use at least 44100 HZ (CD quality). Your latency will be less with higher sample rates, but you will also need more CPU resources.
 
-**Encoder Quality:** Here you can choose the Ogg Vorbis encoding quality for the local audio. Choose depending on what kind of internet upload speed you have. If you have a standard internet connection, choose NORMAL. If your upload speed is more than 256Kbps you're safe to choose HIGH. On the other hand if you get disconnected often from Jams or you experience other users audio cuts, then try LOW.
+**Encoder Quality:** Here you can choose the Ogg Vorbis encoding quality for the local audio. Choose depending on what kind of internet upload speed you have. If you have a standard internet connection, choose NORMAL. If your upload speed is more than 256Kbps you're safe to choose HIGH. On the other hand if you get disconnected often from Jams or you experience other users audio cuts, then try LOW. This menu is available for the standalone version only at the moment, but whatever value you choose here will be used by both, the VST plugin and the Standalone.
 
 Now it’s time to configure your MIDI devices. Connect all your equipment and turn them on. Next step is to select the **MIDI** tab in the **Preferences Menu** (or press **F6** in standalone version). Jamtaba will activate all the devices that appear in the list automatically, but you can uncheck any of them that you don’t want to use with Jamtaba.
 
