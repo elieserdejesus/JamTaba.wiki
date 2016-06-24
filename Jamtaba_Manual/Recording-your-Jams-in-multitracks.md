@@ -4,6 +4,8 @@ To configure this option first check the “**Save multi tracks**” box and sel
 
 [[/images/Jamtaba_Manual/pref rec.jpg|recording preferences]]
 
+You can choose to record the session using the traditional 'clipsort' file or RPP (both for Reaper) or both.
+
 Now all your jams will be recorded automatically and stored in your local Hard Disk.
 
 If you need to use them you will need another program like Reaper that can read the file that Jamtaba has created. Currently Jamtaba can not be used for offline remixing of your jams.
