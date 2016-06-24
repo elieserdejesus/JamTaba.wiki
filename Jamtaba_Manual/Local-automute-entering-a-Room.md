@@ -4,6 +4,8 @@
 
  To prevent sending unwanted sounds, Jamtaba handles this automatically and doesn’t transmit you signal the first two intervals. You can choose to warm up or check your levels at this time because others will not hear you (Yellow Xmit button). Once the initial phase is completed, the Transmit button will turn Green and you’re sound will begin to be sent to the room.
 
+As a rule of thumb, when you enter a server you can be sure no one can hear what you are playing until you start to hear them play (two complete BPI cycles after you enter).
+
 [[/images/Jamtaba_Manual/preparing.jpg|preparing to transmit]]
 
 ***
