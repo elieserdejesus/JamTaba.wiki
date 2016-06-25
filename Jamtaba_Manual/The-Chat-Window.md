@@ -6,11 +6,11 @@
 
 Jamtaba has a special **Block Chat** option. Just right click on any user's channel in the Ninjam room and choose **Block this user from chat**.
 
-[[/images/Jamtaba_Manual/block_chat_menu.jpg|block chat menu]
+[[/images/Jamtaba_Manual/block_chat_menu.jpg|block chat menu]]
 
  You can use the **B** button next to the username in the chat too. This feature is designed to stop the chat messages feed for that specific user. It will be active even if you change server. Blocked users will display a "block chat icon":
 
-[[/images/Jamtaba_Manual/block_chat_icon.jpg|block chat icon]
+[[/images/Jamtaba_Manual/block_chat_icon.jpg|block chat icon]]
 
  Blocks are reset when quitting the aplication, so next time you launch Jamtaba all sessions will be "block-free".
 
