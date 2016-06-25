@@ -10,13 +10,13 @@ The idea behind a RMS meter is to show the level of the channel closer to what t
 
 _**Show Peak Meter only (F4):**_
 
-This is the traditional way previous versions of Jamtaba show channel levels and the most common way today many D.A.W. software show levels graphically. The intensity of the meter will depend on the channel's highest output level at any instant. Use this option if you need to know the real measurement of the channel's levels.
+This is the traditional way previous versions of Jamtaba show channel levels and the most common way today many D.A.W. software show levels graphically. The intensity of the meter will depend on the channel's highest output level at any instant. Use this option if you need to know the real mathematical measurement of the channel's levels.
 
 [[/images/Jamtaba_Manual/Peak_meter.jpg|Peak meter]]
 
 _**Show Peak+RMS Meters:**_
 
-Select this option id you want both meters shown overlapped:
+Select this option if you want both meters shown overlapped:
 
 [[/images/Jamtaba_Manual/Peak+RMS_meters.jpg|Peak+RMS meters]]
 
