@@ -8,9 +8,11 @@
 
 This values apply to each channel, so if you use two channels in Jamtaba, your bandwidth requirements will double.
 
-It is possible to set any value between -0.1 and 0.3 directly in the Jamtaba.Json or Jamtaba64.json file editing the **encodingQuality** value:
+It is possible to set any value between -0.1 and 0.3 directly in the Jamtaba.json or Jamtaba64.json file editing the **encodingQuality** value:
 
 [[/images/Jamtaba_Manual/enc_qual.jpg|encoder quality]].
+
+Just open the corresponding .json file in a text editor and save. This files are located under **users/_current user_/AppData/Local/Jamtaba 2**. Remember the VST plugin has a separate folder **vstplugins** for this .json file, so be caredful what you'r editing.
 
 * _**Reaper Voice Chat and Session Mode:**_
 
