@@ -1,4 +1,4 @@
-Jamtaba has several level meter options for graphic volume feedback:
+Jamtaba has several level meter options for graphic volume feedback. these can be found under the **View/metering** menu:
 
 _**Show RMS Meter only (F3):**_
 
