@@ -4,6 +4,8 @@
 
 [[/images/Jamtaba_Manual/chat wind new_full.jpg|ALT TEXT]]
 
+Jamtaba has a special **Block Chat** option. Just right click on any user and choose Block from chat. You can use the B button next to the username in the chat.
+
 ***
 * [[PREVIOUS: Other Musicians Controls|Other-Musicians-Controls]].
 
