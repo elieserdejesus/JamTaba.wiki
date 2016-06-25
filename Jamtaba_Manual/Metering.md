@@ -12,6 +12,8 @@ A third option involves showing both meters overlapped.
 
 You can choose to turn on of off the Peak label independently. 
 
+NOTE: This setting affects all channels including the local tracks.
+
 ***
 * [[PREVIOUS: View Modes|View-Modes]].
 
