@@ -8,7 +8,7 @@ Another great feature that comes with Jamtaba is that all the final positions of
 
 * _**Reaper Voice Chat and Session Mode:**_
 
-At the moment if other users are using Reaper in Voice Chat or Session Mode, they will appear in Jamtaba, but they will sound the same as normal mode. See [[Apendix|Apendix]] for more information on this topic.
+At the moment if other users are using Reaper in Voice Chat or Session Mode, they will appear in Jamtaba, but they will sound the same as normal mode. See [[Appendix|Appendix]] for more information on this topic.
 
 ***
 * [[PREVIOUS: Voting BPI/BPM|Voting-BPI-BPM]].
