@@ -1,4 +1,4 @@
-To change the view modes, you have to go to the View Menu. Jamtaba has a very flexible user display with three different ways for you to choose how the Graphic interface is shown.
+ Jamtaba has a very flexible user display with three different ways for you to choose how the Graphic interface is shown. To change the view modes, you have to go to the View Menu and select one of the following options: 
 
 * _**Full View Mode:**_
 
