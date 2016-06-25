@@ -6,6 +6,14 @@ Let’s start with an overview of what you’ll see once you join any server (Pu
 
 Now let’s describe in detail what you will find inside the Jam Room.
 
+**_License agreement button:_**
+
+Press to show the terms of the license of the specific server you've joined:
+
+[[/images/Jamtaba_Manual/license_link_language.jpg|license link language]]
+
+The like inside will open the full license in your native language.
+
 ***
 * [[PREVIOUS: Joining a Private Server|Joining-a-Private-Server]].
 
