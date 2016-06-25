@@ -2,7 +2,7 @@ Jamtaba has several level meter options for graphic volume feedback. these can b
 
 _**Show RMS Meter only (F3):**_
 
-The idea behind a RMS meter is to show the level of the channel closer to what the human ear is perceiving. This is sometimes necessary because some fast attack sounds (i.e. drums) will show very high peak levels, but the actual perceived sound may not be such.
+The idea behind a RMS meter is to show the level of the channel closer to what the human ear is perceiving. This is sometimes necessary because some fast attack sounds (i.e. drums) will show very high peak levels, but the actual perceived sound may not be as such.
 
 [[/images/Jamtaba_Manual/RMS_meter.jpg|RMS meter]]
 
