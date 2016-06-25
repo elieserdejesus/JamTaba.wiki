@@ -1,8 +1,8 @@
 This is an important topic to explain because tempo is one of the most critical elements when creating music, specially among a number of people, so BPM and BPI changes affect the whole mood of a jam and, on the other hand, can destroy the flow of ideas if chosen wrong. 
 
-For example in classical music, the tempo is conducted by the director using a baton. In popular music, the Bass, Drums or the guitar will lead the beat, but in a Ninjam Server it’s done be agreement. Someone proposes a BPI/BPM and the others have to vote yes/no/other. Some Servers use the majority (about 66%) of the vote for the change to be accepted. This is set by the Server Administrator and is under his/her control.
+For example in classical music, the tempo is conducted by the director using a baton. In popular music, the Bass, Drums or the guitar will lead the beat, but in a Ninjam Server it’s done by agreement. Someone proposes a BPI/BPM and the others have to vote yes/no/other. Some Servers use the majority (about 66%) of the vote for the change to be accepted. This is set by the Server Administrator and is under his/her control.
 
-The typical way to vote in the chat window is to use the following format : **!vote BPI 32** or **!vote BPM 110**. In Jamtaba when you use the BPI/ BPM box it sends the request to the room automatically, so you don’t need to type the whole thing in the chat. A Chat notificaton will ask for more votes for the value to change:
+The typical way to vote in the chat window is to use the following format : **!vote BPI 32** or **!vote BPM 110**. In Jamtaba when you use the BPI/ BPM box it sends the request to the room automatically, so you don’t need to type the whole thing in the chat. A notification will appear asking for more votes if the value is to be changed:
 
 [[/images/Jamtaba_Manual/combo_voting2.jpg|combo_voting2]]
 
