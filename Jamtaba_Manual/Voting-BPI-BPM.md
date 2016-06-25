@@ -10,9 +10,9 @@ The typical way to vote in the chat window is to use the following format : **!v
 
 [[/images/Jamtaba_Manual/combo_voting.jpg|combo_voting]]
 
-If the new value is accepted  by others, the server will show a notification that the value has been reset. You'll see the value change to the new value in the combo box and the color return to normal, but if the voting time expires and the votes were not enough for a change, then the combo box number will return to previous value and the color will return to normal too.
+If the new value is accepted  by others, the server will show a notification that the value has been reset. You'll see the value change to the new one in the combo box and the color return to normal, but if the voting time expires and the votes were not enough for a change, then the combo box number will return to previous value and the color will return to normal automatically.
 
-If you want to know the current BPM and BPI used in a server before joining, this information is located here:
+If you want to know the current BPM and BPI used in a server before joining, this information is located in the main window here:
 
 [[/images/Jamtaba_Manual/room info.jpg|room info]]
 
