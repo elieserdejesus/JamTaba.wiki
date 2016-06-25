@@ -4,7 +4,11 @@ This is useful because not everyone has the same perception of the different ins
 
 [[/images/Jamtaba_Manual/Musicians_FULL.jpg|other musicians]]
 
-Another great feature that comes with Jamtaba is that all the final positions of volume, pan, mute and boost of each individual track during a Jam are stored in a file for later use. This information is saved automatically. 
+Another great feature that comes with Jamtaba is that all the final positions of volume, pan, mute and boost of each individual track during a Jam are stored in a file for later use. This information is saved automatically.
+
+_**Reaper Voice Chat and Session Mode:**_
+
+At the moment if other users are using Reaper in Voice Chat or Session Mode, they will appear in Jamtaba, but they will sound the same as normal mode. See [[Apendix|Apendix]] for more information on this topic.
 
 ***
 * [[PREVIOUS: Voting BPI/BPM|Voting-BPI-BPM]].
