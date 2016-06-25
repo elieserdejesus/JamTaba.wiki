@@ -1,6 +1,6 @@
 In Jamtaba you can use two types of level meters for graphic volume feedback:
 
-_**RMS Meter (F3):**_
+_**Show RMS Meter only (F3):**_
 
 The idea behind a RMS meter is to show the level of the channel closer to what the human ear is perceiving. This is sometimes necessary because some fast attack sounds (i.e. drums) will show very high peak levels, but the actual perceived sound may not be such.
 
@@ -8,15 +8,19 @@ The idea behind a RMS meter is to show the level of the channel closer to what t
 
  Select this metering method if you find it hard to compare levels from different channels using the peak meter option. For more information on this topic see [[Appendix|Appendix]]
 
-_**Peak Meter (F4):**_
+_**Show Peak Meter only (F4):**_
 
 This is the traditional way previous versions of Jamtaba show channel levels and the most common way today many D.A.W. software show levels graphically. The intensity of the meter will depend on the channel's highest output level at any instant. Use this option if you need to know the real measurement of the user's levels.
 
 [[/images/Jamtaba_Manual/Peak_meter.jpg|Peak meter]]
 
-A third option involves showing both meters overlapped.
+_**Show Peak+RMS Meters:**_
 
-You can choose to turn on of off the Peak label independently. 
+Select this option id you want both meters shown overlapped:
+
+[[/images/Jamtaba_Manual/Peak+RMS_meters.jpg|Peak+RMS meters]]
+
+You can choose to turn on or off the max peak label independently from any of the options above checking or unchecking the  **show max peak** option in the same menu. 
 
 NOTE: This setting affects all channels including the local tracks.
 
