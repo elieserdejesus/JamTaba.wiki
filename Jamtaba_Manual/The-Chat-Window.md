@@ -12,6 +12,10 @@ Jamtaba has a special **Block Chat** option. Just right click on any user's chan
 
 [[/images/Jamtaba_Manual/block_chat_icon.jpg|block chat icon]]
 
+and a chat notification (only visible for the user that's actually making the block. **No other users will be notified**):
+
+[[/images/Jamtaba_Manual/block_chat_notif.jpg|block chat notification]]
+
  Blocks are reset when quitting the aplication, so next time you launch Jamtaba all sessions will be "block-free".
 
 ***
