@@ -12,7 +12,7 @@ The Help Menu
 
 Here Click this option to see the current version of Jamtaba.
 
-[[/images/Jamtaba_Manual/current.jpg|current]]
+[[/images/Jamtaba_Manual/current_version.jpg|current]]
 
 ***
 * [[PREVIOUS: Themes|Themes]].
