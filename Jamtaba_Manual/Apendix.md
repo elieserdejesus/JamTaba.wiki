@@ -1,3 +1,4 @@
+***
 * _**Ogg Vorvis Encoding quality:**_
 
 * LOW is **-q -0.1**; upload bandwidth requirements:	~48 – ~64 Kbit/s.
@@ -14,6 +15,7 @@ It is possible to set any value between -0.1 and 0.3 directly in the Jamtaba.jso
 
 Just open the corresponding .json file in a text editor and save. This files are located under **users/_current user_/AppData/Local/Jamtaba 2**. Remember the VST plugin has a separate folder **vstplugins** for this .json file, so be caredful what you'r editing.
 
+***
 * _**Reaper Voice Chat and Session Mode:**_
 
 This are special modes Reaper uses for different purposes. Jamtaba can recognize users using these modes, but they will work the same as normal users.
