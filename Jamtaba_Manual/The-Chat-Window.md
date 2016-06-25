@@ -12,7 +12,7 @@ Jamtaba has a special **Block Chat** option. Just right click on any user's chan
 
 [[/images/Jamtaba_Manual/block_chat_icon.jpg|block chat icon]
 
-All blocks are reset when quitting Jamtaba, so next sessions will always be "block-clean".
+ Blocks are reset when quitting the aplication, so next time you launch Jamtaba all sessions will be "block-free".
 
 ***
 * [[PREVIOUS: Other Musicians Controls|Other-Musicians-Controls]].
