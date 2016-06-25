@@ -10,7 +10,7 @@ When you start Jamtaba for the first time, the instrument name for one or two ch
 
 Please remember that process of encoding the audio stream to be sent over the internet is a very CPU intensive process, so for slow computers the use of one channel (and one subchannel if you need) only is recommended.
 
-Another important thing to keep in mind is that the use of two channels doubles the amount of upload bandwidth required. This means that if you have a slow internet connection you should use one channel (plus one subchannel) only. For more information on this topic, please go to the item "Encoder Quality" in the [[Setting up Jamtaba|Setting-up-Jamtaba]] and [[Appendix|Appendix]] pages.
+Another important thing to keep in mind is that the use of two channels doubles the amount of upload bandwidth required. This means that if you have a slow internet connection you should use one channel (plus one subchannel) only. For more information on this topic, please go to the item **Encoder Quality** in the [[Setting up Jamtaba|Setting-up-Jamtaba]] and [[Appendix|Appendix]] pages.
 
 * _**Input Channel Presets:**_
 
