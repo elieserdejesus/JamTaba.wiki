@@ -16,9 +16,11 @@ This is the traditional way previous versions of Jamtaba show channel levels and
 
 _**Show Peak+RMS Meters:**_
 
+[[/images/Jamtaba_Manual/Peak+RMS_meters.jpg|Peak+RMS meters]]
+
 Select this option if you want both meters shown overlapped:
 
-[[/images/Jamtaba_Manual/Peak+RMS_meters.jpg|Peak+RMS meters]]
+[[/images/Jamtaba_Manual/Peak+RMS_levels.jpg|Peak+RMS levels]]
 
 You can choose to turn on or off the max peak label independently from any of the options above checking or unchecking the  **show max peak** option in the same menu. 
 
