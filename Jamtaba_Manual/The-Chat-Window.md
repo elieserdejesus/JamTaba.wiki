@@ -4,7 +4,7 @@
 
 [[/images/Jamtaba_Manual/chat wind new_full.jpg|chat window]]
 
-Jamtaba has a special **Block Chat** option. Just right click on any user's channel in the Ninjam room and choose **Block this user from chat**.
+Jamtaba has a special **Block Chat** option. Just right click on any user's channel in the Ninjam room and choose **Block _user_ in chat**.
 
 [[/images/Jamtaba_Manual/block_chat_menu.jpg|block chat menu]]
 
