@@ -6,19 +6,21 @@ The typical way to vote in the chat window is to use the following format : **!v
 
 [[/images/Jamtaba_Manual/combo_voting2.jpg|combo_voting2]]
 
- When the changes are accepted by others, the server will show a notification that the value has been reset. In this case you'll see the BPM/BPI value from the combo box change to color **RED** during the time the voting is still going on:
+ In this case you'll see the BPM/BPI value from the combo box change to color **RED** during the time the voting is still going on:
 
 [[/images/Jamtaba_Manual/combo_voting.jpg|combo_voting]]
 
-If the new value is accepted, then you'll see the value cahange and the color return to normal, but if the voting time expires, the combo box value will return to previous and the color will reuturn to normal.
+If the new value is accepted  by others, the server will show a notification that the value has been reset. You'll see the value change to the new value in the combo box and the color return to normal, but if the voting time expires and the votes were not enough for a change, then the combo box number will return to previous value and the color will return to normal too.
 
-If you want to know the current BPM and BPI used in a server, this information is located here if you have not joined yet:
+If you want to know the current BPM and BPI used in a server before joining, this information is located here:
 
 [[/images/Jamtaba_Manual/room info.jpg|room info]]
 
-and here if you're inside a server:
+and there's feedback inside the server too:
 
 [[/images/Jamtaba_Manual/room info2.jpg|room info2]]
+
+As you can see, Jamtaba has lots of ways to know what's going on inside and outside a jam room.
 
 ***
 * [[PREVIOUS: The Metronome use Explained|The-Metronome-use-Explained]].
