@@ -1,4 +1,4 @@
-Ogg Vorvis Encoding quality:
+* _**Ogg Vorvis Encoding quality:**_
 
 * LOW is **-q -0.1**; upload bandwidth requirements:	~48 – ~64 Kbit/s.
 
@@ -8,9 +8,19 @@ Ogg Vorvis Encoding quality:
 
 This values apply to each channel, so if you use two channels in Jamtaba, your bandwidth requirements will double.
 
-It is possible to set any value between -0.1 and 0.3 directly in the Jamtaba.Json or Jamtaba64.json file editing the **encodingQuality** value:
+It is possible to set any value between -0.1 and 0.3 directly in the Jamtaba.json or Jamtaba64.json file editing the **encodingQuality** value:
 
 [[/images/Jamtaba_Manual/enc_qual.jpg|encoder quality]].
+
+Just open the corresponding .json file in a text editor and save. This files are located under **users/_current user_/AppData/Local/Jamtaba 2**. Remember the VST plugin has a separate folder **vstplugins** for this .json file, so be caredful what you'r editing.
+
+* _**Reaper Voice Chat and Session Mode:**_
+
+This are special modes Reaper uses for different purposes. Jamtaba can recognize users using these modes, but they will work the same as normal users.
+
+_Voice Chat_: This mode is used when you need the server to send the audio to the clients immediately after it's received. This will make it impossible for the user to jam normally because the latency will not be adjusted according to BPI. Others will hear the audio out of sync. The purpose of this mode is for telephone-like conversations over ninjam.
+
+_Session Mode_: This mode is designed for online collaborations using reaper. Users using Session Mode will be able to Jam with Jamtaba users, but Jamtaba will override session mode and they will be heard in the same way as if the were in normal mode.  
 
 ***
 * [[PREVIOUS: Jamtaba VST Plugin|Jamtaba VST Plugin (Windows only)]].
