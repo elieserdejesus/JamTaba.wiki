@@ -1,4 +1,4 @@
-Themes are an easy way to change how Jamtaba will look like. Just click the Theme Menu and choose one.
+Themes are an easy way to change how Jamtaba will look like. Currently there's three themes available: Black, Flat and Rounded. Just select the one you like to use in the **Theme** Menu and it will load instantly.
 
 [[/images/Jamtaba_Manual/theme menu.jpg|theme menu]]
 
