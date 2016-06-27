@@ -7,7 +7,7 @@
 
 * HIGH is **-q 0.3**; upload bandwidth requirements:	~112 – ~128 Kbit/s.
 
-This values apply to each channel, so if you use two channels in Jamtaba, your bandwidth requirements will double.
+This values apply to each channel, so if you use two channels in Jamtaba, your bandwidth requirements will double. Overall our tests have shown that NORMAL is an adequate encoding quality for most instruments, but feel free to experiment with the HIGH setting if you feel you need an extra quality sound.
 
 It is possible to set any value between -0.1 and 0.3 directly in the Jamtaba.json or Jamtaba64.json file editing the **encodingQuality** value:
 
