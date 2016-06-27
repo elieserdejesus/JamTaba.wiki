@@ -1,3 +1,5 @@
+....under construction....
+
  There are many different instructions that can be used to create themes. In Jamtaba we'll use a limited set and this manual will focus on specific commands used to change fonts, backgrounds and text colors. For more information about the syntax or if you want to learn advanced features not explained here, please check this link http://doc.qt.io/qt-5/stylesheet-syntax.html
 
  Common examples are buttons. Basically here you have text, background and border colors and the syntax in these cases is:
