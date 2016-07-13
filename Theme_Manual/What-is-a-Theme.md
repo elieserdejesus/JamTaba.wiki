@@ -1,6 +1,26 @@
 A theme is basically a set of instructions using the QT framework to customize the specific aspects that modify the look of each window inside Jamtaba (colors, fonts, etc.).
 
-This instructions are contained inside .css files that can be added to existing ones. A theme is constituted of one set of nine .css files: [[BaseTrack.css|BaseTrack]], [[NinjamWindow.css|NinjamWindow]], [[LocalTrack.css|LocalTrack]], [[Dialogs.css|Dialogs]], [[General.css|General]], [[MainWindow.css|MainWindow]], [[PublicRooms.css|PublicRooms]], [[Chat.css|Chat]] and [[Chords.css|Chords]]. These nine files are placed inside the folder "Themes".
+This instructions are contained inside .css files that can be added to existing ones. A theme is constituted of one set of nine .css files:
+
+[[BaseTrack.css|BaseTrack]]
+
+[[NinjamWindow.css|NinjamWindow]]
+
+[[LocalTrack.css|LocalTrack]]
+
+[[Dialogs.css|Dialogs]]
+
+[[General.css|General]]
+
+[[MainWindow.css|MainWindow]]
+
+[[PublicRooms.css|PublicRooms]]
+
+[[Chat.css|Chat]]
+
+[[Chords.css|Chords]]
+
+ These nine files are placed inside the folder "Themes".
 
  The common folder is loaded first with all the basic instructions to create a blank theme and the files inside this folder should not be modified.
 
