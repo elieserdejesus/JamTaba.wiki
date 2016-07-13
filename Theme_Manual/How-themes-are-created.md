@@ -26,7 +26,7 @@ If you followed carefully this steps, then the compiler should add a new entry t
 
 [[/images/Theme_Manual/theme_new_entry.jpg|theme new entry]]
 
- At this point it is recommended that the new files are committed and pushed to the remote repository. See next section to edit the content of this last .css files. 
+ At this point it is recommended that the new files are committed and pushed to the remote repository. See next section to edit the contents of this last .css files. 
 
 ***
 * [[PREVIOUS: What is a theme?|What-is-a-theme]].
