@@ -18,6 +18,10 @@ and a chat notification (only visible for the user that's actually making the bl
 
  Blocks are reset when quitting the aplication, so next time you launch Jamtaba all sessions will be "block-free".
 
+**NOTE:** Some public server accept the same login names for more than one user. In this case blocking will apply to all users that share the same name. 
+
+ Another case could be if your name is the same as the one you're trying to block. Here the **B** button will not appear in the chat next to the username, so to block the user you'll need to right click the corresponding channel and select **block user** instead.
+
 ***
 * [[PREVIOUS: Other Musicians Controls|Other-Musicians-Controls]].
 
