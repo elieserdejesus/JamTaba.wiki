@@ -1,6 +1,6 @@
 Welcome to the Jamtaba Experience User's Guide..
 
-Here you will find detailed information about all the powerful features that Jamtaba (currently version 2.0.15) has to offer. Click on any specific topic or [[take the whole tour|Introduction]] and start from the beginning. Happy reading!
+Here you will find detailed information about all the powerful features that Jamtaba (currently version 2.0.16) has to offer. Click on any specific topic or [[take the whole tour|Introduction]] and start from the beginning. Happy reading!
 
 * [[Introduction|Introduction]].
 * [[Installation|Installation]].
