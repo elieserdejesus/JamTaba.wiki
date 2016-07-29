@@ -18,7 +18,7 @@ Just open the corresponding .json file in a text editor and save. This files are
 ***
 * _**Editing the private servers list in combobox:**_
 
-Is you need to edit or remove any server name from the list that appear in the private server combobox, you'll have to do it manually. This entry can be found in the corresponding **.json** file:
+If you need to edit the url or remove any server name from the list that appear in the private server combobox, you'll have to do it manually. This entry can be found in the corresponding **.json** file:
 
 [[/images/Jamtaba_Manual/pr_serv_list.jpg|private server list]].
 
