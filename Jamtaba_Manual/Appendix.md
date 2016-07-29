@@ -16,6 +16,14 @@ It is possible to set any value between -0.1 and 0.3 directly in the Jamtaba.jso
 Just open the corresponding .json file in a text editor and save. This files are located under **users/_current user_/AppData/Local/Jamtaba 2**. Remember the VST plugin has a separate **vstplugin** folder for this .json file, so be careful which one you're editing.
 
 ***
+* _**Editing the private servers list in combobox:**_
+
+Is you need to edit or remove any server name from the list that appear in the private server combobox, you'll have to do it manually. This entry can be found in the corresponding **.json** file:
+
+[[/images/Jamtaba_Manual/pr_serv_list.jpg|private server list]].
+
+Remember that new servers are added automatically when typing new ones and connecting. No need to edit in this case.
+***
 * _**Reaper Voice Chat and Session Mode:**_
 
 This are special modes Reaper uses for different purposes. Jamtaba can recognize users using these modes, but they will work the same as normal users.
