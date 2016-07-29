@@ -33,7 +33,7 @@ _Voice Chat_: This mode is used when you need the server to send the audio to th
 _Session Mode_: This mode is designed for online collaborations using reaper. Users using Session Mode will be able to Jam with Jamtaba users, but Jamtaba will override session mode and they will be heard in the same way as if the were in normal mode.
   
 ***
-_**RMS Meter:**_
+*_**RMS Meter:**_
 
 RMS (root means square) is a type of measurement for a waveform equivalent to it's direct current that would produce the same power dissipation. It is used as an alternative to peak meters because it shows a more "natural" visual feedback.
 
