@@ -11,6 +11,4 @@ In this section we will explain what Themes are for, what structure they use ins
 * [[Overview of the most important items for theme creation (under construction)|Overview]].
 
 ***
-* [[Back to the Theme Developer's Manual|Theme Developer's Manual]].
-
 * [[Back to Wiki|Home]]
