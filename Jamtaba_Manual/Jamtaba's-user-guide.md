@@ -1,6 +1,6 @@
 Welcome to the Jamtaba Experience User's Guide..
 
-Here you will find detailed information about all the powerful features that Jamtaba (currently version 2.0.16) has to offer. Click on any specific topic or [[take the whole tour|Introduction]] and start from the beginning. Happy reading!
+Here you will find detailed information about all the powerful features that come with Jamtaba. Click on any specific topic or [[take the whole tour|Introduction]] and start from the beginning. Happy reading!
 
 * [[Introduction|Introduction]].
 * [[Installation|Installation]].
@@ -25,6 +25,8 @@ Here you will find detailed information about all the powerful features that Jam
 * [[The Ninjam and Help Menus|The-Ninjam-and-Help-Menus]].
 * [[Jamtaba VST Plugin|Jamtaba VST Plugin (Windows only)]].
 * [[Appendix|Appendix]].
+
+This manual is based on version 2.0.16
 
 ***
 * [[Back to Wiki|Home]].
