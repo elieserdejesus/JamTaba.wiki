@@ -5,7 +5,7 @@ Here you will find detailed information about all the powerful features Jamtaba 
 * [[Introduction|Introduction]].
 * [[Installation|Installation]].
 * [[The Main Window (Overview)|The-Main-Window-(Overview)]].
-* [[Setting up Jamtaba|Setting-up-Jamtaba]].
+* [[Setting up Jamtaba (Standalone version only)|Setting-up-Jamtaba]].
 * [[The Control Section|The-Control-Section]].
 * [[Additional Channels and Subchannels|Additional-Channels-and-Subchannels]].
 * [[Recording your Jams in multitracks|Recording-your-Jams-in-multitracks]].
