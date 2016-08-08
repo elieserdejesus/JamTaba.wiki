@@ -20,7 +20,7 @@ NOTE: The VST plugin has a separate **vstplugin** folder for this **Jamtaba.json
 ***
 * _**Deleting Presets:**_
 
-If you need to delete a preset or change it's name you need to locate the **presets** folder located under **users/_current user_/AppData/Local/Jamtaba 2** using a file manager application and edit or delete the **.json** file name.
+If you need to delete a preset or change it's name you need to locate the **presets** folder located under **users/_current user_/AppData/Local/Jamtaba 2** using a file manager application and edit or delete the **.json** file name corresponding to the preset you need to modify.
 
 ***
 * _**Editing the private servers list in combobox:**_
