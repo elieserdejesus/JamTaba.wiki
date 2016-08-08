@@ -1,5 +1,5 @@
 ***
-* _**Ogg Vorvis Encoding quality:**_
+* _**Ogg Vorbis Encoding quality:**_
 
 * LOW is **-q -0.1**; upload bandwidth requirements:	~48 – ~64 Kbit/s.
 
