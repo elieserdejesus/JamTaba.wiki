@@ -25,11 +25,14 @@ If you need to delete a preset or change it's name you need to locate the **pres
 ***
 * _**Editing the private servers list in combobox:**_
 
-If you need to edit the url or remove any server name from the list that appear in the private server combobox, you'll have to do it manually. This entry can be found in the corresponding **.json** file (as explained above):
+If you need to edit the url or remove any server name from the list that appear in the private server combobox, you'll have to do it manually. This entry can be found in the corresponding **Jamtaba.json** or **Jamtaba64.json** file under **users/_current user_/AppData/Local/Jamtaba 2**:
 
 [[/images/Jamtaba_Manual/pr_serv_list.jpg|private server list]].
 
 Remember that new servers are added automatically when typing new ones and connecting. No need to edit in this case.
+
+NOTE: The VST plugin has a separate **vstplugin** folder for this **Jamtaba.json** or **Jamtaba64.json** file that has independent settings, so be careful which one you're editing (standalone or VST Plugin).
+
 ***
 * _**Reaper Voice Chat and Session Mode:**_
 
