@@ -21,7 +21,7 @@ Menu or click **Load Preset** to use a previously stored file.
 
 [[/images/Jamtaba_Manual/presets menu2.jpg|presets menu2]]
 
-If you need to use a clean track, just click **Reset Track Controls** and start from scratch.
+If you need to use a clean track, just click **Reset Track Controls** and start from scratch. Deleting presets has to be done manually. See [[Appendix|Appendix]] for more information.
 
 * _**The Midi Tools Button:**_
 
