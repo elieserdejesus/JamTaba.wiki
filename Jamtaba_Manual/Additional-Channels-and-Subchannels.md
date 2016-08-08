@@ -6,6 +6,8 @@ There’s an option for removing channels and sub channels too!
 
 [[/images/Jamtaba_Manual/presets menu.jpg|presets menu]]
 
+NOTE: Sub channels are not available in the VST Plugin version.  
+
 When you start Jamtaba for the first time, the instrument name for one or two channels will be blank showing "channel name" in your local tracks. Just enter what's your instrument's name for others to see during a jam or anything you want (i.e Web Page, Twitter or facebook adress, etc).
 
 Please remember that process of encoding the audio stream to be sent over the internet is a very CPU intensive process, so for slow computers the use of one channel (and one subchannel if you need) only is recommended.
@@ -14,7 +16,7 @@ Another important thing to keep in mind is that the use of two channels doubles 
 
 * _**Input Channel Presets:**_
 
-Presets are very useful when you want to keep your input channel’s configuration for later use. To do this, just click **Save Preset** and choose a name for the file and the location in your Hard Disk. To Load a Preset choose from the side
+Presets are very useful when you want to keep your input channel’s configuration for later use. Saved presets include VST Plugins used, faders and pan positions and channels names. To do this, just click **Save Preset** and choose a name for the file and the location in your Hard Disk. To Load a Preset choose from the side
 Menu or click **Load Preset** to use a previously stored file.
 
 [[/images/Jamtaba_Manual/presets menu2.jpg|presets menu2]]
