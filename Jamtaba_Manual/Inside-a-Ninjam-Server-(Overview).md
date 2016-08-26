@@ -12,7 +12,7 @@ By default Jamtaba shows a Vertical Layout which means all other musicians' cont
 
 [[/images/Jamtaba_Manual/vertical_layout.jpg|Vertical Layout]]
 
-, but if you need them to be horizontal (as in reaNINJAM, for example), just click and it should change to this:
+But if you need them to be horizontal (as in reaNINJAM, for example), just click and it should change to this:
 
 [[/images/Jamtaba_Manual/horizontal_layout.jpg|horizontal Layout]]
 
