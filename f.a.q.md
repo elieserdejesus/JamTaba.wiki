@@ -1,6 +1,6 @@
 + :bomb: **Minimum system requirements ?**
 (From what we know now from users ) : 
- + Windows :  a Pentium 4 2.26 GHZ, windows xp sp3 , AGP VGA card ( for plugin version) , (@) **Asio compatible sound card**
+ + Windows :  windows xp sp3+ (multicore recommended), (@) **Asio compatible sound card**
  + Mac Osx : Mac OSX 10.7+ (64 bits and Cocoa)
  + All systems : Internet Connection ( Fast if you can ... )
 
@@ -11,8 +11,8 @@ It's free !
 
 + :package: **Where to download Jamtaba ?** 
 
- +In our Git Release page : https://github.com/elieserdejesus/JamTaba/releases/tag/v2.0.5   
- +or at the official web site : http://jamtaba-music-web-site.appspot.com/
+ +In our Git Release page : https://github.com/elieserdejesus/JamTaba/releases
+ +or at the official web site : http://jamtaba.com/
 
 + :apple: **A plugin for MAC users ?**
 Vst and Au are different techs , we can't work on that actually .
