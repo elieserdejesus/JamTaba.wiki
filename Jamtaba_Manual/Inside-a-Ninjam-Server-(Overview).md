@@ -6,7 +6,7 @@ Let’s start with an overview of what you’ll see once you join any server (Pu
 
 Now let’s describe in detail what you will find inside the Jam Room.
 
-**_Horizontal/Vertical Layout buttons:_**
+* **_Horizontal/Vertical Layout buttons:_**
 
 By default Jamtaba shows a Vertical Layout which means all other musicians' controls will appear just like a traditional mixing board:
 
@@ -16,11 +16,11 @@ But if you need them to be horizontal (as in reaNINJAM, for example), just click
 
 [[/images/Jamtaba_Manual/horizontal_layout.jpg|horizontal Layout]]
 
-**_Wide/Narrow Tracks buttons:_**
+* **_Wide/Narrow Tracks buttons:_**
 
 Wide Tracks are the default option, but if you need more space you can gain a little more by using Narrow tracks.
 
-**_License agreement button:_**
+* **_License agreement button:_**
 
 Press to show the terms of the license of the specific server you've joined:
 
