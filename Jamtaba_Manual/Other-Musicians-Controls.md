@@ -6,6 +6,10 @@ This is useful because not everyone has the same perception of the different ins
 
 Another great feature that comes with Jamtaba is that all the final positions of volume, pan, mute and boost of each individual track during a Jam are stored in a file for later use. This information is saved automatically.
 
+* _**Low Cut Filter:**_
+
+Also called **High pass filter** will cut all frequencies below 200 Hz. Use this to shape the sound of Boomy guitars or keybords so the Bass instruments sound clearer.
+
 * _**Reaper Voice Chat and Session Mode:**_
 
 At the moment if other users are using Reaper in Voice Chat or Session Mode, they will appear in Jamtaba, but they will sound the same as normal mode. See [[Appendix|Appendix]] for more information on this topic.
