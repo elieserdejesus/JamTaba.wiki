@@ -18,7 +18,7 @@ By default Jamtaba shows a Vertical Layout which means all other musicians' cont
 
 **_Wide/Narrow Tracks buttons:_**
 
-Wide Tracks are the default option, but if you need more space you can gain a little more but using Narrow tracks.
+Wide Tracks are the default option, but if you need more space you can gain a little more by using Narrow tracks.
 
 **_License agreement button:_**
 
