@@ -24,6 +24,7 @@ You can submit ideas or report issues here : https://github.com/elieserdejesus/J
 Thanks and good jams ! 
   
 [[/images/Jamtaba_icon.jpg|jamtaba icon]].
+
 Jamtaba's Team
 
 ***
