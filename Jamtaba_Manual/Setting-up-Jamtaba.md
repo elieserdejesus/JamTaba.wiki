@@ -22,7 +22,7 @@ Now it’s time to configure your MIDI devices. Connect all your equipment and t
 
 [[/images/Jamtaba_Manual/midi pref 2.0.14.jpg|midi preferences]]
 
-If you need to connect MIDI devices after you launched Jamtaba, just press F6 (open the MIDI Preferences) anytime and the new ones will be detected auomatically. Press Ok and they wil become available in your local track
+If you need to connect MIDI devices after you launched Jamtaba, just press F6 (open the MIDI Preferences) anytime and the new ones will be detected auomatically. Press Ok and they wil become available in your local track.
 
 This concludes the configuration of Jamtaba. Now it’s time to learn what’s in the control section.
 
