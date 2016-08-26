@@ -8,7 +8,7 @@ Another great feature that comes with Jamtaba is that all the final positions of
 
 * _**Low Cut Filter:**_
 
-Also called **High pass filter** will cut all frequencies below 200 Hz. Use this to shape the sound of fat guitars or keyboards so the Bass instruments sound clearer.
+Also called **High pass filter** will cut all frequencies below 220 Hz. Use this button to shape the sound of fat guitars or keyboards so other Bass instruments don't loose definition.
 
 * _**Reaper Voice Chat and Session Mode:**_
 
