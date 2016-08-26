@@ -8,11 +8,11 @@ Some examples:
 
 Japanese:
 
-[[/images/Jamtaba_Manual/jamtaba_japanese.png|jamtaba_japanese]]
+[[/images/Jamtaba_Manual/jamtaba_japanese.png|jamtaba japanese]]
 
 Spanish:
 
-[[/images/Jamtaba_Manual/jamtaba_español.png|jamtaba_espanol]]
+[[/images/Jamtaba_Manual/jamtaba_espanol.png|jamtaba_español]]
 ***
 * [[PREVIOUS: Local automute entering a Room|Local-automute-entering-a-Room]].
 
