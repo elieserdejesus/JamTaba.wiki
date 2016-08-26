@@ -1,6 +1,6 @@
 + :bomb: **Minimum system requirements ?**
 (From what we know now from users ) : 
- + Windows :  windows xp sp3+ (multicore recommended), (@) **Asio compatible sound card**
+ + Windows :  Windows XP sp3+ (multicore recommended), (@) **Asio compatible sound card**
  + Mac Osx : Mac OSX 10.7+ (64 bits and Cocoa)
  + All systems : Internet Connection ( Fast if you can ... )
 
@@ -23,7 +23,7 @@ You can submit ideas or report issues here : https://github.com/elieserdejesus/J
 
 Thanks and good jams ! 
   
-[[/images/Jamtaba_icon.jpg|jamtaba icon]].
+[[/images/jamtaba_icon.jpg|jamtaba icon]].
 
 Jamtaba's Team
 
