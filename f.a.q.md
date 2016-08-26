@@ -6,9 +6,6 @@
 
  (@)If your soundcard is not powered by an Asio Driver , don't worry ! Use [Asio4All](http://www.asio4all.com/) .
 
-+ :dollar: **How much it cost ?**
-It's free !
-
 + :package: **Where to download Jamtaba ?** 
 
  +In our Git Release page : https://github.com/elieserdejesus/JamTaba/releases
@@ -22,18 +19,11 @@ http://www.synthtopia.com/content/2012/12/28/free-app-lets-you-run-windows-vsts-
 ***
 
 ##How can i help ?
-If you want to contribute , please join Elieser , Jonjamcam or Ezee  .
-You can also submit ideas or report issues here : https://github.com/elieserdejesus/JamTaba/issues
-
-We have a temporary chat where we use to discuss , feel free to join us at :
-http://makeitezeeah.esy.es/jamtabachat/
-
-If you are a coder , feel free to look at our Doxygen doc : 
-http://makeitezeeah.esy.es/Jamtaba2/master/html/index.html
+You can submit ideas or report issues here : https://github.com/elieserdejesus/JamTaba/issues
 
 Thanks and good jams ! 
   
-![](https://cloud.githubusercontent.com/assets/1283808/10866255/c9875120-8026-11e5-8192-e91297f1de41.jpg)
+[[/images/Jamtaba_icon.jpg|jamtaba icon]].
 Jamtaba's Team
 
 ***
