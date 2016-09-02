@@ -50,6 +50,10 @@ _Session Mode_: This mode is designed for online collaborations using reaper. Us
 RMS (root means square) is a type of measurement for a waveform equivalent to it's direct current that would produce the same power dissipation. It is used as an alternative to peak meters because it shows a more "natural" visual feedback.
 
 ***
+* _**Jamtaba VST Plugin Supported Hosts (32/64 bits):**_
+
+Currently JamtabaVST2 has been tested to work OK in latest versions of Cubase, Reaper, Studio One, Sonar and Energy XT. Some earlier versions of this hosts are not supported.
+***
 * [[PREVIOUS: Jamtaba VST Plugin|Jamtaba VST Plugin (Windows only)]].
 
 * [[Back to Jamtaba's user guide menu|Jamtaba's-user-guide]].
