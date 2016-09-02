@@ -26,7 +26,7 @@ Here you will find detailed information about all the powerful features you can 
 * [[Jamtaba VST Plugin|Jamtaba VST Plugin (Windows only)]].
 * [[Appendix|Appendix]].
 
-This manual explains all features up to version 2.0.16 .
+This manual explains all features up to version 2.0.17.
 
 ***
 * [[Back to Wiki|Home]].
