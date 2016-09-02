@@ -1,10 +1,9 @@
- **NOTE:** Translated messages will appear in _italic_ for differentiation.
-
-Jamtaba comes with a very intuitive and useful Chat interface. It is mostly used by users inside the Server to talk about the jam and for voting too, but it can be used for anything you want.
+ Jamtaba comes with a very intuitive and useful Chat interface. It is mostly used by users inside the Server to talk about the jam and for voting too, but it can be used for anything you want.
 
  Some servers allow guests (people listening to the jam via streaming, but not playing) to chat with the musicians during a Jam session. Here’s and example of how the chat works:
 
 [[/images/Jamtaba_Manual/chat wind new_full.jpg|chat window]]
+ **NOTE:** Translated messages will appear in _italic_ for differentiation.
 
 Jamtaba has a special **Block Chat** option. Just right click on any user's channel in the Ninjam room and choose **Block _user_ in chat**.
 
