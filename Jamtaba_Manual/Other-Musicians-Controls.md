@@ -10,6 +10,16 @@ Another great feature that comes with Jamtaba is that all the final positions of
 
 Also called **High pass filter** will cut all frequencies below 220 Hz. Use this button to shape the sound of fat guitars or keyboards so other Bass instruments don't loose definition.
 
+* _**Copy text from user's channel name to clipboard:**_
+
+To do this right-click on top of the channel text you want to copy and **select all** first (notice that the copy command is grayed out):
+
+[[/images/Jamtaba_Manual/copy_text_1.jpg|select all]]
+
+Now you can copy the text using the menu or CTRL + C
+
+[[/images/Jamtaba_Manual/copy_text_2.jpg|copy text]]
+
 * _**Reaper Voice Chat and Session Mode:**_
 
 At the moment if other users are using Reaper in Voice Chat or Session Mode, they will appear in Jamtaba, but they will sound the same as normal mode. See [[Appendix|Appendix]] for more information on this topic.
