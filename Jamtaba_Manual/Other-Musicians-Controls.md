@@ -12,7 +12,7 @@ Also called **High pass filter** will cut all frequencies below 220 Hz. Use this
 
 * _**Copy text from user's channel name to clipboard:**_
 
-To do this right-click on top of the channel text you want to copy and **select all** first (notice that the copy command is grayed out):
+To do this just select the parts of the text you want to copy or if you need the whole text, right-click on top of the channel text you want to copy and **select all**. If you do not select any text, then the copy command will be grayed out:
 
 [[/images/Jamtaba_Manual/copy_text_1.jpg|select all]]
 
