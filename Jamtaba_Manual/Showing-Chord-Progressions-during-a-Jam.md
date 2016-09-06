@@ -6,9 +6,9 @@ If you type the chords separated by I, l, !, | (or space) in the chat window or 
 
 [[/images/Jamtaba_Manual/chat chords new_full.jpg|chat enter chords]]
 
-Transposing the whole progression is also possible. Just use the ‘#’ and ‘b’ buttons and press the chat icon to post for others to see or use in the chat. Individual chords are editable once loaded. You can change any chord if you doubleclick anyone of them in the timeline directly and press enter.
+Transposing the whole progression is also possible. Just use the ‘#’ and ‘b’ buttons and press the chat icon to post for others to see or use in the chat. Individual chords are editable once loaded. You can change any chord if you double click thecorresponding text in the timeline directly and press enter.
 
-Experimentation with combinations of chords and sepatarators can be very interesting as shown above.
+Experimentation with combinations of chords and separators can be very interesting as shown above.
 
 * _**Showing last used chords (if available):**_
 
