@@ -1,4 +1,4 @@
-(This section is intended for developers only. If you only want to tweak themes parameters you can skip directly to [[css syntax|css-syntax]])
+(**This section is intended for developers only. If you just want to tweak some theme parameters you can skip directly to** [[css syntax|css-syntax]])
 
 the basic structure a new theme needs in order to appear in the theme menu is:
 
