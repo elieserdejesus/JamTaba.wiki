@@ -1,4 +1,4 @@
-Jamtaba supports a wide range of different Languages. Currently you can choose to use Jamtaba in English, French, Portuguese, Japanese, German and Spanish.
+Jamtaba supports a wide range of different Languages. Currently you can choose to use Jamtaba in English, French, Portuguese, Japanese, German, Spanish and Polish.
 
 [[/images/Jamtaba_Manual/language menu.jpg|language menu]]
 
