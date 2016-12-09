@@ -2,7 +2,7 @@ Themes are an easy way to change how Jamtaba will look like. Currently there's f
 
 [[/images/Jamtaba_Manual/theme menu.jpg|theme menu]]
 
-For more information on how to create a theme, see the [[Theme Developer's Manual|Theme-Developer's-Manual]].
+A theme folder will be created the first time Jamtaba is launched where the four theme files will be located. You can freely edit the parameters inside the .css files to further customize any one of them. For more information on how to create a theme, see the [[Theme Developer's Manual|Theme-Developer's-Manual]].
 
 ***
 * [[PREVIOUS: Metering|Metering]].
