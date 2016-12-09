@@ -6,9 +6,9 @@ A theme folder will be created the first time Jamtaba is launched where the four
 
  You can freely edit the parameters inside the .css files to further customize any one of them. For more information on how to create a theme, see the [[Theme Developer's Manual|Theme-Developer's-Manual]].
 
- If you create a new folder with the correct .css files inside, then a new theme will appear inJamtaba's **Theme Menu**.
+ If you create a new folder with the correct .css files inside, then a new theme will appear in Jamtaba's **Theme Menu**.
 
-NOTE: the **_nm** suffix stands for "night mode" and it's used for some themes as Black and Volcano.
+NOTE: the **_nm** suffix stands for "night mode" map type and it's used for some themes as Black and Volcano. You can include this suffix if you need this map mode to be used in your own theme creation
 
 ***
 * [[PREVIOUS: Metering|Metering]].
