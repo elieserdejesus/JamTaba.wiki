@@ -16,12 +16,11 @@ Another important thing to keep in mind is that the use of two channels doubles 
 
 * _**Input Channel Presets:**_
 
-Presets are very useful when you want to keep your input channel’s configuration for later use. Saved presets include VST Plugins used, faders and pan positions and channels names. To do this, just click **Save Preset** and choose a name for the file and the location in your Hard Disk. To Load a Preset choose from the side
-Menu or click **Load Preset** to use a previously stored file.
+Presets are very useful when you want to keep your input channel’s configuration for later use. Saved presets include VST Plugins used, faders and pan positions and channels names. To do this, just click **Save Preset** and choose a name for the file and the location in your Hard Disk. To Load a Preset choose from the side Menu or click **Load Preset** to use a previously stored file. To delete a Preset, choose from the **Delete Preset** list. A confirmation dialog will appear in this case.
 
 [[/images/Jamtaba_Manual/presets menu2.jpg|presets menu2]]
 
-If you need to use a clean track, just click **Reset Track Controls** and start from scratch. Deleting presets has to be done manually. See [[Appendix|Appendix]] for more information.
+If you need to use a clean track, just click **Reset Track Controls** and start from scratch. Editing Preset names has to be done manually. See [[Appendix|Appendix]] for more information.
 
 * _**The Midi Tools Button:**_
 
