@@ -1,3 +1,5 @@
+(This section is intended for developers only. If you only want to tweak themes parameters you can skip directly to [[css syntax|css-syntax]])
+
 the basic structure a new theme needs in order to appear in the theme menu is:
 
 1.- Create a new prefix right clicking the Jamtaba.qrc file and selecting Add Prefix:
