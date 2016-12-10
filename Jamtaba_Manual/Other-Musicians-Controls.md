@@ -10,6 +10,10 @@ Another great feature that comes with Jamtaba is that all the final positions of
 
 Also called **High pass filter** will cut all frequencies below 110 Hz if clicked first (normal mode) or 220 Hz if clicked a second time (drastic mode). Press a third time to turn the filter off. Use this button to shape the sound of fat guitars or keyboards so other Bass instruments don't loose definition.
 
+* _**Receive button:**_
+
+Use this button to completely stop receiving audio from the corresponding track. Works similar to the _mute button_ except that no data will be streamed to your computer saving download bandwidth. By default is set to __ON__ for all tracks. When pushed it will turn red so you can know which channel was turned off manually.
+
 * _**Copy text from user's channel name to clipboard:**_
 
 To do this just select the parts of the text you want to copy and press **CTRL + C**. If you need the whole text, right-click on top of the channel text you want to copy and click **select all** or use **CTR + A**.
