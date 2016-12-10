@@ -26,7 +26,10 @@ To do this, open the corresponding **Jamtaba.json**  or **Jamtaba64.json** file 
 
 [[/images/Jamtaba_Manual/refresh_json.jpg|refresh rate]].
 
-NOTE: Please close Jamtaba before changing this option for correct saving of the new option.
+NOTES:
+
+1. Please close Jamtaba before changing this option for correct saving of the new option.
+2. Standalone and VST versions have different .json files so each setting is independent from each other.
 ***
 * _**Editing Presets Names:**_
 
