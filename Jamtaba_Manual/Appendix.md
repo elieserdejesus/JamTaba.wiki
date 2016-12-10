@@ -18,6 +18,14 @@ Just open the corresponding **Jamtaba.json** or **Jamtaba64.json** file in a tex
 NOTE: The VST plugin has a separate **vstplugin** folder for this **Jamtaba.json** or **Jamtaba64.json** file that has independent settings, so be careful which one you're editing (standalone or VST Plugin).
 
 ***
+* _**CPU Optimization:**_
+
+If you are running low on CPU resources (specially in old computers and monocore CPU systems) you can change the _refresh cycle time_ for all GUI proceses (i.e. peak meters, wave display). To do this, open the corresponding **Jamtaba.json**  or **Jamtaba64.json** file and change the **refreshRate** value to any number greater than 1. The default setting is 30 (Hz), so a lower value here will require less CPU power for GUI drawing.
+
+[[/images/Jamtaba_Manual/refresh_json.jpg|refresh rate]].
+
+NOTE: Please close Jamtaba before changinig this option.
+***
 * _**Editing Presets Names:**_
 
 In order to change a preset's name you need to locate the **presets** folder located under **users/_current user_/AppData/Local/Jamtaba 2** using a file manager application and edit or delete the **.json** file name corresponding to the preset you need to modify.
