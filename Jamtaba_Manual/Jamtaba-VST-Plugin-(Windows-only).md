@@ -13,7 +13,7 @@ If you need to sync you host application to the current jam, just click the SYNC
 
 [[/images/Jamtaba_Manual/reaper sync.jpg|reaper sync]]
 
-first Jamtaba will ask you to set the Host's tempo to the current session's BPM:
+First Jamtaba will ask you to set the Host's tempo to the current session's BPM:
 
 [[/images/Jamtaba_Manual/reaper sync_msg1.jpg|reaper sync msg1]]
 
