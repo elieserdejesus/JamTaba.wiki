@@ -7,7 +7,7 @@ The VST version of Jamtaba has the same functionality as the Standalone, except 
 
 [[/images/Jamtaba_Manual/reaper handle in-out.jpg|ins-outs]]
 
-_**VST Host Sync:**_
+* _**VST Host Sync:**_
 
 If you need to sync you host application to the current jam, just click the SYNC button and follow the instructions:
 
