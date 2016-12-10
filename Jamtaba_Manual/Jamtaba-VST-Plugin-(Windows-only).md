@@ -9,9 +9,19 @@ The VST version of Jamtaba has the same functionality as the Standalone, except 
 
 _**Host Sync:**_
 
-If you need to sync you host application to the BPM of the current jam, just click the SYNC button and follow the instructions. It is useful if you want to use backtracks, loops, etc. during a jam session.
+If you need to sync you host application to the BPM of the current jam, just click the SYNC button and follow the instructions:
 
 [[/images/Jamtaba_Manual/reaper sync.jpg|reaper sync]]
+
+JamtabaVST will ask you first to set the Host's tempo to the current session's BPM:
+
+[[/images/Jamtaba_Manual/reaper sync_msg1.jpg|reaper sync msg1]]
+
+Now you can press PLAY in your host application and both will be synced until the session's BPM is changed. In this case Jamtaba will automatically unsync from the Host and it will ask you to change the BPM to the new one:
+
+[[/images/Jamtaba_Manual/reaper sync_msg2.jpg|reaper sync msg2]]
+
+This feature is very useful if you want to use backtracks, loops, etc. during a jam session.
 
  This feature is very similar to the sync function of the standalone version explained here at the end: [[The Metronome use Explained|The-Metronome-use-Explained]].
  
