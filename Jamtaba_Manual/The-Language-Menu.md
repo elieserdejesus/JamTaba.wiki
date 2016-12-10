@@ -10,9 +10,9 @@ Japanese:
 
 [[/images/Jamtaba_Manual/jamtaba_japanese.png|jamtaba japanese]]
 
-Spanish:
+Portuguese:
 
-[[/images/Jamtaba_Manual/jamtaba_espanol.png|jamtaba_español]]
+[[/images/Jamtaba_Manual/jamtaba_portuguese.png|jamtaba_español]]
 ***
 * [[PREVIOUS: Local automute entering a Room|Local-automute-entering-a-Room]].
 
