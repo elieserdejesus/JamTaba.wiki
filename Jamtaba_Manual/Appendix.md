@@ -20,11 +20,13 @@ NOTE: The VST plugin has a separate **vstplugin** folder for this **Jamtaba.json
 ***
 * _**CPU Optimization:**_
 
-If you are running low on CPU resources (specially in old computers and monocore CPU systems) you can change the _refresh cycle time_ for all GUI proceses (i.e. peak meters, wave display). To do this, open the corresponding **Jamtaba.json**  or **Jamtaba64.json** file and change the **refreshRate** value to any number greater than 1. The default setting is 30 (Hz), so a lower value here will require less CPU power for GUI drawing.
+If you are running low on CPU resources (specially in old computers and monocore CPU systems) you can change the _refresh cycle time_ for all GUI proceses (i.e. peak meters, wave display).
+
+To do this, open the corresponding **Jamtaba.json**  or **Jamtaba64.json** file and change the **refreshRate** value to any number greater than 1. The default setting is 30 (Hz), so a lower value here will require less CPU power for GUI drawing.
 
 [[/images/Jamtaba_Manual/refresh_json.jpg|refresh rate]].
 
-NOTE: Please close Jamtaba before changinig this option.
+NOTE: Please close Jamtaba before changing this option for correct saving of the new option.
 ***
 * _**Editing Presets Names:**_
 
