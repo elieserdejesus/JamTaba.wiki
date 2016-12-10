@@ -6,7 +6,7 @@ NOTE: These descriptions are based on the Standalone version. The VST Plugin ver
 
 [[/images/Jamtaba_Manual/control_full2.jpg|control section 2]]
 
-These are all the tools Jamtaba has at the moment to shape your sound. You can add Compressors, gates, effects and anything you want as much as your system can  handle. Remember, the more plugins you use the more CPU and MEMORY you will need, so keep some resources free for the actual jamming experience.
+These are all the tools Jamtaba has at the moment to shape your sound. You can add Compressors, gates, effects and anything you want as much as your system can  handle. Remember, the more plugins you use the more CPU and MEMORY you will need, so keep some resources free for the actual jamming experience. For optimization tips and tools see the [[Appendix|Appendix]] section.
 
 ***
 * [[PREVIOUS: Setting up Jamtaba|Setting-up-Jamtaba]].
