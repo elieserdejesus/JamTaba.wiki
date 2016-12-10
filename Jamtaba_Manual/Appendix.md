@@ -30,9 +30,12 @@ NOTE: Please close Jamtaba before changing this option for correct saving of the
 ***
 * _**Editing Presets Names:**_
 
-In order to change a preset's name you need to locate the **presets** folder located under **users/_current user_/AppData/Local/Jamtaba 2** using a file manager application and edit or delete the **.json** file name corresponding to the preset you need to modify.
+In order to change a preset's name you need to locate the **Presets** or **Presets_x64** folder located under **users/_current user_/AppData/Local/Jamtaba 2** using a file manager application and edit or delete the **.json** file name corresponding to the preset you need to modify.
 
-NOTE: The VST plugin has a separate **vstplugin** folder for this **Jamtaba.json** or **Jamtaba64.json** file that has independent settings, so be careful which one you're editing (standalone or VST Plugin).
+NOTES:
+
+1. The VST plugin has a separate **vstplugin** folder for these **.json** Preset files that are independent from each other, so be careful which one you're editing (standalone or VST Plugin).
+2. Presets for the Standalone x86 and x64 versions are incompatible with each other.
 
 ***
 * _**Editing the private servers list in combobox:**_
