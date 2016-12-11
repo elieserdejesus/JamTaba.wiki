@@ -16,6 +16,7 @@ Once the installation is complete, close the installer and run the software.
 
 [[/images/Jamtaba_Manual/install snap8.jpg|installation 4]]
 
+* **__Jamtaba Standalone set up__**
 
  The first thing Jamtaba will do the first time is launched is scan for VST plugins in the folder specified during the installation. If  you have many plugins this may take a while, but it is done only once. To cancel the Scan press X.
 
