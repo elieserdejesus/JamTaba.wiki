@@ -28,6 +28,8 @@ If you press this button you’ll find options to configure the split keyboard f
 
 [[/images/Jamtaba_Manual/midi tools.jpg|midi tools]]
 
+NOTE: The Midi Tools Button is not available in the VST Plugin version. 
+
 ***
 * [[PREVIOUS: The Control Section|The-Control-Section]].
 
