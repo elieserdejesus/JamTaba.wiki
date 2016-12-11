@@ -1,3 +1,5 @@
+This configuration applies to Jamtaba Standalone Version only:
+
 First go to the **Preferences** Menu. It is located in the upper left corner below the Jamtaba Icon.
 
 [[/images/Jamtaba_Manual/pref menu 2.0.14.jpg|preferences menu]]
