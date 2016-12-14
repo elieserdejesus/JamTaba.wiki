@@ -30,6 +30,7 @@ NOTES:
 
 1. Please close Jamtaba before changing this option for correct saving of the new option.
 2. Standalone and VST versions have different .json files so each setting is independent from each other.
+
 ***
 * _**Editing Presets Names:**_
 
@@ -70,7 +71,7 @@ RMS (root means square) is a type of measurement for a waveform equivalent to it
 
 Currently JamtabaVST2 has been fully tested to work in latest versions of Cubase, Live, Reaper, Studio One, Sonar and Energy XT. Some earlier versions of this hosts are not supported.
 ***
-* [[PREVIOUS: Jamtaba VST Plugin|Jamtaba VST Plugin (Windows only)]].
+* [[PREVIOUS: Jamtaba VST Plugin|Jamtaba VST Plugin (Windows and Mac only)]].
 
 * [[Back to Jamtaba's user guide menu|Jamtaba's-user-guide]].
 
