@@ -4,7 +4,7 @@ To configure this option first check the “**Save multi tracks**” box and sel
 
 [[/images/Jamtaba_Manual/pref rec.jpg|recording preferences]]
 
-You can choose to record the session using the traditional 'clipsort' file or RPP (Reaper only) or both. Each option records the session's audio in separate folders, so choosing only one of them is also a possible.
+You can choose to record the session using the traditional 'clipsort' file or RPP (Reaper only) or both. Each option records the session's audio in separate folders, so choosing only one of them is also possible.
 
 Now all your jams will be recorded automatically and stored in your local Hard Disk.
 
