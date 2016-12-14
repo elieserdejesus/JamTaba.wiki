@@ -23,7 +23,7 @@ Here you will find detailed information about all the powerful features you can 
 * [[Metering|Metering]].
 * [[Themes|Themes]].
 * [[The Ninjam and Help Menus|The-Ninjam-and-Help-Menus]].
-* [[Jamtaba VST Plugin|Jamtaba VST Plugin (Windows only)]].
+* [[Jamtaba VST Plugin|Jamtaba VST Plugin (Windows and Mac only)]].
 * [[Appendix|Appendix]].
 
 This manual explains all features up to version 2.0.18.
