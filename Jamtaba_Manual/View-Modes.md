@@ -16,7 +16,7 @@ This will shrink the Jamtaba Window to a minimum without loosing important infor
 
 [[/images/Jamtaba_Manual/mini mode.jpg|mini mode]]
 
-This mode is useful for smaller screens (i.e. of laptops) and for the VST Plugin version of Jamtaba. 
+This mode is useful for smaller screens (i.e. laptops) and for the VST/AU Plugin version of Jamtaba. 
 
 * _**Full Screen Mode (F11):**_
 
