@@ -13,7 +13,7 @@ It is possible to set any value between -0.1 and 0.3 directly in the Jamtaba.jso
 
 [[/images/Jamtaba_Manual/enc_qual.jpg|encoder quality]].
 
-Just open the corresponding **Jamtaba.json** or **Jamtaba64.json** file in a text editor and save. This files are located under **users/_current user_/AppData/Roaming/Jamtaba 2**.
+Just open the corresponding **Jamtaba.json** or **Jamtaba64.json** file in a text editor and save. This files are located under **_[user]/AppData/Roaming/Jamtaba 2_**.
 
 NOTE: The VST plugin has a separate **vstplugin** folder for this **Jamtaba.json** or **Jamtaba64.json** file that has independent settings, so be careful which one you're editing (standalone or VST Plugin).
 
@@ -34,7 +34,7 @@ NOTES:
 ***
 * _**Editing Presets Names:**_
 
-In order to change a preset's name you need to locate the **Presets** or **Presets_x64** folder located under **users/_current user_/AppData/Roaming/Jamtaba 2** using a file manager application and edit or delete the **.json** file name corresponding to the preset you need to modify.
+In order to change a preset's name you need to locate the **Presets** or **Presets_x64** folder located under **_[user]/AppData/Roaming/Jamtaba 2_** using a file manager application and edit or delete the **.json** file name corresponding to the preset you need to modify.
 
 NOTES:
 
@@ -44,7 +44,7 @@ NOTES:
 ***
 * _**Editing the private servers list in combobox:**_
 
-If you need to edit the url or remove any server name from the list that appear in the private server combobox, you'll have to do it manually. This entry can be found in the corresponding **Jamtaba.json** or **Jamtaba64.json** file under **users/_current user_/AppData/Roaming/Jamtaba 2**:
+If you need to edit the url or remove any server name from the list that appear in the private server combobox, you'll have to do it manually. This entry can be found in the corresponding **Jamtaba.json** or **Jamtaba64.json** file under **_[user]/AppData/Roaming/Jamtaba 2_**:
 
 [[/images/Jamtaba_Manual/pr_serv_list.jpg|private server list]].
 
