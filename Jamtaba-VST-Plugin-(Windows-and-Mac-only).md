@@ -1,4 +1,4 @@
-Jamtaba can be used as a VST plugin. Just open your D.A.W. and refresh the plugin list. There should be a new plugin called “Jamtaba 2” (JamtabaVST2.dll). If you installed the 32bit version, the the plugin will also be 32bit  (Windows only), but if you have the 64bit version of Jamtaba, the plugin will be 64 bit too.  Consider that at the moment Jamtaba can’t work as a wrapper, meaning the 64bit version can’t open 32bit plugins and viceversa.
+Jamtaba can be used as a VST plugin in windows and as AU plugin in MAC. Just open your D.A.W. and refresh the plugin list. There should be a new plugin called “Jamtaba 2”. If you installed the 32bit version (windows only), the the plugin will also be 32bit, but if you have the 64bit version of Jamtaba (AU for MAC), the plugin will be 64 bit too.  Consider that at the moment Jamtaba can’t work as a wrapper, meaning the 64bit version can’t open 32bit plugins and viceversa.
 
 But why use Jamtaba as VST plugin if I have the Standalone version?
 
