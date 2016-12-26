@@ -28,10 +28,14 @@ You can choose to turn on or off the max peak indicator independently from any o
 
 NOTE: This setting affects all channels including the local tracks.
 
-
+***
 * _**Wave Drawing:**_
 
 When listening to a room using the **LISTEN** button a visual feedback will appear to indicate the room is being selected. This drawing can be one of four types: **Sound Wave**, **Buildings**, **Pixelated Sound Wave** and **Pixelated Buildings**:
+
+[[/images/Jamtaba_Manual/wave_drawing.jpg|wave_drawing]]
+
+[[/images/Jamtaba_Manual/buildings_drawing.jpg|buildings_drawing]]
 
 ***
 * [[PREVIOUS: View Modes|View-Modes]].
