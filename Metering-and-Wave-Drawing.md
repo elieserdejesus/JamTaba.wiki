@@ -1,6 +1,4 @@
 Jamtaba has several level meter options and wave display types for graphic volume feedback. The Metering options can be found under the **View/Metering** menu:
-***
-* _**Metering:**_
 
 _**Show RMS Meter only (F3):**_
 
