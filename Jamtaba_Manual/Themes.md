@@ -11,7 +11,7 @@ A theme folder will be created the first time Jamtaba is launched where the four
 NOTE: the **_nm** suffix stands for "night mode" map type and it's used for some themes as Black and Volcano. You can include this suffix if you need this map mode to be used in your own theme creation
 
 ***
-* [[PREVIOUS: Metering|Metering]].
+* [[PREVIOUS: Metering and Wave Drawing|Metering-and-Wave-Drawing]].
 
 * [[NEXT: The Ninjam and Help Menus|The-Ninjam-and-Help-Menus]].
 
