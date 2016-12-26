@@ -24,9 +24,4 @@ Jamtaba's Team
 
 ***
 
-
- *Okay , just a useful link about the markdown syntax we use here :* 
-https://guides.github.com/features/mastering-markdown/
-
-***
 * [[Back to Wiki|Home]].
