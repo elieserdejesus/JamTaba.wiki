@@ -1,5 +1,4 @@
-Jamtaba has several level meter options and wave display types for graphic volume feedback. The Metering options can be found under the **View/Metering** menu and the Wave Drawing types, under **View/Wave Drawing**:
-
+Jamtaba has several level meter options and wave display types for graphic volume feedback. The Metering options can be found under the **View/Metering** menu:
 ***
 * _**Metering:**_
 
@@ -32,7 +31,8 @@ NOTE: This setting affects all channels including the local tracks.
 ***
 * _**Wave Drawing:**_
 
-When listening to a room using the **LISTEN** button a visual feedback will appear to indicate the room is being selected.
+When listening to a room using the **LISTEN** button, visual feedback will appear to indicate the room is being selected. To change the Wave Drawing types, choose the appropriate button located in the bottom right section of the server window:
+
 
 [[/images/Jamtaba_Manual/wave_draw_menu.jpg|wave_draw_menu]]
 
