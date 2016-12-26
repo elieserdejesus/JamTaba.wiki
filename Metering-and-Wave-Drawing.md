@@ -35,13 +35,13 @@ When listening to a room using the **LISTEN** button a visual feedback will appe
 
 [[/images/Jamtaba_Manual/wave_draw_menu.jpg|wave_draw_menu]]
 
-This drawing can be one of four types:
+Here's how the waveforms look like:
 
-**Sound Wave** and **Pixelated Sound Wave**:
+**Sound Wave**                **Pixelated Sound Wave**:
 
 [[/images/Jamtaba_Manual/wave_drawing.jpg|wave_drawing]]
 
-**Buildings**  and **Pixelated Buildings**:
+**Buildings**                 **Pixelated Buildings**:
 
 [[/images/Jamtaba_Manual/buildings_drawing.jpg|buildings_drawing]]
 
