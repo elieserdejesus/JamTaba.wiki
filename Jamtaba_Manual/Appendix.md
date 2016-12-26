@@ -15,7 +15,7 @@ It is possible to set any value between -0.1 and 0.3 directly in the Jamtaba.jso
 
 Just open the corresponding **Jamtaba.json** or **Jamtaba64.json** file in a text editor and save. This files are located under **_[user]/AppData/Roaming/Jamtaba 2_**.
 
-NOTE: The VST plugin has a separate **vstplugin** folder for this **Jamtaba.json** or **Jamtaba64.json** file that has independent settings, so be careful which one you're editing (standalone or VST Plugin).
+NOTE: The VST/AU plugin has a separate folder where there is another **Jamtaba.json** and **Jamtaba64.json** file that has independent settings, so be careful which one you're editing (standalone or VST/AU Plugin).
 
 ***
 * _**CPU Optimization:**_
@@ -29,7 +29,7 @@ To do this, open the corresponding **Jamtaba.json**  or **Jamtaba64.json** file 
 NOTES:
 
 1. Please close Jamtaba before changing this option for correct saving of the new option.
-2. Standalone and VST versions have different .json files so each setting is independent from each other.
+2. Standalone and VST/AU versions have different .json files so each setting is independent from each other.
 
 ***
 * _**Editing Presets Names:**_
@@ -38,7 +38,7 @@ In order to change a preset's name you need to locate the **Presets** or **Prese
 
 NOTES:
 
-1. The VST plugin has a separate **vstplugin** folder for these **.json** Preset files that are independent from each other, so be careful which one you're editing (standalone or VST Plugin).
+1. The VST/AU plugin has a separate folder where there are additional **.json** Preset files that are independent from each other, so be careful which one you're editing (standalone or VST/AU Plugin).
 2. Presets for the Standalone x86 and x64 versions are incompatible with each other.
 
 ***
@@ -50,7 +50,7 @@ If you need to edit the url or remove any server name from the list that appear 
 
 Remember that new servers are added automatically when typing new ones and connecting. No need to edit in this case.
 
-NOTE: The VST plugin has a separate **vstplugin** folder for this **Jamtaba.json** or **Jamtaba64.json** file that has independent settings, so be careful which one you're editing (standalone or VST Plugin).
+NOTE: The VST/AU plugin has a separate folder where there is another **Jamtaba.json** and **Jamtaba64.json** file that has independent settings, so be careful which one you're editing (standalone or VST/AU Plugin).
 
 ***
 * _**Reaper Voice Chat and Session Mode:**_
@@ -69,7 +69,7 @@ RMS (root means square) is a type of measurement for a waveform equivalent to it
 ***
 * _**Jamtaba VST (Windows) and AU (MAC) Plugin Supported Hosts:**_
 
-Currently JamtabaVST2 has been fully tested to work in latest versions of Cubase, Live, Reaper, Studio One, Sonar, Logic and Energy XT . Some earlier versions of these hosts are not supported, so please use the latest one available.
+Currently Jamtaba VST/AU has been fully tested to work in latest versions of Cubase, Live, Reaper, Studio One, Sonar, Logic and Energy XT . Some earlier versions of these hosts are not supported, so please use the latest one available.
 
 ***
 * [[PREVIOUS: Jamtaba VST and AU Plugin|Jamtaba-VST-and-AU-Plugin-(Windows-and-Mac-only)]].
