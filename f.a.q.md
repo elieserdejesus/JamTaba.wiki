@@ -1,6 +1,6 @@
 + :bomb: **Minimum system requirements ?**
 (From what we know now from users ) : 
- + Windows :  Windows XP sp3+ (multicore recommended), (@) **Asio compatible sound card**
+ + Windows :  Windows XP sp3+ (@) **Asio compatible sound card**
  + Mac Osx : Mac OSX 10.7+ (64 bits and Cocoa)
  + All systems : Internet Connection ( Fast if you can ... )
 
@@ -10,11 +10,6 @@
 
  +In our Git Release page : https://github.com/elieserdejesus/JamTaba/releases
  +or at the official web site : http://jamtaba.com/
-
-+ :apple: **A plugin for MAC users ?**
-Vst and Au are different techs , we can't work on that actually .
-Hopefully there is some solutions that will allow you to use Jamtaba2 plugin version on mac : 
-http://www.synthtopia.com/content/2012/12/28/free-app-lets-you-run-windows-vsts-in-your-mac-daw/   
 
 ***
 
