@@ -69,7 +69,7 @@ RMS (root means square) is a type of measurement for a waveform equivalent to it
 ***
 * _**Jamtaba VST (Windows) and AU (MAC) Plugin Supported Hosts:**_
 
-Currently JamtabaVST2 has been fully tested to work in latest versions of Cubase, Live, Reaper, Studio One, Sonar, Logic and Energy XT . Some earlier versions of this hosts are not supported, so please use the latest one available.
+Currently JamtabaVST2 has been fully tested to work in latest versions of Cubase, Live, Reaper, Studio One, Sonar, Logic and Energy XT . Some earlier versions of these hosts are not supported, so please use the latest one available.
 
 ***
 * [[PREVIOUS: Jamtaba VST and AU Plugin|Jamtaba-VST-and-AU-Plugin-(Windows-and-Mac-only)]].
