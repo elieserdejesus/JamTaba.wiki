@@ -6,7 +6,7 @@ There’s an option for removing channels and sub channels too!
 
 [[/images/Jamtaba_Manual/presets menu.jpg|presets menu]]
 
-NOTE: Sub channels are not available in the VST Plugin version.  
+NOTE: Sub channels are not available in the VST/AU Plugin version.  
 
 When you start Jamtaba for the first time, the instrument name for one or two channels will be blank showing "channel name" in your local tracks. Just enter what's your instrument's name for others to see during a jam or anything you want (i.e Web Page, Twitter or facebook adress, etc).
 
@@ -28,7 +28,7 @@ If you press this button you’ll find options to configure the split keyboard f
 
 [[/images/Jamtaba_Manual/midi tools.jpg|midi tools]]
 
-NOTE: The Midi Tools Button is not available in the VST Plugin version. 
+NOTE: The Midi Tools Button is not available in the VST/AU Plugin version. 
 
 ***
 * [[PREVIOUS: The Control Section|The-Control-Section]].
