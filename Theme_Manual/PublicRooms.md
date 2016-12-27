@@ -4,3 +4,11 @@ This file contains the code related to the public servers display inside the mai
 
 [[/images/Theme_Manual/PublicRooms.jpg|PublicRooms.css]]
 
+***
+* [[PREVIOUS: MainWindow.css|MainWindow]].
+
+* [[NEXT: Chat.css|Chat]].
+
+* [[Back to the Theme Developer's Manual|Theme Developer's Manual]].
+
+* [[Back to Wiki|Home]]
