@@ -1,7 +1,7 @@
 ....under construction....
 
 ***
-* [[PREVIOUS: What-is-a-Theme|What is a Theme]].
+* [[PREVIOUS: What is a Theme|What-is-a-Theme]].
 
 * [[NEXT: NinjamWindow.css|NinjamWindow]].
 
