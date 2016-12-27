@@ -35,6 +35,8 @@ If you followed carefully this steps, then the compiler should add a new entry t
 
 * [[NEXT: The basic syntax of a .css file|css-syntax]].
 
+* [[Back to: Chords.css|Chords]].
+
 * [[Back to the Theme Developer's Manual|Theme Developer's Manual]].
 
 * [[Back to Wiki|Home]]
