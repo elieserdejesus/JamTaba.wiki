@@ -26,9 +26,9 @@ The important thing to remember is that every player **HAS** to follow the metro
 
 [[/images/Jamtaba_Manual/metro3_full.jpg|metronome3]]
 
-_**Custom Metronome Sounds:**_
+* _**Custom Metronome Sounds:**_
 
- If you ‘re tired of click sounds for the metronome, Jamtaba has two ways to make it sound better.
+If you ‘re tired of click sounds for the metronome, Jamtaba has two ways to make it sound better.
 
  To do this open the **Metronome Preferences** Menu (or press **F9** in standalone). You can also use the 'wheel' button next to the metronome volume.
 
@@ -36,13 +36,13 @@ _**Custom Metronome Sounds:**_
 
  Here you can choose the built-in sounds or load your own. Wav and Ogg files are allowed and the resolution should be 16 bits. The built-in sounds are Clave, Ninjam, Default and TicToc.
 
-_**Metronome floating window:**_
+* _**Metronome floating window:**_
 
- If you need a big resizable metronome just click the floating window icon and move the window even to a second monitor.
+If you need a big resizable metronome just click the floating window icon and move the window even to a second monitor.
 
 [[/images/Jamtaba_Manual/floating metro window.jpg|floating metro window]]
 
-_**Automatic tempo sync for VSTi (Standalone only):**_
+* _**Automatic tempo sync for VSTi (Standalone only):**_
 
 If your VSTi are capable of receiving sync information, then Jamtaba will automatically lock the tempo and position to the current jam. This means that for example, if you use a Drums plugin that has midi patterns and allow sync, you just need to press play and all the tempo sync will happen in the background automatically!
 
