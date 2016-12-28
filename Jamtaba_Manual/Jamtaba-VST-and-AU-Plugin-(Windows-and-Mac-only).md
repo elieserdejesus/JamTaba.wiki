@@ -8,6 +8,8 @@ The VST version of Jamtaba has the same functionality as the Standalone, except 
 
 [[/images/Jamtaba_Manual/reaper handle in-out.jpg|ins-outs]]
 
+NOTE: If you need to use two channels, please refer to your specific D.A.W. software manual. At the moment Jamtaba VST/AU plugin can handle a maximum of two stereo input channels and one stereo output channel.
+
 * _**VST/AU Host Sync:**_
 
 If you need to sync you host application to the current jam, just click the SYNC button and follow the instructions:
