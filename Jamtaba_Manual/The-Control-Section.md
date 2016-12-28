@@ -2,7 +2,7 @@ In this section you will learn how to use all the powerful functions that Jamtab
 
 [[/images/Jamtaba_Manual/control_full1.jpg|control section 1]]
 
-NOTE: These descriptions are based on the Standalone version. The VST Plugin version does not include the VST Racks and input section which are managed by the host.
+NOTE: These descriptions are based on the Standalone version. The VST/AU Plugin version does not include the **VST/AU Racks**, the **input section** (which are managed by the host) and the **Midi Tools** button.
 
 [[/images/Jamtaba_Manual/control_full2.jpg|control section 2]]
 
