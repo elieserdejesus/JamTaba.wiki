@@ -1,4 +1,4 @@
-This is an important topic to explain because tempo is one of the most critical elements when creating music, specially among a number of people, so BPM and BPI changes affect the whole mood of a jam and, on the other hand, can destroy the flow of ideas if chosen wrong. 
+This is an important topic to explain because tempo is one of the most critical elements when creating music, specially among a number of people, so BPM and BPI changes affect the whole mood of a jam or, on the other hand, can destroy the flow of ideas if chosen wrong. 
 
 For example in classical music, the tempo is conducted by the director using a baton. In popular music, the Bass, Drums or the guitar will lead the beat, but in a Ninjam Server it’s done by agreement. Someone proposes a BPI/BPM and the others have to vote yes/no/other. Some Servers use the majority (about 66%) of the vote for the change to be accepted. This is set by the Server Administrator and is under his/her control.
 
