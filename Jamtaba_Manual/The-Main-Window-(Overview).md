@@ -5,7 +5,7 @@ In the image below, the green text box means you can click a button only and Red
 ***
 * [[PREVIOUS: Installation|Installation]].
 
-* [[NEXT: Setting up Jamtaba|Setting-up-Jamtaba]].
+* [[NEXT: Setting up Jamtaba (Standalone version only)|Setting-up-Jamtaba]].
 
 * [[Back to Jamtaba's user guide menu|Jamtaba's-user-guide]].
 
