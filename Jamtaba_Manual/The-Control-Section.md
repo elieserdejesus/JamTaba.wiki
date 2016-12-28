@@ -9,7 +9,7 @@ NOTE: These descriptions are based on the Standalone version. The VST/AU Plugin 
 These are all the tools Jamtaba has at the moment to shape your sound. You can add Compressors, gates, effects and anything you want as much as your system can  handle. Remember, the more plugins you use the more CPU and MEMORY you will need, so keep some resources free for the actual jamming experience. For CPU optimization tools see the [[Appendix|Appendix]] section.
 
 ***
-* [[PREVIOUS: Setting up Jamtaba|Setting-up-Jamtaba]].
+* [[PREVIOUS: Setting up Jamtaba (Standalone version only)|Setting-up-Jamtaba]].
 
 * [[NEXT: Additional Channels and Subchannels|Additional-Channels-and-Subchannels]].
 
