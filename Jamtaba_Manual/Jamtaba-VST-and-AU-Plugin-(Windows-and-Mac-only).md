@@ -1,14 +1,14 @@
-Jamtaba can be used as a VST (Windows) and as AU (MAC) plugin. Just open your D.A.W. and refresh the plugin list. There should be a new plugin called “Jamtaba 2”. If you installed the 32bit version (windows only), the the plugin will also be 32bit, but if you have the 64bit version of Jamtaba (AU for MAC), the plugin will be 64 bit too.  Consider that at the moment Jamtaba can’t work as a wrapper, meaning the 64bit version can’t open 32bit plugins and viceversa.
+Jamtaba can be used as a VST (Windows) and as AU (MAC) plugin. Just open your D.A.W. and refresh the plugin list. There should be a new plugin called “Jamtaba 2”. If you installed the 32bit version (windows only), then the plugin will also be 32bit, but if you have the 64bit version of Jamtaba, the plugin (AU for MAC) will be 64 bit too.  Consider that at the moment Jamtaba can’t work as a wrapper, meaning the 64bit version can’t open 32bit plugins and viceversa.
 
-But why use Jamtaba as VST plugin if I have the Standalone version?
+So why use Jamtaba as VST plugin if I have the Standalone version?
 
-Most of the musicians that use the computer to work with audio (sound designers, studio engineers, etc.) already have their favorite D.A.W. running and probably there’s where most work is done, so there’s no need to change that with Jamtaba. Just open the plugin inside your favourite D.A.W. software (see [[appendix|appendix]] for supported hosts) and start Jamming!
+Most of the musicians that use the computer to work with audio (sound designers, studio engineers, etc.) already have their favorite D.A.W. running and probably there’s where most work is done, so there’s no need to change you environment to connect to Ninjam servers with Jamtaba. Just insert the plugin onthe master channel of your favourite D.A.W. software (see [[appendix|appendix]] for supported hosts) and start Jamming!
 
-The VST version of Jamtaba has the same functionality as the Standalone, except for the routing and VST plugins that are handled by the Host.
+The VST version of Jamtaba has the same functionality as the Standalone, except for the routing and VST/AU plugins that are handled by the Host.
 
 [[/images/Jamtaba_Manual/reaper handle in-out.jpg|ins-outs]]
 
-* _**VST Host Sync:**_
+* _**VST/AU Host Sync:**_
 
 If you need to sync you host application to the current jam, just click the SYNC button and follow the instructions:
 
@@ -24,7 +24,7 @@ Now if you press PLAY in your host application, Jamtaba will be in sync until th
 
 This feature is very useful if you want to use backtracks, loops, etc. during a jam session.
 
- This feature is very similar to the sync function of the standalone version explained here at the end: [[The Metronome use Explained|The-Metronome-use-Explained]].
+NOTE: This feature works very similar to the sync function of the standalone version explained here (scroll to the end): [[The Metronome use Explained|The-Metronome-use-Explained]].
  
 ***
 * [[PREVIOUS: The Ninjam and Help Menus|The-Ninjam-and-Help-Menus]].
