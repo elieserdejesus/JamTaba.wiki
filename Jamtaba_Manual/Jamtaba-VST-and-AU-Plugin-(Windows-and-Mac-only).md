@@ -12,7 +12,7 @@ NOTE: If you need to use two channels, please refer to your specific D.A.W. soft
 
 * _**VST/AU Host Sync:**_
 
-If you need to sync you host application to the current jam, just click the SYNC button and follow the instructions:
+If you need to sync you host application to the current jam, just click the SYNC button and follow the instructions. The following example uses REAPER as host D.A.W.:
 
 [[/images/Jamtaba_Manual/reaper sync.jpg|reaper sync]]
 
