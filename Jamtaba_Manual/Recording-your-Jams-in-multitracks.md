@@ -13,7 +13,7 @@ If you need to use them you will need another program like Reaper that can read 
 Next we will explain how to enter a room and start to jam with other people. This is where the fun begins!
 
 ***
-* [[PREVIOUS: Additional Channels and Subchannels|Additional-Channels-and-Subchannels]].
+* [[PREVIOUS: Additional channels, subchannels and presets|Additional-Channels-and-Subchannels]].
 
 * [[NEXT: Joining a Public Server|Joining-a-Public-Server]].
 
