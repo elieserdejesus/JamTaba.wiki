@@ -20,8 +20,9 @@ Once the installation is complete, close the installer and run the software.
 
 [[/images/Jamtaba_Manual/vst scanning.jpg|VST scanning dialog box]]
 
-If you install more plugins you’ll need to add the path to the list using the (+) button and scan again pressing Refresh. To remove a path press the (-) button in the left of every folder.
-Use the Clear cache to delete all the plugins already detected. And if you have any non-working plugins, just add them to the Black list. Remove from black list is also allowed.
+If you install more plugins you’ll need to add the path to the list using the **(+)** button and scan again pressing **Refresh**. To remove a path press the **(-)** button in the left side of the corresponding folder.
+
+Use the **Clear and Scan** to delete all the plugins already detected. And if you have any non-working plugins, just add them to the Black list. Remove from black list is also allowed.
 
 [[/images/Jamtaba_Manual/pref.jpg|VST preferences]]
 
