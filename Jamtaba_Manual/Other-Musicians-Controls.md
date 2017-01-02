@@ -8,7 +8,7 @@ Another great feature that comes with Jamtaba is that all the final positions of
 
 * _**Low Cut Filter:**_
 
-Also called **High pass filter** will cut all frequencies below 120 Hz if clicked once (normal mode) or 180 Hz if clicked a second time (drastic mode). Press a third time to turn off the filter. Use this button to shape the sound of fat guitars or keyboards so other Bass instruments don't loose definition.
+Also called **High pass filter** will cut all frequencies below **120 Hz** if clicked once (**normal mode**) or **180 Hz** if clicked a second time (**drastic mode**). Press a third time to turn off the filter. Use this button to shape the sound of fat guitars or keyboards so other Bass instruments don't loose definition.
 
 * _**Receive button:**_
 
