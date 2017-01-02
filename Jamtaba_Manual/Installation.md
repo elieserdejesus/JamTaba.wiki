@@ -1,4 +1,4 @@
-Jamtaba is currently available as a VST plugin (x86/x64 Windows), AU plugin (Mac x64) and as Standalone version for Windows (32/64 bits), Mac OSX 10.7+ (64bits only) and Linux (32/64 bits). To install, you must download the OS your computer is compatible with from www.Jamtaba.com.
+Jamtaba is currently available as a VST plugin (x86/x64 Windows), AU plugin (Mac x64) and as Standalone version for Windows (32/64 bits), Mac OSX 10.7+ (64bits only) and Linux (32/64 bits). To install, you must download the correct version your computer is compatible with from www.Jamtaba.com.
 
 [[/images/Jamtaba_Manual/install snap1.jpg|installation 1]]
 
