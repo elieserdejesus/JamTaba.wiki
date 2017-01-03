@@ -64,7 +64,7 @@ _Session Mode_: This mode is designed for online collaborations using reaper. Us
 ***
 * _**RMS Meter:**_
 
-RMS (root means square) is a type of measurement for a waveform equivalent to it's direct current that would produce the same power dissipation. It is used as an alternative to peak meters because it shows a more "natural" visual feedback.
+RMS (root mean square) is a type of measurement for a waveform equivalent to it's direct current that would produce the same power dissipation. It is used as an alternative to peak meters because it shows a more "natural" visual feedback.
 
 ***
 * _**Jamtaba VST (Windows) and AU (MAC) Plugin Supported Hosts:**_
