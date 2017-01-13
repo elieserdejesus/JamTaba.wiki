@@ -1,4 +1,4 @@
-Themes are an easy way to change how Jamtaba will look like. Currently there's five themes available: Black, Flat, Rounded, Ice and Volcano. Just select the one you like to use in the **Theme** Menu and it will load instantly.
+Themes are an easy way to change how Jamtaba will look like. Currently there are five themes available: Black, Flat, Rounded, Ice and Volcano. Just select the one you like to use in the **Theme** Menu and it will load instantly.
 
 [[/images/Jamtaba_Manual/theme menu.jpg|theme menu]]
 
