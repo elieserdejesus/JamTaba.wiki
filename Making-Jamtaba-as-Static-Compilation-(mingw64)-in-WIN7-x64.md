@@ -22,15 +22,15 @@ https://ufpr.dl.sourceforge.net/project/qt64ng/qt/x86-64/5.5.0/mingw-5.1/seh/qt-
 
 [[/images/QT_CMD.jpg|qt cmd]]
 
- and go to **C:\Qt\qt-5.5.0-x64-mingw510r0-seh-rev0\qt-everywhere-opensource-src-5.5.0 directory**.
+ and go to `C:\Qt\qt-5.5.0-x64-mingw510r0-seh-rev0\qt-everywhere-opensource-src-5.5.0` directory.
 
 Type:
 
-**set Path=C:\Qt\qt-5.5.0-x64-mingw510r0-seh-rev0\mingw64\bin;C:\Windows\System32;C:\Windows**
+`set Path=C:\Qt\qt-5.5.0-x64-mingw510r0-seh-rev0\mingw64\bin;C:\Windows\System32;C:\Windows`
 
 and then:
 
-**configure -release -opengl desktop -opensource -confirm-license -static -no-sql-psql -no-sql-mysql -no-sql-odbc -no-sql-tds -no-sql-oci -no-sql-db2 -no-sql-sqlite -no-sql-sqlite2 -no-sql-ibase -no-audio-backend -no-cups -no-nis -no-dbus -nomake examples -nomake tests -platform win32-g++**
+`configure -release -opengl desktop -opensource -confirm-license -static -no-sql-psql -no-sql-mysql -no-sql-odbc -no-sql-tds -no-sql-oci -no-sql-db2 -no-sql-sqlite -no-sql-sqlite2 -no-sql-ibase -no-audio-backend -no-cups -no-nis -no-dbus -nomake examples -nomake tests -platform win32-g++`
 
  and wait until the process finishes....
 
