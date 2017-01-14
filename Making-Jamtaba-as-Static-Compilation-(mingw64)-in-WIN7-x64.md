@@ -20,7 +20,7 @@ https://ufpr.dl.sourceforge.net/project/qt64ng/qt/x86-64/5.5.0/mingw-5.1/seh/qt-
 ***
 **3.-** Run the CMD in the start menu:
 
-[[/images/QT_CMD.jpg|qt cmd]]
+[[/images/CMD.jpg|cmd]]
 
  and go to `C:\Qt\qt-5.5.0-x64-mingw510r0-seh-rev0\qt-everywhere-opensource-src-5.5.0` directory.
 
