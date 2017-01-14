@@ -17,7 +17,9 @@ https://www.youtube.com/watch?v=Oyb20BAgx0U .
 
  It should read something like this:
 
-`QMAKE_LFLAGS = -static` 
+`QMAKE_LFLAGS = -static`
+
+[[/images/static.jpg|static]]
 
 ***
 **3.-** Run the QT CMD in the start menu:
