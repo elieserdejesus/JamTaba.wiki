@@ -26,11 +26,15 @@ https://www.youtube.com/watch?v=Oyb20BAgx0U .
 
  and go back one directory using `cd..` and then to the `src\qtbase` directory (type `cd src` and then `cd qtbase` to get there).
 
-Type: `set Path=C:\Qt\Qt5.5.1\Tools\mingw492_32\bin;C:\Windows\System32;C:\Windows`
+Type:
+
+`set Path=C:\Qt\Qt5.5.1\Tools\mingw492_32\bin;C:\Windows\System32;C:\Windows`
 
 [[/images/QT_CMD_2.jpg|qt cmd 2]]
 
-Now type: `configure -release -opengl desktop -opensource -confirm-license -static -no-sql-psql -no-sql-mysql -no-sql-odbc -no-sql-tds -no-sql-oci -no-sql-db2 -no-sql-sqlite -no-sql-sqlite2 -no-sql-ibase -no-audio-backend -no-cups -no-nis -no-dbus -nomake examples -nomake tests -platform win32-g++`
+Now type:
+
+`configure -release -opengl desktop -opensource -confirm-license -static -no-sql-psql -no-sql-mysql -no-sql-odbc -no-sql-tds -no-sql-oci -no-sql-db2 -no-sql-sqlite -no-sql-sqlite2 -no-sql-ibase -no-audio-backend -no-cups -no-nis -no-dbus -nomake examples -nomake tests -platform win32-g++`
 
  and wait until the process finishes....
 
