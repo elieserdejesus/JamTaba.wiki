@@ -1,4 +1,4 @@
-Static (to build the VST plugin) in QT 5.5.1:
+Static (to build the VST plugin) in QT 5.5.0:
 
 This tutorial is based on the method described in this video:
 
@@ -8,25 +8,25 @@ https://www.youtube.com/watch?v=Oyb20BAgx0U .
 ***
 **1.-** Download and install **QT** complete with all options checked.
 
-http://qt.mirror.constant.com/archive/qt/5.5/5.5.1/qt-opensource-windows-x86-mingw492-5.5.1.exe
+https://ufpr.dl.sourceforge.net/project/qt64ng/qt/x86-64/5.5.0/mingw-5.1/seh/qt-5.5.0-x64-mingw510r0-seh-rev0.exe
 
 ***
-**2.-** Go to `C:\Qt\Qt5.5.1\5.5\Src\qtbase\mkspecs\win32-g++` and edit the **qmake.conf** file. Look for the line `QMAKE_LFLAGS = ` and add `-static` .
+**2.-** Go to `C:\Qt\qt-5.5.0-x64-mingw510r0-seh-rev0\qt-5.5.0-x64-mingw510r0-seh-rev0\mkspecs\win32-g++` and edit the **qmake.conf** file. Look for the line `QMAKE_LFLAGS = ` and add `-static` .
 
  It should read something like this:
 
 `QMAKE_LFLAGS = -static` 
 
 ***
-**3.-** Run the QT CMD in the start menu:
+**3.-** Run the CMD in the start menu:
 
 [[/images/QT_CMD.jpg|qt cmd]]
 
- and go back one directory using cd.. and then to the **src\qtbase directory** (type **cd src** and then **cd qtbase** to get there).
+ and go to **C:\Qt\qt-5.5.0-x64-mingw510r0-seh-rev0\qt-everywhere-opensource-src-5.5.0 directory**.
 
 Type:
 
-**set Path=C:\Qt\Qt5.5.1\Tools\mingw492_32\bin;C:\Windows\System32;C:\Windows**
+**set Path=C:\Qt\qt-5.5.0-x64-mingw510r0-seh-rev0\mingw64\bin;C:\Windows\System32;C:\Windows**
 
 and then:
 
@@ -35,7 +35,7 @@ and then:
  and wait until the process finishes....
 
 ***
-**5.-** Next type `mingw32-make sub-src` and wait. It can take from 30 minutes to hours to finish!
+**5.-** Next type `mingw32-make` and wait. It can take from 30 minutes to hours to finish!
 
 ***
 **6.-** Run QT and go to the **tools-> Options menu**. In the QT versions tab, select Add and select the file **qmake.exe** from this directory `C:\Qt\Qt5.5.1\5.5\Src\qtbase\bin`
@@ -47,11 +47,11 @@ a) Name : QT5.
 
 b) Device : Local PC (default).
 
-c) Compiler : Mingw 4.9.2 32bit.
+c) Compiler : Mingw 5.1 64bit.
 
 d) Debugger : GNU gdb 7.8.
 
-e) Qt version: Qt 5.5.1 (Src).
+e) Qt version: Qt 5.5.0 (Src).
 
 ***
  An alternative way for compiling QT in Static can be found here : https://www.youtube.com/watch?v=chMNUzpN4pw . Be sure to use the correct flags posted above for building or else Qt will not compile.
