@@ -24,9 +24,7 @@ https://www.youtube.com/watch?v=Oyb20BAgx0U .
 
  and go back one directory using `cd..` and then to the `src\qtbase` directory (type `cd src` and then `cd qtbase` to get there).
 
-Type:
-
-`set Path=C:\Qt\Qt5.5.1\Tools\mingw492_32\bin;C:\Windows\System32;C:\Windows`
+Type: `set Path=C:\Qt\Qt5.5.1\Tools\mingw492_32\bin;C:\Windows\System32;C:\Windows`
 
 and then: `configure`
 
