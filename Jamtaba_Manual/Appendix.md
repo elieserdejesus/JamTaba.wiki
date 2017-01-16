@@ -22,7 +22,7 @@ NOTE: The VST/AU plugin has a separate folder where there is another **Jamtaba.j
 
 If you are running low on CPU resources (specially in old computers and monocore CPU systems) you can change the _refresh cycle time_ for all GUI proceses (i.e. peak meters, wave display).
 
-To do this, open the corresponding **Jamtaba.json**  or **Jamtaba64.json** file and change the **refreshRate** value to any number greater than 0. The default setting is 30 (Hz), so a lower value here will require less CPU power for GUI drawing.
+To do this, open the corresponding **Jamtaba.json**  or **Jamtaba64.json** file and change the **refreshRate** value to any number greater than 0. The default setting is 30 (Hz), so a lower value here will require less CPU power for GUI drawing. The maximum refresh Rate value allowed is 60.
 
 [[/images/Jamtaba_Manual/refresh_json.jpg|refresh rate]].
 
