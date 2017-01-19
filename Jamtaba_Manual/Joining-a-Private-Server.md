@@ -1,8 +1,8 @@
-A Private Server works the same way as a Public Server, but the difference is the URL is not Public, so it has to be entered by hand. First click the Ninjam Menu and then **Private Server** (or press **F2** in Jamtaba Standalone ).
+A Private Server works the same way as a Public Server, but the difference is the URL is not Public, so it has to be entered manually. First click the Ninjam Menu and then **Private Server** (or press **F2** in Jamtaba Standalone ).
 
 [[/images/Jamtaba_Manual/private server menu.jpg|private server menu]]
 
-Now type the URL of the server and the port of your private Server. There is a combo box to choose previous selections for the server name (see [[appendix|appendix]] to learn how to edit or remove an entry). Also if you need a password, you have to enter it here.
+Now type the **URL**, the **Port **of your private Server and a **User Name**. There is a combo box to choose previous selections for the server name (see [[appendix|appendix]] to learn how to edit or remove an entry). Also if you need a password, you have to enter it here.
 
 [[/images/Jamtaba_Manual/private server login.jpg|private server login]]
 
