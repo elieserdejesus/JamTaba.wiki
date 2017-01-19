@@ -6,7 +6,7 @@ Now type the URL of the server and the port of your private Server. There is a c
 
 [[/images/Jamtaba_Manual/private server login.jpg|private server login]]
 
-Once you click OK Jamtaba opens the Server Window and you’re ready to play.
+Once you click OK Jamtaba will open the Server Window and you’re ready to play.
  
 Now it’s time to learn the basics of the Jam Room. Let’s have a quick look!
 
