@@ -2,7 +2,7 @@ A Private Server works the same way as a Public Server, but the difference is th
 
 [[/images/Jamtaba_Manual/private server menu.jpg|private server menu]]
 
-Now type the **URL**, the **Port ** of your private Server and a **user name**. There is a combo box to choose previous selections for the server name (see [[appendix|appendix]] to learn how to edit or remove an entry). Also if you need a password, you have to enter it here.
+Now type the **URL**, the **Port** of your private server and a **user name**. There is a combo box to choose previous selections for the server name (see [[appendix|appendix]] to learn how to edit or remove an entry). Also if you need a password, you have to enter it here.
 
 [[/images/Jamtaba_Manual/private server login.jpg|private server login]]
 
