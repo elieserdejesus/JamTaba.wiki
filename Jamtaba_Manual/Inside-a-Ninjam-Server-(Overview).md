@@ -30,7 +30,7 @@ The link inside will open the full license in your native language.
 
 * **_Screen Saver Blocker:_**
 
-While Connected to a Server, Jamtaba will automatically avoid interruptions caused by the screen saver (if any).
+While Connected to a Server, Jamtaba will automatically avoid interruptions caused by the screen saver (if any). Normal operation will resume when leaving the room.
 
 ***
 * [[PREVIOUS: Joining a Private Server|Joining-a-Private-Server]].
