@@ -28,6 +28,10 @@ Press to show the terms of the license of the specific server you've joined:
 
 The link inside will open the full license in your native language.
 
+* **_Screen Saver Blocker:_**
+
+While Connected to a Server, Jamtaba will automatically avoid interruptions caused by the screen saver (if any).
+
 ***
 * [[PREVIOUS: Joining a Private Server|Joining-a-Private-Server]].
 
