@@ -72,6 +72,13 @@ RMS (root mean square) is a type of measurement for a waveform equivalent to it'
 Currently Jamtaba VST/AU has been fully tested to work in latest versions of Cubase, Live, Reaper, Studio One, Sonar, Logic and Energy XT . Some earlier versions of these hosts are not supported, so please use the latest one available.
 
 ***
+* **_Screen Saver Blocker (Mac & Windows only):_**
+
+In Windows while connected to a Server, Jamtaba will automatically avoid interruptions caused by the screen saver (if any). Normal operation will resume when leaving the room.
+
+I Mac the Screen saver will be disabled when Jamtaba is started. Normal operation will resume when closing Jamtaba.
+
+***
 * [[PREVIOUS: Jamtaba VST and AU Plugin|Jamtaba-VST-and-AU-Plugin-(Windows-and-Mac-only)]].
 
 * [[Back to Jamtaba's user guide menu|Jamtaba's-user-guide]].
