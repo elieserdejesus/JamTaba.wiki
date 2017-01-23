@@ -23,7 +23,7 @@ Just open the corresponding **Jamtaba.json** or **Jamtaba64.json** file in a tex
 NOTES:
 
 1. The VST/AU plugin has a separate folder where there is another **Jamtaba.json** and **Jamtaba64.json** file that has independent settings, so be careful which one you're editing (standalone or VST/AU Plugin).
-2. In versions 2.0.18 or earlier, the files are located in _[user]/AppData/Local/Jamtaba 2_.
+2. For versions 2.0.18 or earlier, the files are located in _[user]/AppData/Local/Jamtaba 2_.
 
 ***
 * _**CPU Optimization:**_
@@ -38,7 +38,7 @@ NOTES:
 
 1. Please close Jamtaba before changing this option for correct saving of the new option.
 2. Standalone and VST/AU versions have different .json files so each setting is independent from each other.
-3. In versions 2.0.18 or earlier, the files are located in _[user]/AppData/Local/Jamtaba 2_.
+3. For versions 2.0.18 or earlier, the files are located in _[user]/AppData/Local/Jamtaba 2_.
 
 ***
 * _**Editing Presets Names:**_
@@ -49,7 +49,7 @@ NOTES:
 
 1. The VST/AU plugin has a separate folder where there are additional **.json** Preset files that are independent from each other, so be careful which one you're editing (standalone or VST/AU Plugin).
 2. Presets for the Standalone x86 and x64 versions are incompatible with each other.
-3. In versions 2.0.18 or earlier, the files are located in _[user]/AppData/Local/Jamtaba 2_.
+3. For versions 2.0.18 or earlier, the files are located in _[user]/AppData/Local/Jamtaba 2_.
 
 ***
 * _**Editing the private servers list in combobox:**_
@@ -62,7 +62,7 @@ Remember that new servers are added automatically when typing new ones and conne
 
 NOTES:
 1. The VST/AU plugin has a separate folder where there is another **Jamtaba.json** and **Jamtaba64.json** file that has independent settings, so be careful which one you're editing (standalone or VST/AU Plugin).
-2. In versions 2.0.18 or earlier, the files are located in _[user]/AppData/Local/Jamtaba 2_.
+2. For versions 2.0.18 or earlier, the files are located in _[user]/AppData/Local/Jamtaba 2_.
 
 ***
 * _**Reaper Voice Chat and Session Mode:**_
