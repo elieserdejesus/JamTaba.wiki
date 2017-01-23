@@ -30,7 +30,7 @@ NOTES:
 
 If you are running low on CPU resources (specially in old computers and monocore CPU systems) you can change the _refresh cycle time_ for all GUI proceses (i.e. peak meters, wave display).
 
-To do this, open the corresponding **Jamtaba.json**  or **Jamtaba64.json** file and change the **refreshRate** value to any number greater than 0. The default setting is 30 (Hz), so a lower value here will require less CPU power for GUI drawing. The maximum refresh Rate value allowed is 60.
+To do this, open the corresponding **Jamtaba.json**  or **Jamtaba64.json** file located under **_[user]/AppData/Roaming/Jamtaba 2_** and change the **refreshRate** value to any number greater than 0. The default setting is 30 (Hz), so a lower value here will require less CPU power for GUI drawing. The maximum refresh Rate value allowed is 60.
 
 [[/images/Jamtaba_Manual/refresh_json.jpg|refresh rate]].
 
@@ -38,6 +38,7 @@ NOTES:
 
 1. Please close Jamtaba before changing this option for correct saving of the new option.
 2. Standalone and VST/AU versions have different .json files so each setting is independent from each other.
+3. In versions 2.0.18 or earlier, the files are located in _[user]/AppData/Local/Jamtaba 2_.
 
 ***
 * _**Editing Presets Names:**_
