@@ -15,7 +15,10 @@ It is possible to set any value between -0.1 and 0.3 directly in the Jamtaba.jso
 
 Just open the corresponding **Jamtaba.json** or **Jamtaba64.json** file in a text editor and save. This files are located under **_[user]/AppData/Roaming/Jamtaba 2_**.
 
-NOTE: The VST/AU plugin has a separate folder where there is another **Jamtaba.json** and **Jamtaba64.json** file that has independent settings, so be careful which one you're editing (standalone or VST/AU Plugin).
+NOTES:
+
+1. The VST/AU plugin has a separate folder where there is another **Jamtaba.json** and **Jamtaba64.json** file that has independent settings, so be careful which one you're editing (standalone or VST/AU Plugin).
+2. In versions 2.0.18 or earlier, the files are located in _[user]/AppData/Local/Jamtaba 2_
 
 ***
 * _**CPU Optimization:**_
@@ -40,11 +43,14 @@ NOTES:
 
 1. The VST/AU plugin has a separate folder where there are additional **.json** Preset files that are independent from each other, so be careful which one you're editing (standalone or VST/AU Plugin).
 2. Presets for the Standalone x86 and x64 versions are incompatible with each other.
+3. In versions 2.0.18 or earlier, the files are located in _[user]/AppData/Local/Jamtaba 2_ 
 
 ***
 * _**Editing the private servers list in combobox:**_
 
 If you need to edit the url or remove any server name from the list that appear in the private server combobox, you'll have to do it manually. This entry can be found in the corresponding **Jamtaba.json** or **Jamtaba64.json** file under **_[user]/AppData/Roaming/Jamtaba 2_**:
+
+NOTE: In versions 2.0.18 or earlier, the files are located in _[user]/AppData/Local/Jamtaba 2_ 
 
 [[/images/Jamtaba_Manual/pr_serv_list.jpg|private server list]].
 
