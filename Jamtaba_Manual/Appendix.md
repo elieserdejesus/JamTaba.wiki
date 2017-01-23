@@ -1,11 +1,11 @@
 ***
 * _**Ogg Vorbis Encoding quality:**_
 
-* **LOW** (Standalone only) sets the quality to **-0.1**; upload bandwidth requirements: ~48 – ~64 Kbit/s.
+* **LOW** (Standalone only) sets quality to **-0.1**; upload bandwidth requirements: ~48 – ~64 Kbit/s.
 
-* **NORMAL** (Standalone only) sets the quality to **0**; upload bandwidth requirements: ~64 – ~80 Kbit/s.
+* **NORMAL** (Standalone only) sets quality to **0**; upload bandwidth requirements: ~64 – ~80 Kbit/s.
 
-* **HIGH** (Standalone only) sets the quality to **0.3**; upload bandwidth requirements: ~112 – ~128 Kbit/s.
+* **HIGH** (Standalone only) sets quality to **0.3**; upload bandwidth requirements: ~112 – ~128 Kbit/s.
 
 * Quality set to **0.1** (**editing json file only**); upload bandwidth requirements: ~80 – ~96 Kbit/s.
 
