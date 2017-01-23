@@ -2,6 +2,8 @@ This section describes the basic functions of the Main Window of Jamtaba. This s
 In the image below, the green text box means you can click a button only and Red text box means you can drag a knob or fader with the mouse. 
 
 [[/images/Jamtaba_Manual/main window 2.0.14_full.jpg|main window]]
+
+NOTE: It's very important that the **system memory** indicator do not reach 100%. If this happens, close any other programs or unload any VST instruments that are not being used.
 ***
 * [[PREVIOUS: Installation|Installation]].
 
