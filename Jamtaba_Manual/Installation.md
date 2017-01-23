@@ -28,7 +28,8 @@ Use the **Clear and Scan** button to delete all the plugins already detected and
 
  To access the VST menu you can use the **F7** key instead (standalone only).
 
-NOTE:
+NOTES:
+
 1. When launching Jamtaba the first time a new directory is created in **_[user]/AppData/Roaming.** called **__JamTaba 2__** where all configuration files, themes, presets, cache, etc. will be stored.
 2. For versions 2.0.18 or earlier, the files are located in _[user]/AppData/Local/Jamtaba 2_.
 
