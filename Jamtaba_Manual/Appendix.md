@@ -7,9 +7,9 @@
 
 * **HIGH** sets the quality to **0.3**; upload bandwidth requirements:	~112 – ~128 Kbit/s.
 
-* Quality set to **0.1** (json file only); upload bandwidth requirements: ~80 – ~96 Kbit/s.
+* Quality set to **0.1** (**editing json file only**); upload bandwidth requirements: ~80 – ~96 Kbit/s.
 
-* Quality set to **0.2** (json file only); upload bandwidth requirements: ~96 – ~112 Kbit/s.
+* Quality set to **0.2** (**editing json file only**); upload bandwidth requirements: ~96 – ~112 Kbit/s.
 
 
 This values apply to each channel, so if you use two channels in Jamtaba, your bandwidth requirements will double. Overall our tests have shown that NORMAL is an adequate encoding quality for most instruments, but feel free to experiment with the HIGH setting if you feel you need an extra quality sound.
@@ -23,7 +23,7 @@ Just open the corresponding **Jamtaba.json** or **Jamtaba64.json** file in a tex
 NOTES:
 
 1. The VST/AU plugin has a separate folder where there is another **Jamtaba.json** and **Jamtaba64.json** file that has independent settings, so be careful which one you're editing (standalone or VST/AU Plugin).
-2. In versions 2.0.18 or earlier, the files are located in _[user]/AppData/Local/Jamtaba 2_
+2. In versions 2.0.18 or earlier, the files are located in _[user]/AppData/Local/Jamtaba 2_.
 
 ***
 * _**CPU Optimization:**_
@@ -48,20 +48,20 @@ NOTES:
 
 1. The VST/AU plugin has a separate folder where there are additional **.json** Preset files that are independent from each other, so be careful which one you're editing (standalone or VST/AU Plugin).
 2. Presets for the Standalone x86 and x64 versions are incompatible with each other.
-3. In versions 2.0.18 or earlier, the files are located in _[user]/AppData/Local/Jamtaba 2_ 
+3. In versions 2.0.18 or earlier, the files are located in _[user]/AppData/Local/Jamtaba 2_.
 
 ***
 * _**Editing the private servers list in combobox:**_
 
 If you need to edit the url or remove any server name from the list that appear in the private server combobox, you'll have to do it manually. This entry can be found in the corresponding **Jamtaba.json** or **Jamtaba64.json** file under **_[user]/AppData/Roaming/Jamtaba 2_**:
 
-NOTE: In versions 2.0.18 or earlier, the files are located in _[user]/AppData/Local/Jamtaba 2_ 
-
 [[/images/Jamtaba_Manual/pr_serv_list.jpg|private server list]].
 
 Remember that new servers are added automatically when typing new ones and connecting. No need to edit in this case.
 
-NOTE: The VST/AU plugin has a separate folder where there is another **Jamtaba.json** and **Jamtaba64.json** file that has independent settings, so be careful which one you're editing (standalone or VST/AU Plugin).
+NOTES:
+1. The VST/AU plugin has a separate folder where there is another **Jamtaba.json** and **Jamtaba64.json** file that has independent settings, so be careful which one you're editing (standalone or VST/AU Plugin).
+2. In versions 2.0.18 or earlier, the files are located in _[user]/AppData/Local/Jamtaba 2_.
 
 ***
 * _**Reaper Voice Chat and Session Mode:**_
