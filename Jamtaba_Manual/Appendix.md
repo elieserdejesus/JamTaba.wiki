@@ -1,22 +1,22 @@
 ***
 * _**Ogg Vorbis Encoding quality:**_
 
-* **LOW** (in Standalone only) sets the quality to **-0.1**; upload bandwidth requirements: ~48 – ~64 Kbit/s.
+* **LOW** (Standalone only) sets the quality to **-0.1**; upload bandwidth requirements: ~48 – ~64 Kbit/s.
 
-* **NORMAL** (in Standalone only) sets the quality to **0**; upload bandwidth requirements: ~64 – ~80 Kbit/s.
+* **NORMAL** (Standalone only) sets the quality to **0**; upload bandwidth requirements: ~64 – ~80 Kbit/s.
 
-* **HIGH** (in Standalone only) sets the quality to **0.3**; upload bandwidth requirements: ~112 – ~128 Kbit/s.
+* **HIGH** (Standalone only) sets the quality to **0.3**; upload bandwidth requirements: ~112 – ~128 Kbit/s.
 
 * Quality set to **0.1** (**editing json file only**); upload bandwidth requirements: ~80 – ~96 Kbit/s.
 
 * Quality set to **0.2** (**editing json file only**); upload bandwidth requirements: ~96 – ~112 Kbit/s.
 
+It is possible to set any value between -0.1 and 0.3 directly in the Jamtaba.json or Jamtaba64.json file editing the **encodingQuality** value (use this method to change the VST/AU Plugin quality):
+
+[[/images/Jamtaba_Manual/enc_qual.jpg|encoder quality]].
 
 This values apply to each channel, so if you use two channels in Jamtaba, your bandwidth requirements will double. Overall our tests have shown that NORMAL is an adequate encoding quality for most instruments, but feel free to experiment with the HIGH setting if you feel you need an extra quality sound.
 
-It is possible to set any value between -0.1 and 0.3 directly in the Jamtaba.json or Jamtaba64.json file editing the **encodingQuality** value:
-
-[[/images/Jamtaba_Manual/enc_qual.jpg|encoder quality]].
 
 Just open the corresponding **Jamtaba.json** or **Jamtaba64.json** file in a text editor and save. This files are located under **_[user]/AppData/Roaming/Jamtaba 2_**.
 
