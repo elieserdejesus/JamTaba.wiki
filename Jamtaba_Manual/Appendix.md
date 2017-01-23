@@ -1,11 +1,16 @@
 ***
 * _**Ogg Vorbis Encoding quality:**_
 
-* **LOW** sets the quality to **-q -0.1**; upload bandwidth requirements:	~48 – ~64 Kbit/s.
+* **LOW** sets the quality to **-0.1**; upload bandwidth requirements:	~48 – ~64 Kbit/s.
 
-* **NORMAL** sets the quality to **-q 0**; upload bandwidth requirements: ~64 – ~80 Kbit/s.
+* **NORMAL** sets the quality to **0**; upload bandwidth requirements: ~64 – ~80 Kbit/s.
 
-* **HIGH** sets the quality to **-q 0.3**; upload bandwidth requirements:	~112 – ~128 Kbit/s.
+* **HIGH** sets the quality to **0.3**; upload bandwidth requirements:	~112 – ~128 Kbit/s.
+
+* Quality set to **0.1** (json file only); upload bandwidth requirements: ~80 – ~96 Kbit/s.
+
+* Quality set to **0.2** (json file only); upload bandwidth requirements: ~96 – ~112 Kbit/s.
+
 
 This values apply to each channel, so if you use two channels in Jamtaba, your bandwidth requirements will double. Overall our tests have shown that NORMAL is an adequate encoding quality for most instruments, but feel free to experiment with the HIGH setting if you feel you need an extra quality sound.
 
