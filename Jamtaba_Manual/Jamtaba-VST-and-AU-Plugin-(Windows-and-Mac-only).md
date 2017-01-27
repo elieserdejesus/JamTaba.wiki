@@ -1,8 +1,14 @@
-Jamtaba can be used as a VST (Windows) and as AU (MAC) plugin. Just open your D.A.W. and refresh the plugin list. There should be a new plugin called “Jamtaba 2”. If you installed the 32bit version (windows only), then the plugin will also be 32bit, but if you have the 64bit version of Jamtaba, the plugin (AU for MAC) will be 64 bit too.  Consider that at the moment Jamtaba can’t work as a wrapper, meaning the 64bit version can’t open 32bit plugins and viceversa.
+Jamtaba can be used as a VST (Windows) and as AU (MAC) plugin. Just open your D.A.W. and refresh the plugin list. There should be a new plugin called “Jamtaba 2”.
+
+ If you installed the 32bit version (windows only), then the plugin will also be 32bit, but if you have the 64bit version of Jamtaba, the plugin (AU for MAC) will be 64 bit too.
+
+ Consider that at the moment Jamtaba can’t work as a wrapper, meaning the 64bit version can’t open 32bit plugins and viceversa.
 
 So why use Jamtaba as VST plugin if I have the Standalone version?
 
-Most of the musicians that use the computer to work with audio (sound designers, studio engineers, etc.) already have their favorite D.A.W. running and probably there’s where most work is done, so there’s no need to change you environment to connect to Ninjam servers with Jamtaba. Just insert the plugin onthe master channel of your favourite D.A.W. software (see [[appendix|appendix]] for supported hosts) and start Jamming!
+Most of the musicians that use the computer to work with audio (sound designers, studio engineers, etc.) already have their favorite D.A.W. running and probably there’s where most work is done, so there’s no need to change you environment to connect to Ninjam servers with Jamtaba.
+
+ Just insert the plugin onthe master channel of your favourite D.A.W. software (see [[appendix|appendix]] for supported hosts) and start Jamming!
 
 The VST version of Jamtaba has the same functionality as the Standalone, except for the routing, VST/AU plugins that are handled by the Host and the way the window size is managed.
 
