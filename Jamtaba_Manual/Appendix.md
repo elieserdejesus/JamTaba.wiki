@@ -38,7 +38,7 @@ NOTES:
 
 1. Please close Jamtaba before changing this option for correct saving of the new option.
 2. Standalone and VST/AU versions have different .json files so each setting is independent from each other.
-3. For versions 2.0.18 or earlier, the files are located in _[user]/AppData/Local/Jamtaba 2_.
+3. For version 2.0.18, the files are located in _[user]/AppData/Local/Jamtaba 2_.
 
 ***
 * _**Editing Presets Names:**_
@@ -83,6 +83,11 @@ RMS (root mean square) is a type of measurement for a waveform equivalent to it'
 * _**Jamtaba VST (Windows) and AU (MAC) Plugin Supported Hosts:**_
 
 Currently Jamtaba VST/AU has been fully tested to work in latest versions of Cubase, Live, Reaper, Studio One, Sonar, Logic and Energy XT . Some earlier versions of these hosts are not supported, so please use the latest one available.
+
+***
+* _**Unsupported VSTPlugins in Jamtaba Windows Standalone:**_
+
+Our tests have shown the following VST plugins are not working in Jamtaba Standalone at the moment: Kontakt 4, SampleTank 2, Eastwest - Quantum Leap Symphonic Orchestra, boost11, sonitus. For more information and reporting, please use this thread: https://github.com/elieserdejesus/JamTaba/issues/91
 
 ***
 * **_Screen Saver Blocker (Mac & Windows only):_**
