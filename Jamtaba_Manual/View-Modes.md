@@ -4,7 +4,7 @@
 
 NOTE: Full Screen Mode is not available in the VST/AU plugin version of Jamtaba.
 
- To change the VST/AU Plugin window size, there's a **Window Size** menu. Please refer to the [[Jamtaba VST and AU Plugin|Jamtaba-VST-and-AU-Plugin-(Windows-and-Mac-only)]] section for details.
+ To change the VST/AU Plugin window size, please refer to the [[Jamtaba VST and AU Plugin|Jamtaba-VST-and-AU-Plugin-(Windows-and-Mac-only)]] section for details.
 
 ***
 * [[PREVIOUS: The Language Menu|The-Language-Menu]].
