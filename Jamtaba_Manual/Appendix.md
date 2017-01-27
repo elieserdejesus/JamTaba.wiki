@@ -102,8 +102,8 @@ If you need a custom size for the plugin window, you'll need to edit the corresp
 
 NOTES:
 
-1. Please close the host before changin these values. Everytime you close Jamtaba standalone or the plugin, these values are saved with the last ones used.
-2. Maximun Hight and Width values may not apply to your specific screen size.
+1. Please close the host before changing these values. Every time you close Jamtaba standalone or the host D.A.W., these values are saved with the last ones used.
+2. Maximum Height and Width values may not apply to your specific screen size.
 
 ***
 * [[PREVIOUS: Jamtaba VST and AU Plugin|Jamtaba-VST-and-AU-Plugin-(Windows-and-Mac-only)]].
