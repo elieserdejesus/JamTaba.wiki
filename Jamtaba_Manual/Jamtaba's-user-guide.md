@@ -19,7 +19,6 @@ Here you will find detailed information about all the powerful features you can 
 * [[Showing Chord Progressions during a Jam|Showing-Chord-Progressions-during-a-Jam]].
 * [[Local automute entering a Room|Local-automute-entering-a-Room]].
 * [[The Language Menu|The-Language-Menu]].
-* [[View Modes|View-Modes]].
 * [[Metering and Wave Drawing|Metering-and-Wave-Drawing]].
 * [[Themes|Themes]].
 * [[The Ninjam and Help Menus|The-Ninjam-and-Help-Menus]].
