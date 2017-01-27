@@ -93,7 +93,7 @@ I Mac the Screen saver will be disabled when Jamtaba is started. Normal operatio
 ***
 * **_Customizing the VST/AU plugin window size (Mac & Windows only):_**
 
-If the increase/decrease options in the **Window Size** menu are grayed out or if you need a custom size for the plugin window just open the corresponding **Jamtaba.json** or **Jamtaba64.json** file in a text editor and change the **Height** and/or **Width** values.
+If you need a custom size for the plugin window, you'll need to edit the corresponding **Jamtaba.json** or **Jamtaba64.json** file in a text editor and change the **Height** and/or **Width** values manually.
 
 [[/images/Jamtaba_Manual/height width.jpg|height width]].
 
