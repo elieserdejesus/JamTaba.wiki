@@ -32,7 +32,7 @@ NOTE: The Midi Tools Button is not available in the VST/AU Plugin version.
 
 _**Route to Main feature for Midi Subchannel:**_
 
-Use this checkbox when you need to input **Audio and Midi** at the same time (Vocoders, Loopers, etc.). In this case, all midi information on the midi subchannel will be routed to the main channel.
+Use this checkbox when you need to input **Audio and Midi** at the same time (Vocoders, Loopers, etc.). In this case, all midi information on the midi subchannel will be routed to the main channel and added to it's input.
 
 ***
 * [[PREVIOUS: The Control Section|The-Control-Section]].
