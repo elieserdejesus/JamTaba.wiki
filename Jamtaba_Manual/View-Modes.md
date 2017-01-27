@@ -4,9 +4,7 @@
 
 NOTE: Full Screen Mode is not available in the VST/AU plugin version of Jamtaba.
 
- To change the VST/AU Plugin window size, there's an option called **Window size** in the View Menu.
-
- You can increase or decrease the plugin size so it fits correctly your screen size inside your host. If you see these options grayed out this means you can't change the window size using this method. In this case refer to the [[appendix|appendix]] for custom window size or if you need a special large, wide or square type of window size.
+ To change the VST/AU Plugin window size, there's a **Window Size** menu. Please refer to the [[Jamtaba VST and AU Plugin|Jamtaba-VST-and-AU-Plugin-(Windows-and-Mac-only)]] section for details.
 
 ***
 * [[PREVIOUS: The Language Menu|The-Language-Menu]].
