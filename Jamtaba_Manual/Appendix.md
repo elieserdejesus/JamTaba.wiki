@@ -5,11 +5,11 @@
 
 * **NORMAL** (Standalone only) sets quality to **0**; upload bandwidth needed: ~64 – ~80 Kbit/s.
 
-* **HIGH** (Standalone only) sets quality to **0.3**; upload bandwidth needed: ~112 – ~128 Kbit/s.
-
 * Quality set to **0.1** (**editing json file only**); upload bandwidth needed: ~80 – ~96 Kbit/s.
 
 * Quality set to **0.2** (**editing json file only**); upload bandwidth needed: ~96 – ~112 Kbit/s.
+
+* **HIGH** (Standalone only) sets quality to **0.3**; upload bandwidth needed: ~112 – ~128 Kbit/s.
 
 It is possible to set any value between -0.1 and 0.3 directly in the Jamtaba.json or Jamtaba64.json file editing the **encodingQuality** value (use this method to change the VST/AU Plugin quality):
 
