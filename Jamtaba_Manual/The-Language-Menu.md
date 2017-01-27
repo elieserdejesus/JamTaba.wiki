@@ -16,7 +16,7 @@ Portuguese:
 ***
 * [[PREVIOUS: Local automute entering a Room|Local-automute-entering-a-Room]].
 
-* [[NEXT: Metering and Wave Drawing|Metering-and-Wave-Drawing]].
+* [[NEXT: Metering, Wave Drawing and View Modes|Metering,-Wave-Drawing-and-View-Modes]].
 
 * [[Back to Jamtaba's user guide menu|Jamtaba's-user-guide]].
 
