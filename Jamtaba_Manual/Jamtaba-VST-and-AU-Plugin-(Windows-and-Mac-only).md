@@ -4,7 +4,7 @@ So why use Jamtaba as VST plugin if I have the Standalone version?
 
 Most of the musicians that use the computer to work with audio (sound designers, studio engineers, etc.) already have their favorite D.A.W. running and probably there’s where most work is done, so there’s no need to change you environment to connect to Ninjam servers with Jamtaba. Just insert the plugin onthe master channel of your favourite D.A.W. software (see [[appendix|appendix]] for supported hosts) and start Jamming!
 
-The VST version of Jamtaba has the same functionality as the Standalone, except for the routing and VST/AU plugins that are handled by the Host.
+The VST version of Jamtaba has the same functionality as the Standalone, except for the routing, VST/AU plugins that are handled by the Host and the way the window size is managed.
 
 [[/images/Jamtaba_Manual/reaper handle in-out.jpg|ins-outs]]
 
@@ -12,11 +12,21 @@ NOTE: If you need to use two channels, please refer to your specific D.A.W. soft
 
 * _**VST/AU Plugin Window Size**_
 
-You can increase or decrease the plugin window size so it fits correctly inside your host.
+You can increase or decrease the plugin window size so it will fit correctly inside your host D.A.W.:
 
 [[/images/Jamtaba_Manual/window size.jpg|window size]]
 
- If you see these options grayed out it means that you can't change the window size using this method because it's already at maximum or minimum size. In this case refer to the [[Appendix|appendix]] for custom window size.
+ If both options are grayed out it means that your screen is too small to resize and you are using the minimum size available. In this case refer to the [[Appendix|appendix]] section for custom window size.
+
+[[/images/Jamtaba_Manual/window size_grayed out.jpg|window size grayed out]]
+
+Most of the time you'll be able to use this functio
+
+[[/images/Jamtaba_Manual/window size_Increase.jpg|window size increase]].
+
+[[/images/Jamtaba_Manual/window size_Decrease.jpg|window size decrease]].
+
+
 
 
 * _**VST/AU Host Sync:**_
