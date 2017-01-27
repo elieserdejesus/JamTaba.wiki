@@ -22,11 +22,11 @@ You can increase or decrease the plugin window size so it will fit correctly ins
 
 [[/images/Jamtaba_Manual/window size.jpg|window size]]
 
-If you can only use **Increase**, then your screen is at the minimum size possible:
+If **Increase** is your only option, then your screen is at the minimum size available:
 
 [[/images/Jamtaba_Manual/window size_Increase.jpg|window size increase]].
 
-In case **Decrease** is the only option available, then your screen is at the maximum size:
+In case **Decrease** is the only option, then your screen is already at the maximum size possible:
 
 [[/images/Jamtaba_Manual/window size_Decrease.jpg|window size decrease]].
 
