@@ -18,8 +18,6 @@ When you enter a server and others have been using chord progressions in the las
 
  You can click the button and "download" the progression to your local client. In this case, as explained above, the progression will be in sync with the whole jam.
 
-NOTE: This feature is not available for other ninjam clients.
-
 ***
 * [[PREVIOUS: The Chat Window|The-Chat-Window]].
 
