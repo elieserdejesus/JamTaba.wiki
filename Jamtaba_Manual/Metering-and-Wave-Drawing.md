@@ -48,7 +48,7 @@ Here's how the waveforms look like:
 [[/images/Jamtaba_Manual/buildings_drawing.jpg|buildings_drawing]]
 
 ***
-* [[PREVIOUS: View Modes|View-Modes]].
+* [[PREVIOUS: The Language Menu|The-Language-Menu]].
 
 * [[NEXT: Themes|Themes]].
 
