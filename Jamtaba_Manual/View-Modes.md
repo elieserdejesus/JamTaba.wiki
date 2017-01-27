@@ -1,7 +1,6 @@
  Jamtaba Standalone has two different modes for you to choose how the graphic interface that is shown. Normal (traditional resizable window) and Full screen mode. To change the view mode to Full Screen, select the **View** Menu and choose **Full Screen Mode** (or press **F11** in Standalone). Use this mode when you need Jamtaba to use the whole screen.
 
-NOTE:
-1. Full Screen Mode is not available in the VST/AU plugin version of Jamtaba.
+NOTE: Full Screen Mode is not available in the VST/AU plugin version of Jamtaba.
 
  To change the VST/AU Plugin window size, there's an option called **Window size** in the View Menu.
 
