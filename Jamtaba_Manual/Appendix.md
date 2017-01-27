@@ -89,7 +89,7 @@ Currently Jamtaba VST/AU has been fully tested to work in latest versions of Cub
 
 In Windows while connected to a Server, Jamtaba will automatically avoid interruptions caused by the screen saver (if any). Normal operation will resume when leaving the room.
 
-I Mac the Screen saver will be disabled when Jamtaba is started. Normal operation will resume when closing Jamtaba.
+In Mac computers the Screen saver will be disabled when Jamtaba is started. Normal operation will resume when closing Jamtaba.
 
 ***
 * **_Customizing the VST/AU plugin window size (Mac & Windows only):_**
