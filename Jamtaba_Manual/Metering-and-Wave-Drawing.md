@@ -47,6 +47,14 @@ Here's how the waveforms look like:
 
 [[/images/Jamtaba_Manual/buildings_drawing.jpg|buildings_drawing]]
 
+* _**Full screen mode (Standalone only):**_
+
+Jamtaba Standalone has two different modes for you to choose how the graphic interface that is shown. The traditional resizable window and a Full screen mode. To change the view mode to Full Screen, select the **View** Menu and choose **Full Screen Mode** (or press **F11** in Standalone). Use this mode when you need Jamtaba to use the whole screen.
+
+[[/images/Jamtaba_Manual/view menu.jpg|view menu]]
+
+NOTE: Full Screen Mode is not available for the VST/AU plugin version.
+
 ***
 * [[PREVIOUS: The Language Menu|The-Language-Menu]].
 
