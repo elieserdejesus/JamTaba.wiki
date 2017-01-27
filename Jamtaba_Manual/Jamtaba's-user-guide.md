@@ -19,7 +19,7 @@ Here you will find detailed information about all the powerful features you can 
 * [[Showing Chord Progressions during a Jam|Showing-Chord-Progressions-during-a-Jam]].
 * [[Local automute entering a Room|Local-automute-entering-a-Room]].
 * [[The Language Menu|The-Language-Menu]].
-* [[Metering and Wave Drawing|Metering-and-Wave-Drawing]].
+* [[Metering, Wave Drawing and View Modes|Metering,-Wave-Drawing-and-View-Modes]].
 * [[Themes|Themes]].
 * [[The Ninjam and Help Menus|The-Ninjam-and-Help-Menus]].
 * [[Jamtaba VST and AU Plugin|Jamtaba-VST-and-AU-Plugin-(Windows-and-Mac-only)]].
