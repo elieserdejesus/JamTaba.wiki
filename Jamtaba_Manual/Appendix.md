@@ -97,8 +97,10 @@ If the increase/decrease options in the **Window Size** menu are grayed out:
 
 [[/images/Jamtaba_Manual/window size_grayed out.jpg|Window size_grayed out]].
 
-or if you need a custom size for the plugin window you have to edit the json file
+or if you need a custom size for the plugin window just open the corresponding **Jamtaba.json** or **Jamtaba64.json** file in a text editor and save. This files are located under **_[user]/AppData/Roaming/JamTaba 2_/VstPlugin**. You can choose any value for **Width** (minimum 600) and **Height** (Minimum 995).
 
+
+Save the file and relaunch your host.
 
 ***
 * [[PREVIOUS: Jamtaba VST and AU Plugin|Jamtaba-VST-and-AU-Plugin-(Windows-and-Mac-only)]].
