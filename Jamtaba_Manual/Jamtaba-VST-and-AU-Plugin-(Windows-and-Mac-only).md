@@ -16,18 +16,17 @@ You can increase or decrease the plugin window size so it will fit correctly ins
 
 [[/images/Jamtaba_Manual/window size.jpg|window size]]
 
- If both options are grayed out it means that your screen is too small to resize and you are using the minimum size available. In this case refer to the [[Appendix|appendix]] section for custom window size.
+ If both options are grayed out it means that your screen is too small to resize and you are using the only size available. If you still want to change it, please go to the [[Appendix|appendix]] section for details on how to set a custom window size.
 
 [[/images/Jamtaba_Manual/window size_grayed out.jpg|window size grayed out]]
 
-Most of the time you'll be able to use this functio
+If you can only use **Increase**, then your screen is at the minimum size possible:
 
 [[/images/Jamtaba_Manual/window size_Increase.jpg|window size increase]].
 
+In case **Decrease** is the only option available, then your screen is at the maximum size:
+
 [[/images/Jamtaba_Manual/window size_Decrease.jpg|window size decrease]].
-
-
-
 
 * _**VST/AU Host Sync:**_
 
