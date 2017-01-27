@@ -91,6 +91,16 @@ In Windows while connected to a Server, Jamtaba will automatically avoid interru
 I Mac the Screen saver will be disabled when Jamtaba is started. Normal operation will resume when closing Jamtaba.
 
 ***
+* **_Customizing the VST/AU plugin window size (Mac & Windows only):_**
+
+If the increase/decrease options in the **Window Size** menu are grayed out:
+
+[[/images/Jamtaba_Manual/window size_grayed out.jpg|Window size_grayed out]].
+
+or if you need a custom size for the plugin window you have to edit the json file
+
+
+***
 * [[PREVIOUS: Jamtaba VST and AU Plugin|Jamtaba-VST-and-AU-Plugin-(Windows-and-Mac-only)]].
 
 * [[Back to Jamtaba's user guide menu|Jamtaba's-user-guide]].
