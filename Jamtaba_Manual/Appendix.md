@@ -99,7 +99,7 @@ If the increase/decrease options in the **Window Size** menu are grayed out:
 
 or if you need a custom size for the plugin window just open the corresponding **Jamtaba.json** or **Jamtaba64.json** file in a text editor, change the Height and/or Width values.
 
- These files are located under **_[user]/AppData/Roaming/JamTaba 2_/VstPlugin**. You can choose any value for **Height** from 600 upto 900 and for **Width** from 990 upto 1485. Save the .json file and relaunch your host.
+ These files are located under **_[user]/AppData/Roaming/JamTaba 2/VstPlugin_**. You can choose any value for **Height** from 600 upto 900 and for **Width** from 990 upto 1485. Save the .json file and relaunch your host.
 
 NOTE: Please close the host before changin these values. Everytime you close Jamtaba standalone or the plugin, these values are saved with the last ones used.
 
