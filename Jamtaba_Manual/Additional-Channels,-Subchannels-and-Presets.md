@@ -34,7 +34,11 @@ _**Route Midi Input to first Subchannel:**_
 
 [[/images/Jamtaba_Manual/route midi.jpg|route midi]]
 
-Use this checkbox when you need to input **Audio and Midi** at the same time (Vocoders, Loopers, etc.). In this case, all midi that comes in the second subchannel will be routed to the first subchannel and added to it's input. It uses the second subchannel as an additional midi input for the first subchannel.
+Use this checkbox when you need to input additional midi data to a channel. Because each channel (and subchannel) is allowed only one input at a time, you can use a subchannel to add a second input at the same time (useful for Vocoders, Loopers, etc.).
+
+ In this case, all midi data that comes in the **second subchannel** will be routed to the first subchannel and added to it's input. It uses the second subchannel as an additional midi input for the first subchannel. An indication will appear in the upper section of the second subchannel when enabled:
+
+[[/images/Jamtaba_Manual/route midi_arrow.jpg|route midi_arrow]]
 
 ***
 * [[PREVIOUS: The Control Section|The-Control-Section]].
