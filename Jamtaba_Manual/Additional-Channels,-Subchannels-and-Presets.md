@@ -30,7 +30,7 @@ If you press this button you’ll find options to configure the split keyboard f
 
 NOTE: The Midi Tools Button is not available in the VST/AU Plugin version. 
 
-_**Route to Main feature for Midi Subchannel:**_
+_**Route Midi Input to first Subchannel:**_
 
 [[/images/Jamtaba_Manual/route midi.jpg|route midi]]
 
