@@ -32,7 +32,9 @@ NOTE: The Midi Tools Button is not available in the VST/AU Plugin version.
 
 _**Route to Main feature for Midi Subchannel:**_
 
-Use this checkbox when you need to input **Audio and Midi** at the same time (Vocoders, Loopers, etc.). In this case, all midi information on the midi subchannel will be routed to the main channel and added to it's input.
+[[/images/Jamtaba_Manual/route midi.jpg|route midi]]
+
+Use this checkbox when you need to input **Audio and Midi** at the same time (Vocoders, Loopers, etc.). In this case, all midi that comes in the second subchannel will be routed to the main channel and added to it's audio input. This option is not available for the first subchannel.
 
 ***
 * [[PREVIOUS: The Control Section|The-Control-Section]].
