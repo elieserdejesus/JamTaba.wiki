@@ -40,7 +40,7 @@ Use this checkbox when you need to input additional midi data to a channel. Beca
 
 [[/images/Jamtaba_Manual/route midi_arrow_2.jpg|route midi_arrow_2]]
 
-When **no input** is selected in the first channel, the arrow indicating this function will be dotted for convenience.
+When **no input** is selected in the first subchannel, the arrow indicating this function will be dotted for convenience. Midi input for the first channel is also disabled.
 
 [[/images/Jamtaba_Manual/route midi_arrow.jpg|route midi_arrow]]
 
