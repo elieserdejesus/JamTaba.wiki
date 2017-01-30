@@ -38,6 +38,12 @@ Use this checkbox when you need to input additional midi data to a channel. Beca
 
  In this case, all midi data that comes in the **second subchannel** will be routed to the first subchannel and added to it's input. It uses the second subchannel as an additional midi input for the first subchannel. An indication will appear in the upper section of the second subchannel when enabled:
 
+[[/images/Jamtaba_Manual/route midi_arrow_2.jpg|route midi_arrow_2]]
+
+Another application of this feature is the possibility to have two different midi input sources for one plugin. For example you can load kontakt in the first subchannel and control it with two keyboards or one keyboard and a control pad, etc.
+
+When this kind of input is selected (dual midi), the arrow indicating this function will be dotted for convenience.
+
 [[/images/Jamtaba_Manual/route midi_arrow.jpg|route midi_arrow]]
 
 ***
