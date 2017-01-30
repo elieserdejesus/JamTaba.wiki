@@ -46,6 +46,10 @@ When this kind of input is selected (dual midi), the arrow indicating this funct
 
 [[/images/Jamtaba_Manual/route midi_arrow.jpg|route midi_arrow]]
 
+NOTE: When using the routing midi function all audio realted controls for the second subchannel will be disabled.
+
+[[/images/Jamtaba_Manual/disabled_subchannel.jpg|disabled_subchannel]]
+
 ***
 * [[PREVIOUS: The Control Section|The-Control-Section]].
 
