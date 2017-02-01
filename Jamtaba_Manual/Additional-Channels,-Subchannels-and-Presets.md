@@ -42,10 +42,6 @@ Use this checkbox when you need to input additional midi data to a channel. Beca
 
 Another application of this feature is the possibility to have two different midi input sources for one plugin. For example you can load kontakt in the first subchannel and control it with two keyboards or one keyboard and a control pad, etc.
 
-When **no input** is selected in the first subchannel, the arrow indicating this function will be dotted showing the routing is half complete.
-
-[[/images/Jamtaba_Manual/route midi_arrow.jpg|route midi_arrow]]
-
 NOTE: When using the routing midi function all audio realted controls for the second subchannel will be disabled.
 
 [[/images/Jamtaba_Manual/disabled_subchannel.jpg|disabled_subchannel]]
