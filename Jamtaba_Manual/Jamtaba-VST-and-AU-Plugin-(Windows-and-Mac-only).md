@@ -53,7 +53,7 @@ Now if you press PLAY in your host application, Jamtaba will be in sync until th
 
 This feature is very useful if you want to use backtracks, loops, etc. during a jam session.
 
-NOTE: This feature works very similar to the sync function of the standalone version explained here (scroll to the end): [[The Metronome use Explained|The-Metronome-use-Explained]].
+NOTE: This feature works very similar to the sync function of the standalone version explained here: [[The Metronome use Explained|The-Metronome-use-Explained]] (scroll to the end).
  
 ***
 * [[PREVIOUS: The Ninjam and Help Menus|The-Ninjam-and-Help-Menus]].
