@@ -8,7 +8,7 @@ So why use Jamtaba as VST plugin if I have the Standalone version?
 
 Most of the musicians that use the computer to work with audio (sound designers, studio engineers, etc.) already have their favorite D.A.W. running and probably there’s where most work is done, so there’s no need to change you environment to connect to Ninjam servers with Jamtaba.
 
- Just insert the plugin onthe master channel of your favourite D.A.W. software (see [[appendix|appendix]] for supported hosts) and start Jamming!
+ Just insert the plugin in the master channel of your favourite D.A.W. software (see [[appendix|appendix]] for supported hosts) and start Jamming!
 
 The VST version of Jamtaba has the same functionality as the Standalone, except for the routing, VST/AU plugins that are handled by the Host and the way the window size is managed.
 
@@ -53,7 +53,7 @@ Now if you press PLAY in your host application, Jamtaba will be in sync until th
 
 This feature is very useful if you want to use backtracks, loops, etc. during a jam session.
 
-NOTE: This feature works very similar to the sync function of the standalone version explained here (scroll to the end): [[The Metronome use Explained|The-Metronome-use-Explained]].
+NOTE: This feature works very similar to the sync function of the standalone version explained here: [[The Metronome use Explained|The-Metronome-use-Explained]] (scroll to the end).
  
 ***
 * [[PREVIOUS: The Ninjam and Help Menus|The-Ninjam-and-Help-Menus]].

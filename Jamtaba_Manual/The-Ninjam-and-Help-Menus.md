@@ -1,10 +1,10 @@
-Here you will find more information about the ninjam community.
+Here you will find more information about the ninjam community (ninbot.com and ninjam.com).
 
 [[/images/Jamtaba_Manual/ninjam menu.jpg|ninjam menu]]
 
 * _**The Help Menu:**_
 
-Now let’s address the help menu. Here you will find useful information about other aspects of Jamtaba, such as history, who’s involved in the development, the Wiki page that has more updated information and this manual.  You can press **F1** to access directly. At the bottom of the menu there’s a link if you want to contribute with opinions and suggestions.
+Now let’s address the help menu. Here you will find useful information about other aspects of Jamtaba, such as history, who’s involved in the development, the Wiki page that has more updated information and this manual.  You can press **F1** to access directly if you're using the standalone version. At the bottom of the menu there’s a link if you want to contribute with opinions and suggestions.
 
 [[/images/Jamtaba_Manual/help menu.jpg|help menu]]
 
