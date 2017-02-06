@@ -1,4 +1,4 @@
-Here you will find more information about the ninjam community.
+Here you will find more information about the ninjam community (ninbot.com and ninjam.com).
 
 [[/images/Jamtaba_Manual/ninjam menu.jpg|ninjam menu]]
 
