@@ -6,11 +6,13 @@ Jamtaba provides each channel and subchannel with an internal looper that automa
 
 The looper works in layers. This means you record one layer at a time and depending on the mode used, these layers will play in sequence, simultaneously or one at a time.
 
-* **__Recording:__**
+* **_Recording:_**
 
 Recording loops is very intuitive in Jamtaba. First open the looper window using the button located below the gain button:
 
 [IMG]
+
+This button is available only when connected to a server. Next select the mode you are going to use. If you want the layers to play in order from top to bottom, select _sequence_. In this mode only one layer will be played at a time.
 
  You can have a maximum of eight Layers for each looper instance
 
