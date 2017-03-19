@@ -19,7 +19,7 @@ When you enter a server and others have been using chord progressions in the las
  You can click the button and "download" the progression to your local client. In this case, as explained above, the progression will be in sync with the whole jam.
 
 ***
-* [[PREVIOUS: Internal Looper|Looper]].
+* [[PREVIOUS: Internal Looper|Internal Looper]].
 
 * [[NEXT: Local automute entering a Room|Local-automute-entering-a-Room]].
 
