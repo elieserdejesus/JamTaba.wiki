@@ -26,7 +26,7 @@ and a chat notification (only visible for the user that's actually making the bl
 ***
 * [[PREVIOUS: Other Musicians Controls|Other-Musicians-Controls]].
 
-* [[NEXT: Internal Looper|Looper]].
+* [[NEXT: Internal Looper|Internal Looper]].
 
 * [[Back to Jamtaba's user guide menu|Jamtaba's-user-guide]].
 
