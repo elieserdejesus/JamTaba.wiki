@@ -1,5 +1,21 @@
 ..... under construction....
 
+Jamtaba provides each channel and subchannel with an internal looper that automatically syncs to the BPI and BPM of the room you are connected. There's no need for midi input nor foot pedals to make it work and it's very easy to use.
+
+[IMG]
+
+The looper works in layers. This means you record one layer at a time and depending on the mode used, these layers will play in sequence, simultaneously or one at a time.
+
+* **__Recording:__**
+
+Recording loops is very intuitive in Jamtaba. First open the looper window using the button located below the gain button:
+
+[IMG]
+
+ You can have a maximum of eight Layers for each looper instance
+
+NOTE: Subchannels are available only in the standalone version and so is the looper in this case.
+
 ***
 * [[PREVIOUS: The Chat Window|The-Chat-Window]]
 
