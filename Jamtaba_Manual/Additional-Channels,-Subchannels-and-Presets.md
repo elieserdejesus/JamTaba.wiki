@@ -47,7 +47,7 @@ NOTE: When using the routing midi function all audio realted controls for the se
 [[/images/Jamtaba_Manual/disabled_subchannel.jpg|disabled_subchannel]]
 
 ***
-* [[PREVIOUS: The Control Section|The-Control-Section]].
+* [[PREVIOUS: Local Controls Section|Local-Controls-Section]].
 
 * [[NEXT:Recording your Jams in multitracks|Recording-your-Jams-in-multitracks]].
 
