@@ -6,7 +6,7 @@ Here you will find detailed information about all the powerful features you can 
 * [[Installation|Installation]].
 * [[The Main Window (Overview)|The-Main-Window-(Overview)]].
 * [[Setting up Jamtaba (Standalone version only)|Setting-up-Jamtaba]].
-* [[The Control Section|The-Control-Section]].
+* [[Local Controls Section|Local-Controls-Section]].
 * [[Additional Channels, Subchannels and Presets|Additional-Channels,-Subchannels-and-Presets]].
 * [[Recording your jams in Multitracks|Recording-your-Jams-in-multitracks]].
 * [[Joining a Public Server|Joining-a-Public-Server]].
