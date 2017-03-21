@@ -14,7 +14,7 @@ Here you will find detailed information about all the powerful features you can 
 * [[Inside a Ninjam Server (Overview)|Inside-a-Ninjam-Server-(Overview)]].
 * [[The Metronome use Explained|The-Metronome-use-Explained]].
 * [[Voting BPI/BPM|Voting-BPI-BPM]].
-* [[Other Musicians Controls|Other-Musicians-Controls]].
+* [[Remote Musicians Controls|Remote-Musicians-Controls]].
 * [[The Chat Window|The-Chat-Window]].
 * [[Internal Looper|Internal Looper]].
 * [[Showing Chord Progressions during a Jam|Showing-Chord-Progressions-during-a-Jam]].
