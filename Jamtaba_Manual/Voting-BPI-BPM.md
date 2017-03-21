@@ -25,7 +25,7 @@ As you can see, Jamtaba has lots of ways to know what's going on inside and outs
 ***
 * [[PREVIOUS: The Metronome use Explained|The-Metronome-use-Explained]].
 
-* [[NEXT: Other Musicians Controls|Other-Musicians-Controls]].
+* [[NEXT: Remote Musicians Controls|Remote-Musicians-Controls]].
 
 * [[Back to Jamtaba's user guide menu|Jamtaba's-user-guide]].
 
