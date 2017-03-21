@@ -89,7 +89,7 @@ Currently Jamtaba VST/AU has been fully tested to work in latest versions of Cub
 
 Our tests have shown the following VST plugins are not working in Jamtaba Standalone at the moment:
 
- **Kontakt 4**, **SampleTank 2**, **Eastwest - Quantum Leap Symphonic Orchestra**, **boost11**, **sonitus plugins**.
+ **Kontakt 4**, **Hypersonic 1**, **SampleTank 2**, **Eastwest - Quantum Leap Symphonic Orchestra**, **boost11**, **sonitus plugins**.
 
  For more information and reporting, please use this thread: https://github.com/elieserdejesus/JamTaba/issues/91
 
