@@ -31,7 +31,7 @@ This concludes the configuration of Jamtaba. Now it’s time to learn what’s i
 ***
 * [[PREVIOUS: The Main Window (Overview)|The-Main-Window-(Overview)]].
 
-* [[NEXT: Local Controls Section|TLocal-Controls-Section]].
+* [[NEXT: Local Controls Section|Local-Controls-Section]].
 
 * [[Back to Jamtaba's user guide menu|Jamtaba's-user-guide]].
 
