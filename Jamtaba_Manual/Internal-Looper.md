@@ -1,6 +1,13 @@
 ..... under construction....
 
-Jamtaba provides each channel and subchannel with an internal looper that automatically syncs to the BPI and BPM of the room you are connected. There's no need for midi input nor foot pedals to make it work and it's very easy to use.
+
+Jamtaba provides each channel and subchannel with an internal looper that is automatically in sync to the BPI and BPM of the server you are connected. 
+
+[IMG]
+
+There's no need for midi input nor foot pedals to make it work and it's very easy to use. You can access all the features only using your mouse (or similar) device.
+
+* **_OverView_**
 
 [IMG]
 
