@@ -1,4 +1,4 @@
-Jamtaba provides each channel (and subchannel for standalone) with an internal looper that is automatically in sync to the BPI and BPM of the server you are connected. 
+Jamtaba provides each channel (and subchannel for standalone) with an internal looper that is always in sync with the BPI and BPM of the server you are connected. 
 
 [[/images/Jamtaba_Manual/looper_button.jpg|looper button]]
 
