@@ -14,6 +14,18 @@ There's no need for midi input nor foot pedals to make it work and it's very eas
 
 The looper works in layers. This means you record one layer at a time and depending on the mode used, these layers will play in sequence, simultaneously or one at a time.
 
+* **_Looper Mode:_**
+
+The Jamtaba Looper has three modes you can use for play and record:
+
+* _Sequential_: Layers will play one at a time starting from the upper most.
+
+NOTE: When _Random_ is selected, layers will not play in order from top to bottom.
+
+*_All Layers_: All Layers will play simultaneously.
+
+*_Selected LAyer_: Only the selected layer will play.
+
 Recording loops is very intuitive in Jamtaba. The signal that feeds the looper is the same that feeds the input channel.
 
 [IMG]
