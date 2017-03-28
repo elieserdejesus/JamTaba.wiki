@@ -4,7 +4,7 @@ Jamtaba provides each channel (and subchannel in standalone version) with an int
 
 [[/images/Jamtaba_Manual/looper_overview_FULL.jpg|looper button]]
 
-To access the looper you need to be connected to a server first. To open the looper window you need to click the button located below the gain button:
+To access the looper you need to be connected to a server first and click the button located below the gain button. This will open the looper window:
 
 [[/images/Jamtaba_Manual/looper_button.jpg|looper button]]
 
