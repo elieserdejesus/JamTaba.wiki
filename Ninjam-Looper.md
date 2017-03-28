@@ -20,9 +20,7 @@ To access the looper you need to be connected to a server first and click the bu
 
 NOTE: During waiting state and Recording the input signal will go through the looper instead of the normal channel, so any changes in layer volume, pan or Master volume will change what you hear (but not what you record!).
 
-looper works in layers. This means you record one layer at a time 
-
-* **_Looper Mode:_**
+* **_Looper Modes:_**
 
 The Jamtaba Looper has three modes you can use for play and record:
 
@@ -30,11 +28,13 @@ The Jamtaba Looper has three modes you can use for play and record:
 
 NOTE: When _Random_ is selected, layers will not play in order from top to bottom.
 
-*_All Layers_: All Layers will play simultaneously.
+* _All Layers_: All Layers will play simultaneously.
 
-*_Selected LAyer_: Only the selected layer will play.
+* _Selected LAyer_: Only the selected layer will play/record.
 
 Recording loops is very intuitive in Jamtaba. The signal that feeds the looper is the same that feeds the input channel.
+
+* **Playing:_**
 
 [IMG]
 
