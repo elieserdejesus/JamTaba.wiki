@@ -8,13 +8,17 @@ To access the looper you need to be connected to a server first and click the bu
 
 [[/images/Jamtaba_Manual/looper_button.jpg|looper button]]
 
-There's no need for midi input nor foot pedals to make it work and it's very easy to use. You can access all its features using your mouse (or similar) device. This is possible because during a Jam the BPM and BPI are fixed by the server, so the looper uses these values to create layers with the exact length of one BPI measure at the corresponding BPM. 
+ There's no need for midi input nor foot pedals to make it work and it's very easy to use. You can access all its features using your mouse (or similar) device.
+
+ This is possible because during a Jam the BPM and BPI are fixed by the server, so the looper uses these values to create layers with the exact length of one BPI measure at the corresponding BPM. 
 
 * **_Recording Layers:_**
 
-The maximum number of layers available is 8. Each layer will be recorded one by one and depending on the mode used, these layers will play in sequence, simultaneously or one at a time. To record just click the REC button. Recording will blink indicating the waiting state. When the new cicle starts it will stop blinking and the audio will be actually recorded.
+ The maximum number of layers available is 8. Each layer will be recorded one by one and depending on the mode used, these layers will play in sequence, simultaneously or one at a time.
 
-NOTE: during waiting state and Recording the input signal will go through the looper instead of the normal channel, so any changes in layer volume, pan or MAster volume will change what you hear (butnot what you record!).
+ To start recording just click the REC button. The REC button will blink indicating you are in a _waiting state_. When the new cicle starts it will stop blinking and the audio will be actually recorded.
+
+NOTE: During waiting state and Recording the input signal will go through the looper instead of the normal channel, so any changes in layer volume, pan or Master volume will change what you hear (but not what you record!).
 
 looper works in layers. This means you record one layer at a time 
 
