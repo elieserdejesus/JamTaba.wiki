@@ -16,7 +16,7 @@ Here you will find detailed information about all the powerful features you can 
 * [[Voting BPI/BPM|Voting-BPI-BPM]].
 * [[Remote Musicians Controls|Remote-Musicians-Controls]].
 * [[The Chat Window|The-Chat-Window]].
-* [[Internal Looper|Internal Looper]].
+* [[Ninjam Looper|Ninjam-Looper]].
 * [[Showing Chord Progressions during a Jam|Showing-Chord-Progressions-during-a-Jam]].
 * [[Local automute entering a Room|Local-automute-entering-a-Room]].
 * [[The Language Menu|The-Language-Menu]].
