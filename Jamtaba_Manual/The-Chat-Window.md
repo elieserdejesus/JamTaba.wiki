@@ -26,7 +26,7 @@ and a chat notification (only visible for the user that's actually making the bl
 ***
 * [[PREVIOUS: Remote Musicians Controls|Remote-Musicians-Controls]].
 
-* [[NEXT: Internal Looper|Internal Looper]].
+* [[NEXT: Ninjam Looper|Ninjam-Looper]].
 
 * [[Back to Jamtaba's user guide menu|Jamtaba's-user-guide]].
 
