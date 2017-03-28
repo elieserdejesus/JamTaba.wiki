@@ -1,16 +1,18 @@
-Jamtaba provides each channel (and subchannel for standalone) with an internal looper that is always in sync with the BPI and BPM of the server you are connected. 
-
-[[/images/Jamtaba_Manual/looper_button.jpg|looper button]]
-
-There's no need for midi input nor foot pedals to make it work and it's very easy to use. You can access all its features using your mouse (or similar) device.
+Jamtaba provides each channel (and subchannel in standalone version) with an internal looper that is always in sync with the BPI and BPM of the server you are connected. 
 
 * **_OverView_**
 
 [[/images/Jamtaba_Manual/looper_overview_FULL.jpg|looper button]]
 
-The looper works in layers. This means you record one layer at a time and depending on the mode used, these layers will play in sequence, simultaneously or one at a time.
+To acces the looper clik the looper button that's located in each local channel:
+
+[[/images/Jamtaba_Manual/looper_button.jpg|looper button]]
+
+There's no need for midi input nor foot pedals to make it work and it's very easy to use. You can access all its features using your mouse (or similar) device.
 
 * **_Recording:_**
+
+The looper works in layers. This means you record one layer at a time and depending on the mode used, these layers will play in sequence, simultaneously or one at a time.
 
 Recording loops is very intuitive in Jamtaba. First open the looper window using the button located below the gain button:
 
