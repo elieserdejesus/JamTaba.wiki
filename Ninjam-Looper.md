@@ -14,7 +14,7 @@ To access the looper you need to be connected to a server first and click the bu
 
 * **_Recording Layers:_**
 
- The maximum number of layers available is eight for each looper instance. Each layer will be recorded one by one and depending on the mode used, these layers will play in sequence, simultaneously or one at a time.
+ Recording loops is very intuitive in Jamtaba. The signal that feeds the looper is the same that feeds the input channel and the maximum number of layers available is eight for each looper instance. Each layer will be recorded one by one and depending on the mode used, these layers will play in sequence, simultaneously or one at a time.
 
  To start recording just click the REC button. The REC button will blink indicating you are in a _waiting state_. When the new cicle starts it will stop blinking and the audio will be actually recorded.
 
@@ -30,9 +30,7 @@ NOTE: When _Random_ is selected, layers will not play in order from top to botto
 
 * _All Layers_: All Layers will play simultaneously.
 
-* _Selected LAyer_: Only the selected layer will play/record.
-
-Recording loops is very intuitive in Jamtaba. The signal that feeds the looper is the same that feeds the input channel.
+* _Selected Layer_: Only the selected layer will play/record.
 
 * **_Playing Layers:_**
 
