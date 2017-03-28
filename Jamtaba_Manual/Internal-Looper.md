@@ -4,7 +4,7 @@ Jamtaba provides each channel (and subchannel in standalone version) with an int
 
 [[/images/Jamtaba_Manual/looper_overview_FULL.jpg|looper button]]
 
-To acces the looper clik the looper button that's located in each local channel:
+To access the looper you need to be connected to a server and click the looper button that's located in each local channel:
 
 [[/images/Jamtaba_Manual/looper_button.jpg|looper button]]
 
