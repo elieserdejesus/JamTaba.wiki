@@ -36,6 +36,8 @@ NOTE: The looper mode can be changed while playing, but not during Recording/wai
 
 .........under construction.............
 
+double click the play button to stop the looper inmediately. Single clicking the play button stops the looper at the end of the BPI cycle .
+
 * **_Playing Layers:_**
 
 * **_Saving Loops:_**
