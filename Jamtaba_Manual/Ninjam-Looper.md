@@ -32,7 +32,9 @@ NOTE: When _Random_ is selected, layers will not play in order from top to botto
 
 * _Selected Layer_: Only the selected layer will play/record.
 
-NOTE: The looper mode can be changed while playing, but not during Recording/waiting state
+NOTE: The looper mode can be changed while playing, but not during Recording/waiting state.
+
+.........under construction.............
 
 * **_Playing Layers:_**
 
