@@ -26,7 +26,7 @@ NOTE: During waiting state and Recording the input signal will go through the lo
 
 The Ninjam Looper has three modes you can use:
 
-* _Sequential_: Layers will play one at a time starting from the upper most. Layers will be recorded one by one until the last layer is complete. Then recording will change to play automatically.
+* _Sequence_: Layers will play one at a time starting from the upper most. Layers will be recorded one by one until the last layer is complete. Then recording will change to play automatically.
 
 NOTE: When _Random_ is selected, layers will not play in order from top to bottom, but recording will continue in order from up to bottom.
 
@@ -48,7 +48,7 @@ double click the play button to stop the looper inmediately. Single clicking the
 
 * **_Audio file format:_**
 
-* **_Layer Mutes (sequential mode only):_**
+* **_Layer Mutes (sequence mode only):_**
 
 * **_Overdub:_**
 
