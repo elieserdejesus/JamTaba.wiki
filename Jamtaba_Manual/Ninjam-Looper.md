@@ -58,6 +58,8 @@ double click the play button to stop the looper inmediately. Single clicking the
 
 [[/images/Jamtaba_Manual/looper_16bits.jpg|looper 16bits]]
 
+[[/images/Jamtaba_Manual/looper_ogg.jpg|looper ogg]]
+
 
 
 
