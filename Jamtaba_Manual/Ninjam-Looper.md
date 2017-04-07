@@ -54,6 +54,10 @@ double click the play button to stop the looper inmediately. Single clicking the
 
 [[/images/Jamtaba_Manual/looper_pref.jpg|looper preferences]]
 
+[[/images/Jamtaba_Manual/looper_32bits.jpg|looper 32bits]]
+
+[[/images/Jamtaba_Manual/looper_16bits.jpg|looper 16bits]]
+
 
 
 
