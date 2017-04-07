@@ -52,7 +52,12 @@ double click the play button to stop the looper inmediately. Single clicking the
 
 * **_Overdub:_**
 
-[IMG]
+[[/images/Jamtaba_Manual/looper_pref.jpg|looper preferences]]
+
+
+
+
+
 
 This button is available only when connected to a server. Next select the mode you are going to use. If you want the layers to play in order from top to bottom, select _sequence_. In this mode only one layer will be played at a time.
 
