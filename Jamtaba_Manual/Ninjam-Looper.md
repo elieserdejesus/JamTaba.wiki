@@ -24,13 +24,13 @@ NOTE: During waiting state and Recording the input signal will go through the lo
 
 * **_Looper Modes:_**
 
-The Jamtaba Looper has three modes you can use for play and record:
+The Ninjam Looper has three modes you can use:
 
-* _Sequential_: Layers will play one at a time starting from the upper most.
+* _Sequential_: Layers will play one at a time starting from the upper most. Layers will be recorded one by one until the last layer is complete. Then recording will change to play automatically.
 
-NOTE: When _Random_ is selected, layers will not play in order from top to bottom.
+NOTE: When _Random_ is selected, layers will not play in order from top to bottom, but recording will continue in order from up to bottom.
 
-* _All Layers_: All Layers will play simultaneously.
+* _All Layers_: All Layers will play simultaneously. Recording will be one by one from up to bottom.
 
 * _Selected Layer_: Only the selected layer will play/record.
 
