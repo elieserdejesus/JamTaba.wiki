@@ -60,6 +60,8 @@ double click the play button to stop the looper inmediately. Single clicking the
 
 [[/images/Jamtaba_Manual/looper_ogg.jpg|looper ogg]]
 
+[[/images/Jamtaba_Manual/reset_menu.jpg|looper reset menu]]
+
 
 
 
