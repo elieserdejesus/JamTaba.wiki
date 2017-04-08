@@ -12,7 +12,7 @@ To access the looper you need to be connected to a server first and click the bu
 
  This is possible because during a Jam the BPM and BPI are fixed by the server, so the looper uses these Server values to create layers with the exact length of one BPI measure at the corresponding BPM. If the Server BPI changes the looper will adapt automatically changing it's length to match the new BPI.
 
-NOTE: If the **BPM** changes, the looper will stop and extend the already recorded layers to match the new BPM. Sometimes the previously recorded layers will not sound in sync, but this is expected. In this cases it's recommended to start a new loop from scratch.
+NOTE: If the **BPM** changes, the looper will stop and extend (or shrink) the recorded layers to match the new BPM. Sometimes the layers will not sound in sync depending on the new BPM value, but this is expected. In this cases it's recommended to start a new loop from scratch.
 
 * **_Recording Layers:_**
 
