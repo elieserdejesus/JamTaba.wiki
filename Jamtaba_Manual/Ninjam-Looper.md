@@ -1,4 +1,4 @@
-Jamtaba provides each channel (and subchannel in standalone version) with an internal looper that is always in sync with the BPI and BPM of the Ninjam server you are connected. 
+Jamtaba provides each channel (and subchannel in standalone version) with an internal looper that is always in sync with the BPI and BPM of the Ninjam server you are connected to. 
 
 * **_OverView_**
 
