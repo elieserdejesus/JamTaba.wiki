@@ -54,20 +54,25 @@ double click the play button to stop the looper inmediately. Single clicking the
 
 * **_Overdub:_**
 
+* **_Looper Configuration:_**
+
 [[/images/Jamtaba_Manual/looper_pref.jpg|looper preferences]]
 
-[[/images/Jamtaba_Manual/looper_32bits.jpg|looper 32bits]]
+To save your files in 16 bit WAV format:
 
 [[/images/Jamtaba_Manual/looper_16bits.jpg|looper 16bits]]
+
+NOTE: When using 16bit depth WAV files for saving loops, very loud signals will be truncated (hard clipped), so the file may not sound the same as the original loop. To avoid this use 32bit depth
+
+[[/images/Jamtaba_Manual/looper_32bits.jpg|looper 32bits]]
 
 [[/images/Jamtaba_Manual/looper_ogg.jpg|looper ogg]]
 
 [[/images/Jamtaba_Manual/reset_menu.jpg|looper reset menu]]
 
+ When you lock a layer, a big icon will appear on top of the layer indicating that the layer is not editable. To remove the lock, press the lock icon again.
 
-
-
-
+**********
 
 This button is available only when connected to a server. Next select the mode you are going to use. If you want the layers to play in order from top to bottom, select _sequence_. In this mode only one layer will be played at a time.
 
