@@ -1,4 +1,4 @@
-Jamtaba provides each channel (and subchannel in standalone version) with an internal looper that is always in sync with the BPI and BPM of the server you are connected. 
+Jamtaba provides each channel (and subchannel in standalone version) with an internal looper that is always in sync with the BPI and BPM of the Ninjam server you are connected. 
 
 * **_OverView_**
 
@@ -10,7 +10,9 @@ To access the looper you need to be connected to a server first and click the bu
 
  There's no need for midi input nor foot pedals to make it work and it's very easy to use. You can access all its features using your mouse (or similar) device.
 
- This is possible because during a Jam the BPM and BPI are fixed by the server, so the looper uses these values to create layers with the exact length of one BPI measure at the corresponding BPM. 
+ This is possible because during a Jam the BPM and BPI are fixed by the server, so the looper uses these Server values to create layers with the exact length of one BPI measure at the corresponding BPM. If the Server BPI changes the looper will adapt automatically changing it's length to match the new BPI.
+
+NOTE: If the **BPM** changes, the looper will stop and extend the already recorded layers to match the new BPM. Sometimes the previously recorded layers will not sound in sync, but this is expected. In this cases it's recommended to start a new loop from scratch.
 
 * **_Recording Layers:_**
 
