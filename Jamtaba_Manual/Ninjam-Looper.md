@@ -20,11 +20,13 @@ NOTE: If the **BPM** changes, the looper will stop and extend (or shrink) the re
 
  Each layer will be recorded one by one (except for the **selected layer** mode, where only one layer will be recorded).
 
- To start recording just click the **REC** button at any point in the BPI cycle. The button will start blinking indicating you are in _waiting state_ (not recording yet). When the new cycle starts it will stop blinking and the audio will be actually recorded. Recording will stop when the last layer is recorded. The maximum number of available layers is determined by the **Max Layers combo box**.
+ To start recording just click the **REC** button (located in the upper left corner of the looper) at any point in the BPI cycle. The button will start blinking indicating you are in _waiting state_ (not recording yet). When the new cycle starts it will stop blinking and the audio will be actually recorded. Recording will stop when the last layer is recorded. The maximum number of available layers is determined by the **Max Layers combo box**.
 
 NOTE: During waiting state and Recording the input signal will go through the looper instead of the normal channel, so any changes in layer volume, pan or Master volume will change what you hear (but not what you record!).
 
 * **_Looper Modes (Playing):_**
+
+[IMG]
 
 The Ninjam Looper has three modes you can use and depending on the **mode** used, the layers will play in sequence, simultaneously or one at a time:
 
@@ -38,6 +40,9 @@ NOTE: When _Random_ is selected, layers will play randomly, but recording will c
 
 NOTE: It is possible to change the looper mode while playing, but not during Recording/waiting state.
 
+* **_Layer Mutes (_All Layers_ mode only):_**
+
+[IMG]
 .........under construction.............
 
 It is possible to use the number keys to select layers or focus for recording.
@@ -52,7 +57,7 @@ double click the play button to stop the looper inmediately. Single clicking the
 
 * **_Audio file format:_**
 
-* **_Layer Mutes (sequence mode only):_**
+
 
 * **_Overdub:_**
 
