@@ -14,7 +14,7 @@ To access the looper you need to be connected to a server first and click the bu
 
 NOTE: If the **BPM** changes, the looper will stop and extend (or shrink) the recorded layers to match the new BPM. Sometimes the layers will not sound in sync depending on the new BPM value, but this is expected. In this cases it's recommended to start a new loop from scratch.
 
-* **_Recording Layers:_**
+* **_Recording:_**
 
  Recording loops is very intuitive in Jamtaba. The signal that feeds the looper is the same that feeds the corresponding input channel and the maximum number of layers possible for each looper instance is eight.
 
@@ -24,7 +24,7 @@ NOTE: If the **BPM** changes, the looper will stop and extend (or shrink) the re
 
 NOTE: During waiting state and Recording the input signal will go through the looper instead of the normal channel, so any changes in layer volume, pan or Master volume will change what you hear (but not what you record!).
 
-* **_Looper Modes:_**
+* **_Looper Modes (Playing):_**
 
 The Ninjam Looper has three modes you can use and depending on the **mode** used, the layers will play in sequence, simultaneously or one at a time:
 
