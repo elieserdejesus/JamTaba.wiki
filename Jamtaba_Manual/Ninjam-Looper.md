@@ -22,7 +22,7 @@ NOTE: If the **BPM** changes, the looper will stop and extend (or shrink) the re
 
  To start recording just click the **REC** button (located in the upper left corner of the looper) at any point in the BPI cycle. The button will start blinking indicating you are in _waiting state_ (not recording yet). When the new cycle starts it will stop blinking and the audio will be actually recorded. Recording will stop when the last layer is recorded. The maximum number of available layers is determined by the **Max Layers combo box**.
 
-NOTE: During waiting state and Recording the input signal will go through the looper instead of the normal channel, so any changes in layer volume, pan or Master volume will change what you hear (but not what you record!).
+NOTE: During waiting state and Recording the input signal will go through the looper instead of the normal channel, so any changes in layer volume, pan or Master volume will change what you hear! (but not what you record).
 
 * **_Looper Modes (Playing):_**
 
@@ -46,17 +46,21 @@ NOTE: It is possible to change the looper mode while playing, but not during Rec
 
 * **_Overdub:_**
 
-The use of Overdubbing is very popular in looping and it consists of the recording of....
+The use of Overdubbing is very popular in looping and it consists of the recording over another recording many times. The Ninjam Looper's overdub checkbox activates this function for each layer (during recording only). When you use Overdubbing only the selected layer will be recorded over and over and recording will not stop until you press record again. Remember the overdubbed layer can't be edited, so all overdubs are final.
 
 * **_Saving Loops:_**
 
+[IMG]
+
 * **_Loading Loops:_**
+
+[IMG]
 
 * **_Looper Configuration:_**
 
 [[/images/Jamtaba_Manual/looper_pref.jpg|looper preferences]]
 
-* **_Audio file format:_**
+* _Audio file format:_
 
 To save your files in 16 bit WAV format:
 
