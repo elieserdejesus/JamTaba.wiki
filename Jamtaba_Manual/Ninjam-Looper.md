@@ -43,27 +43,20 @@ NOTE: It is possible to change the looper mode while playing, but not during Rec
 * **_Layer Mutes (_All Layers_ mode only):_**
 
 [IMG]
-.........under construction.............
 
-It is possible to use the number keys to select layers or focus for recording.
+* **_Overdub:_**
 
-double click the play button to stop the looper inmediately. Single clicking the play button stops the looper at the end of the BPI cycle .
-
-* **_Playing Layers:_**
+The use of Overdubbing is very popular in looping and it consists of the recording of....
 
 * **_Saving Loops:_**
 
 * **_Loading Loops:_**
 
-* **_Audio file format:_**
-
-
-
-* **_Overdub:_**
-
 * **_Looper Configuration:_**
 
 [[/images/Jamtaba_Manual/looper_pref.jpg|looper preferences]]
+
+* **_Audio file format:_**
 
 To save your files in 16 bit WAV format:
 
@@ -80,6 +73,22 @@ NOTE: When using 16bit depth WAV files for saving loops, very loud signals will 
  When you lock a layer, a big icon will appear on top of the layer indicating that the layer is not editable. To remove the lock, press the lock icon again.
 
 **********
+
+.........under construction.............
+
+It is possible to use the number keys to select layers or focus for recording.
+
+double click the play button to stop the looper inmediately. Single clicking the play button stops the looper at the end of the BPI cycle .
+
+* **_Playing Layers:_**
+.........under construction.............
+
+It is possible to use the number keys to select layers or focus for recording.
+
+double click the play button to stop the looper inmediately. Single clicking the play button stops the looper at the end of the BPI cycle .
+
+* **_Playing Layers:_**
+
 
 This button is available only when connected to a server. Next select the mode you are going to use. If you want the layers to play in order from top to bottom, select _sequence_. In this mode only one layer will be played at a time.
 
