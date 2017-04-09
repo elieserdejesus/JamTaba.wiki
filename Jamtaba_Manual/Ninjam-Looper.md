@@ -16,9 +16,9 @@ NOTE: If the **BPM** changes, the looper will stop and extend (or shrink) the re
 
 * **_Recording Layers:_**
 
- Recording loops is very intuitive in Jamtaba. The signal that feeds the looper is the same that feeds the input channel and the maximum number of layers available is eight for each looper instance.
+ Recording loops is very intuitive in Jamtaba. The signal that feeds the looper is the same that feeds the corresponding input channel and the maximum number of layers possible for each looper instance is eight.
 
- Each layer will be recorded one by one, but depending on the **mode** used, these layers will play in sequence, simultaneously or one at a time when playing.
+ Each layer will be recorded one by one (except for the **selected layer** mode, where only one layer will be recorded).
 
  To start recording just click the **REC** button at any point in the BPI cycle. The button will start blinking indicating you are in a _waiting state_ (not recording yet). When the new cycle starts it will stop blinking and the audio will be actually recorded. Recording will stop when the last layer is recorded. The maximum number of available layers is determined by the **Max Layers combo box**.
 
@@ -26,17 +26,17 @@ NOTE: During waiting state and Recording the input signal will go through the lo
 
 * **_Looper Modes:_**
 
-The Ninjam Looper has three modes you can use:
+The Ninjam Looper has three modes you can use and depending on the **mode** used, the layers will play in sequence, simultaneously or one at a time:
 
-* _Sequence_: Layers will play one at a time starting from the upper most. Layers will be recorded one by one until the last layer is complete. Then recording will change to play automatically.
+_Sequence Mode_: Layers will play one at a time starting from the upper most. Layers will be recorded one by one until the last layer is complete. Then recording will change to play automatically.
 
 NOTE: When _Random_ is selected, layers will not play in order from top to bottom, but recording will continue in order from up to bottom.
 
-* _All Layers_: All Layers will play simultaneously. Recording will be one by one from up to bottom.
+* _All Layers Mode_: All Layers will play simultaneously. Recording will be one by one from up to bottom.
 
-* _Selected Layer_: Only the selected layer will play/record.
+* _Selected Layer Mode_: Only the selected layer will play/record.
 
-NOTE: The looper mode can be changed while playing, but not during Recording/waiting state.
+NOTE: It is possible to change the looper mode while playing, but not during Recording/waiting state.
 
 .........under construction.............
 
