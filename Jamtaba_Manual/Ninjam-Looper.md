@@ -30,7 +30,7 @@ The Ninjam Looper has three modes you can use and depending on the **mode** used
 
 _Sequence Mode_: Layers will play one at a time starting from the upper most. Layers will be recorded one by one until the last layer is complete. After recording is complete, play mode will start automatically.
 
-NOTE: When _Random_ is selected, layers will not play in order from top to bottom, but recording will continue in order from up to bottom.
+NOTE: When _Random_ is selected, layers will play randomly, but recording will continue in order from top to bottom.
 
 * _All Layers Mode_: All Layers will play simultaneously. Recording will be one by one from up to bottom.
 
