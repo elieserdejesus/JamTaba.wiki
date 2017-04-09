@@ -20,7 +20,7 @@ NOTE: If the **BPM** changes, the looper will stop and extend (or shrink) the re
 
  Each layer will be recorded one by one (except for the **selected layer** mode, where only one layer will be recorded).
 
- To start recording just click the **REC** button at any point in the BPI cycle. The button will start blinking indicating you are in a _waiting state_ (not recording yet). When the new cycle starts it will stop blinking and the audio will be actually recorded. Recording will stop when the last layer is recorded. The maximum number of available layers is determined by the **Max Layers combo box**.
+ To start recording just click the **REC** button at any point in the BPI cycle. The button will start blinking indicating you are in _waiting state_ (not recording yet). When the new cycle starts it will stop blinking and the audio will be actually recorded. Recording will stop when the last layer is recorded. The maximum number of available layers is determined by the **Max Layers combo box**.
 
 NOTE: During waiting state and Recording the input signal will go through the looper instead of the normal channel, so any changes in layer volume, pan or Master volume will change what you hear (but not what you record!).
 
