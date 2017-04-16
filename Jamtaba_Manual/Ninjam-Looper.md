@@ -52,7 +52,7 @@ NOTE: It is possible to change the looper's mode while playing, but not during R
 
 [IMG]
 
-* **_Overdub Checkbox:_**
+* **_Overdub:_**
 
  The use of Overdubbing consists of the recording over another recording many times. This technique is very popular today, but it replaces the old layer's audio _destructively_ (this means it can't be undone!).
 
