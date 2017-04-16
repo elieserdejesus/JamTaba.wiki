@@ -26,7 +26,11 @@ NOTE: If the **BPM** changes, the looper will stop and extend (or shrink) the re
 
  To start recording just click the **REC** button (located in the upper left corner of the looper) at any point in the BPI cycle. The button will start blinking indicating you are in _waiting state_ (not recording yet). When the new cycle starts it will stop blinking and the audio will be actually recorded. Recording will stop when the last layer is recorded and play will start automatically.
 
-NOTE: During waiting state and Recording the input signal will go through the looper instead of the normal channel, so any changes in layer volume, pan or Master volume will change what you hear! (but not what you record).
+NOTES:
+
+1. Remember that during _waiting state_ and _Recording_ the input signal will go through the looper instead of the normal channel, so any changes in layer volume, pan or looper's master volume will change what you hear! (but not what you record).
+
+2. It's a good practice to match your playing and recording levels before start recording. Remember that your local channel at 0 dB has the same lever than tha looper's master level at 0dB (if individual layer's pan and volume faders are at 0 too).
 
 * **_Looper Modes (Playing):_**
 
