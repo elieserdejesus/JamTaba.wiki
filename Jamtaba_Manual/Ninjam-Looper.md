@@ -20,7 +20,7 @@ NOTE: If the **BPM** changes, the looper will stop and extend (or shrink) the re
 
 [IMG]
 
- Each layer will be recorded one by one (except for the **selected layer** mode, where only one layer will be recorded). You can set any maximum number of layer you want betewwn one and eight.
+ Each layer will be recorded one by one (except for the **selected layer** mode, where only one layer will be recorded). You can set any maximum number of layer you want between one and eight.
 
 [IMG]
 
