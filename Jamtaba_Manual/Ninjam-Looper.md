@@ -36,7 +36,7 @@ NOTES:
 
 [IMG]
 
-The Ninjam Looper has three modes you can use and depending on the **mode** used, the layers will play in sequence, simultaneously or one at a time:
+The Ninjam Looper has three modes you can use and depending on the **mode** used, the layers will play in sequence, simultaneously or just the one you have selected at a specific time:
 
 _Sequence Mode_: Layers will play one at a time starting from the upper most. Layers will be recorded one by one until the last layer is complete. After recording is complete, play mode will start automatically.
 
@@ -46,7 +46,7 @@ NOTE: When _Random_ is selected, layers will play randomly, but recording will c
 
 * _Selected Layer Mode_: Only the selected layer will play/record.
 
-NOTE: It is possible to change the looper mode while playing, but not during Recording/waiting state.
+NOTE: It is possible to change the looper's mode while playing, but not during Recording/waiting state.
 
 * **_Layer Mutes (_All Layers_ mode only):_**
 
@@ -54,7 +54,9 @@ NOTE: It is possible to change the looper mode while playing, but not during Rec
 
 * **_Overdub:_**
 
-The use of Overdubbing is very popular in looping and it consists of the recording over another recording many times. The Ninjam Looper's overdub checkbox activates this function for each layer (during recording only). When you use Overdubbing only the selected layer will be recorded over and over and recording will not stop until you press record again. Remember the overdubbed layer can't be edited, so all overdubs are final.
+ The use of Overdubbing consists of the recording over another recording many times. This technique is very popular today, but it replaces the old layer's audio _destructively_ (this means it can't be undone!).
+
+ The Ninjam Looper's overdub checkbox activates this function for each layer (it works during recording only). When you use Overdubbing only the selected layer will be recorded over and over and recording will not stop until you press record again. Remember the overdubbed layer can't be edited, so all overdubs are final.
 
 * **_Saving Loops:_**
 
