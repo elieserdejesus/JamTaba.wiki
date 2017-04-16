@@ -52,11 +52,15 @@ NOTE: It is possible to change the looper's mode while playing, but not during R
 
 [IMG]
 
-* **_Overdub:_**
+* **_Overdub Checkbox:_**
 
  The use of Overdubbing consists of the recording over another recording many times. This technique is very popular today, but it replaces the old layer's audio _destructively_ (this means it can't be undone!).
 
  The Ninjam Looper's overdub checkbox activates this function for each layer (it works during recording only). When you use Overdubbing only the selected layer will be recorded over and over and recording will not stop until you press record again. Remember the overdubbed layer can't be edited, so all overdubs are final.
+
+* **_Hear all/locked:_**
+
+This option is available in _Sequence_ and _Selected Layer_ modes and it works only when recording. If you need to listen to all layers (or only locked ones if _locked_ is checked too) while you're NOT in _All Layers mode_, this checkbox will let you do that. Once recording is finished (play mode) this option will not have any effect.
 
 * **_Saving Loops:_**
 
