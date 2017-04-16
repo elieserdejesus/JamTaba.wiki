@@ -16,7 +16,7 @@ NOTE: If the **BPM** changes, the looper will stop and extend (or shrink) the re
 
 * **_Recording Loops:_**
 
- Recording is very intuitive in Jamtaba. The same signal that feeds the input channel is also used as the input for the looper corresponding to that channel (or subchannel). The only difference is that when recording, the audio you hear will go through the looper instead of the input channel until play is resumed, so the level and pan is controlled by the looper in this case, not by the local channel.
+ Recording is very intuitive in Jamtaba. The same signal that feeds the input channel is also used as the input for the looper corresponding to that channel (or subchannel). The only difference is that when recording (and waiting for recording to start), the audio you hear will go through the looper instead of the input channel until play is resumed, so the level and pan is controlled by the looper in this case, not by the local channel.
 
 [IMG]
 
