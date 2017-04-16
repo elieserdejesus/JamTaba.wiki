@@ -10,15 +10,19 @@ To access the looper you need to be connected to a server first and click the bu
 
  There's no need for midi input nor foot pedals to make it work and it's very easy to use. You can access all its features using your mouse (or similar) device.
 
- This is possible because during a Jam the BPM and BPI are fixed by the server, so the looper uses these Server values to create layers with the exact length of one BPI measure at the corresponding BPM. If the Server BPI changes the looper will adapt automatically changing it's length to match the new BPI.
+ This is possible because during a Jam the BPM and BPI are fixed by the server for all clients, so the looper can use these values to create layers with the exact length of one BPI measure at the corresponding BPM. If the Server's BPI changes, then the looper will adapt automatically changing it's length to match the new BPI.
 
-NOTE: If the **BPM** changes, the looper will stop and extend (or shrink) the recorded layers to match the new BPM. Sometimes the layers will not sound in sync depending on the new BPM value, but this is expected. In this cases it's recommended to start a new loop from scratch.
+NOTE: If the **BPM** changes, the looper will stop and extend (or shrink) the recorded layers to match the new BPM. Sometimes the layers will not sound in sync depending on the new BPM value, but this is expected. It is recommended to start a new loop from scratch in this cases.
 
-* **_Recording:_**
+* **_Recording Loops:_**
 
- Recording loops is very intuitive in Jamtaba. The signal that feeds the looper is the same that feeds the corresponding input channel and the maximum number of layers possible for each looper instance is eight.
+ Recording is very intuitive in Jamtaba. The same signal that feeds the input channel is also used as the input for the looper corresponding to that channel (or subchannel). The only difference is that when recording, the audio you hear will go through the looper instead of the input channel until play is resumed, so the level and pan is controlled by the looper in this case, not by the local channel.
 
- Each layer will be recorded one by one (except for the **selected layer** mode, where only one layer will be recorded).
+[IMG]
+
+ Each layer will be recorded one by one (except for the **selected layer** mode, where only one layer will be recorded). You can set any maximum number of layer you want betewwn one and eight.
+
+[IMG]
 
  To start recording just click the **REC** button (located in the upper left corner of the looper) at any point in the BPI cycle. The button will start blinking indicating you are in _waiting state_ (not recording yet). When the new cycle starts it will stop blinking and the audio will be actually recorded. Recording will stop when the last layer is recorded. The maximum number of available layers is determined by the **Max Layers combo box**.
 
