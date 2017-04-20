@@ -90,6 +90,10 @@ NOTE: When using 16bit depth WAV files for saving loops, very loud signals will 
 
  When you lock a layer, a big icon will appear on top of the layer indicating that the layer is not editable. To remove the lock, press the lock icon again.
 
+* **_Using Locked layers:_**
+
+ The idea behind locked layers is to differentiate the correct (it's recommended to apply lock to them so can't be deleted) from the wrong ones. When recording, locked layers will be skipped and if "play locked" is activated, only locked layers will play.
+
 ***
 * [[PREVIOUS: The Chat Window|The-Chat-Window]]
 
