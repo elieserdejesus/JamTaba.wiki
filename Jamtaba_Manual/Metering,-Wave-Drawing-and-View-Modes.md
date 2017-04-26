@@ -22,7 +22,7 @@ _**Show Peak+RMS Meters:**_
 
 [[/images/Jamtaba_Manual/Peak+RMS_meters.jpg|Peak+RMS meters]]
 
-Select this option if you want both meters shown overlapped:
+Select this option if you want both meters to be shown together:
 
 [[/images/Jamtaba_Manual/Peak+RMS_levels.jpg|Peak+RMS levels]]
 
