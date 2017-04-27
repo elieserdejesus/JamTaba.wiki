@@ -109,11 +109,7 @@ If you need a custom size for the plugin window, you'll need to edit the corresp
 
  These files are located under **_[user]/AppData/Roaming/JamTaba 2/VstPlugin_**. You can choose any value for **Height** from 600 up and for **Width** from 990 up (you can use almost any any resolution your screen supports). Save the .json file and relaunch your host.
 
-NOTES:
-
-1. Please close the host before changing these values. Every time you close Jamtaba standalone or the host D.A.W., these values are saved with the last ones used.
-2. Maximum Height and Width values may not apply to your specific screen size.
-
+NOTE: Please close the host before changing these values. Every time you close Jamtaba standalone or the host D.A.W., these values are saved with the last ones used.
 ***
 * [[PREVIOUS: Jamtaba VST and AU Plugin|Jamtaba-VST-and-AU-Plugin-(Windows-and-Mac-only)]].
 
