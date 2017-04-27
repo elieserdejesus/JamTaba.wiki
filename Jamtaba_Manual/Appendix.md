@@ -113,7 +113,7 @@ NOTES:
 
 1. Please close the host before changing these values. Every time you close Jamtaba standalone or the host D.A.W., these values are saved with the last ones used.
 2. Maximum Height and Width values may not apply to your specific screen size.
-3. This method does not work for the AU plugin.
+3. This method does not work with Jamtaba AU plugin for Mac.
 
 ***
 * [[PREVIOUS: Jamtaba VST and AU Plugin|Jamtaba-VST-and-AU-Plugin-(Windows-and-Mac-only)]].
