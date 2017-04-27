@@ -107,7 +107,7 @@ If you need a custom size for the plugin window, you'll need to edit the corresp
 
 [[/images/Jamtaba_Manual/height width.jpg|height width]].
 
- These files are located under **_[user]/AppData/Roaming/JamTaba 2/VstPlugin_**. You can choose any value for **Height** from 600 up to 900 and for **Width** from 990 up to 1485. Save the .json file and relaunch your host.
+ These files are located under **_[user]/AppData/Roaming/JamTaba 2/VstPlugin_**. You can choose any value for **Height** from 600 up and for **Width** from 990 up (you can use almost any any resolution your screen supports). Save the .json file and relaunch your host.
 
 NOTES:
 
