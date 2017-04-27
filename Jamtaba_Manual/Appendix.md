@@ -101,7 +101,7 @@ In Windows while connected to a Server, Jamtaba will automatically avoid interru
 In Mac computers the Screen saver will be disabled when Jamtaba is started. Normal operation will resume when closing Jamtaba.
 
 ***
-* **_Customizing the VST/AU plugin window size (Mac & Windows only):_**
+* **_Customizing the VST plugin window size (Windows only):_**
 
 If you need a custom size for the plugin window, you'll need to edit the corresponding **Jamtaba.json** or **Jamtaba64.json** file in a text editor and change the **Height** and/or **Width** values manually.
 
@@ -113,6 +113,7 @@ NOTES:
 
 1. Please close the host before changing these values. Every time you close Jamtaba standalone or the host D.A.W., these values are saved with the last ones used.
 2. Maximum Height and Width values may not apply to your specific screen size.
+3. This method does not work for the AU plugin.
 
 ***
 * [[PREVIOUS: Jamtaba VST and AU Plugin|Jamtaba-VST-and-AU-Plugin-(Windows-and-Mac-only)]].
