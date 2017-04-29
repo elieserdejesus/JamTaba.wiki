@@ -63,6 +63,12 @@ NOTES:
 
 This option is available in _Sequence_ and _Selected Layer_ modes and it works only when recording. If you need to listen to all layers (or only locked ones if _locked_ is checked too) while you're NOT in _All Layers mode_, this checkbox will let you do that. Once recording is finished (play mode) this option will not have any effect.
 
+NOTE: When you lock a layer, a big icon will appear on top of the layer indicating that the layer is not editable. To remove the limitation, press the lock icon again.
+
+* **_Using Locked layers:_**
+
+ The idea behind locked layers is to differentiate the correct (it's recommended to apply lock to them so can't be deleted) from the wrong ones. When recording, locked layers will be skipped and if "play locked" is activated, only locked layers will play.
+
 * **_Saving Loops:_**
 
 [IMG]
@@ -92,13 +98,6 @@ NOTE: When using 16bit depth WAV files for saving loops, very loud signals will 
  If you need to save space, choose ogg files:
 
 [[/images/Jamtaba_Manual/looper_ogg.jpg|looper ogg]]
-
- When you lock a layer, a big icon will appear on top of the layer indicating that the layer is not editable. To remove the lock, press the lock icon again.
-
-* **_Using Locked layers:_**
-
- The idea behind locked layers is to differentiate the correct (it's recommended to apply lock to them so can't be deleted) from the wrong ones. When recording, locked layers will be skipped and if "play locked" is activated, only locked layers will play.
-
 ***
 * [[PREVIOUS: The Chat Window|The-Chat-Window]]
 
