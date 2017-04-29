@@ -50,8 +50,6 @@ NOTE: It is possible to change the looper's mode while playing, but not during R
 
 * **_Layer Mutes (_All Layers_ mode only):_**
 
-[IMG]
-
  If you need to mute one or more specific layers you can use the corresponding mute button. During play, click once to program the mute for the next cycle (on or off) or click twice to mute immediately.
 
 * **_Overdub:_**
@@ -72,6 +70,10 @@ This option is available in _Sequence_ and _Selected Layer_ modes and it works o
 
 [IMG]
 
+* **_Reset Menu:_**
+
+[[/images/Jamtaba_Manual/reset_menu.jpg|looper reset menu]]
+
 * **_Looper Configuration:_**
 
 [[/images/Jamtaba_Manual/looper_pref.jpg|looper preferences]]
@@ -82,13 +84,13 @@ To save your files in 16 bit WAV format:
 
 [[/images/Jamtaba_Manual/looper_16bits.jpg|looper 16bits]]
 
-NOTE: When using 16bit depth WAV files for saving loops, very loud signals will be truncated (hard clipped), so the file may not sound the same as the original loop. To avoid this use 32bit depth
+NOTE: When using 16bit depth WAV files for saving loops, very loud signals will be truncated (hard clipped), so the file may not sound the same as the original loop. To avoid this use 32bit depth:
 
 [[/images/Jamtaba_Manual/looper_32bits.jpg|looper 32bits]]
 
-[[/images/Jamtaba_Manual/looper_ogg.jpg|looper ogg]]
+ If you need to save space, choose ogg file:
 
-[[/images/Jamtaba_Manual/reset_menu.jpg|looper reset menu]]
+[[/images/Jamtaba_Manual/looper_ogg.jpg|looper ogg]]
 
  When you lock a layer, a big icon will appear on top of the layer indicating that the layer is not editable. To remove the lock, press the lock icon again.
 
