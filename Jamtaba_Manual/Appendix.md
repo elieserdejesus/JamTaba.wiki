@@ -66,6 +66,23 @@ NOTES:
 2. For versions 2.0.18 or earlier, the files are located in _[user]/AppData/Local/Jamtaba 2_.
 
 ***
+* **_Screen Saver Blocker (Mac & Windows only):_**
+
+In Windows while connected to a Server, Jamtaba will automatically avoid interruptions caused by the screen saver (if any). Normal operation will resume when leaving the room.
+
+In Mac computers the Screen saver will be disabled when Jamtaba is started. Normal operation will resume when closing Jamtaba.
+
+***
+* **_Customizing the VST/AU plugin window size (Windows and Mac only):_**
+
+If you need a custom size for the plugin window, you'll need to edit the corresponding **Jamtaba.json** or **Jamtaba64.json** file in a text editor and change the **Height** and/or **Width** values manually.
+
+[[/images/Jamtaba_Manual/height width.jpg|height width]].
+
+ These files are located under **_[user]/AppData/Roaming/JamTaba 2/VstPlugin_**. You can choose any value for **Height** from 600 up and for **Width** from 990 up (you can use almost any any resolution your screen supports). Save the .json file and relaunch your host.
+
+NOTE: Please close the host before changing these values. Every time you close Jamtaba standalone or the host D.A.W., these values are saved with the last ones used.
+***
 * _**Reaper Voice Chat and Session Mode:**_
 
 This are special modes Reaper uses for different purposes. Jamtaba can recognize users using these modes, but they will work the same as normal users.
@@ -89,27 +106,9 @@ Currently Jamtaba VST/AU has been fully tested to work in latest versions of Ste
 
 Our tests have shown the following VST plugins are not working in Jamtaba Standalone at the moment:
 
- **Kontakt 4**, **Hypersonic 1**, **SampleTank 2**, **Eastwest - Quantum Leap Symphonic Orchestra**, **boost11**, **sonitus plugins**.
+ **Kontakt 4**, **Hypersonic 1**, **Miroslav Philarmonik 1**, **SampleTank 2**, **Eastwest - Quantum Leap Symphonic Orchestra**, **boost11**, **sonitus plugins**.
 
  For more information and reporting, please use this thread: https://github.com/elieserdejesus/JamTaba/issues/91
-
-***
-* **_Screen Saver Blocker (Mac & Windows only):_**
-
-In Windows while connected to a Server, Jamtaba will automatically avoid interruptions caused by the screen saver (if any). Normal operation will resume when leaving the room.
-
-In Mac computers the Screen saver will be disabled when Jamtaba is started. Normal operation will resume when closing Jamtaba.
-
-***
-* **_Customizing the VST/AU plugin window size (Windows and Mac only):_**
-
-If you need a custom size for the plugin window, you'll need to edit the corresponding **Jamtaba.json** or **Jamtaba64.json** file in a text editor and change the **Height** and/or **Width** values manually.
-
-[[/images/Jamtaba_Manual/height width.jpg|height width]].
-
- These files are located under **_[user]/AppData/Roaming/JamTaba 2/VstPlugin_**. You can choose any value for **Height** from 600 up and for **Width** from 990 up (you can use almost any any resolution your screen supports). Save the .json file and relaunch your host.
-
-NOTE: Please close the host before changing these values. Every time you close Jamtaba standalone or the host D.A.W., these values are saved with the last ones used.
 ***
 * [[PREVIOUS: Jamtaba VST and AU Plugin|Jamtaba-VST-and-AU-Plugin-(Windows-and-Mac-only)]].
 
