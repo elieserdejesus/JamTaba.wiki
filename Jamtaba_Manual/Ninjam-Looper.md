@@ -52,6 +52,8 @@ NOTE: It is possible to change the looper's mode while playing, but not during R
 
 [IMG]
 
+ If you need to mute one or more specific layers you can use the corresponding mute button. During play, click once to program the mute for the next cycle (on or off) or click twice to mute immediately.
+
 * **_Overdub:_**
 
  The use of Overdubbing consists of the recording over another recording many times. This technique is very popular today, but it replaces the old layer's audio _destructively_ (this means it can't be undone!).
