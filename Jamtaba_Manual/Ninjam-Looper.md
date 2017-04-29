@@ -18,7 +18,7 @@ NOTE: If the **BPM** changes, the looper will stop and extend (or shrink) the re
 
  Recording is very intuitive in Jamtaba. The same signal that feeds the input channel is also used as the input for the looper corresponding to that channel (or subchannel). The only difference is that when recording (and waiting for recording to start), the audio you hear will go through the looper instead of the input channel until play is resumed, so the level and pan is controlled by the looper in this case, not by the local channel.
 
-[IMG]
+[[/images/Jamtaba_Manual/looper_faders.jpg|looper faders]]
 
  Each layer will be recorded one by one (except for the **selected layer** mode, where only one layer will be recorded). You can set any maximum number of layer you want between one and eight. (The maximum number of available layers is determined by the **Max Layers combo box**).
 
@@ -34,7 +34,7 @@ NOTES:
 
 * **_Looper Modes (Playing):_**
 
-[IMG]
+[[/images/Jamtaba_Manual/looper_modes.jpg|looper modes]]
 
 The Ninjam Looper has three modes you can use and depending on the **mode** used, the layers will play in sequence, simultaneously or just the one you have selected at a specific time:
 
