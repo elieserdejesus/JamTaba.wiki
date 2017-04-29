@@ -88,7 +88,7 @@ NOTE: When using 16bit depth WAV files for saving loops, very loud signals will 
 
 [[/images/Jamtaba_Manual/looper_32bits.jpg|looper 32bits]]
 
- If you need to save space, choose ogg file:
+ If you need to save space, choose ogg files:
 
 [[/images/Jamtaba_Manual/looper_ogg.jpg|looper ogg]]
 
