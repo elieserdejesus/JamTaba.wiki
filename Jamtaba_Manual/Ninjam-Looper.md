@@ -61,7 +61,7 @@ NOTES:
 
 * **_Hear all/locked:_**
 
-This option is available in _Sequence_ and _Selected Layer_ modes and it works only when recording. If you need to listen to all layers (or only locked ones if _locked_ is checked too) while you're NOT in _All Layers mode_, this checkbox will let you do that. Once recording is finished (play mode) this option will not have any effect.
+This option is only available in _Sequence_ and _Selected Layer_ modes. If you need to listen to all layers (or only locked ones if _locked_ is checked too) while recording, this checkbox will let you do that. Once recording is finished (play mode) this option will not have any effect.
 
 NOTE: When you lock a layer, a big icon will appear on top of the layer indicating that the layer is not editable. To remove the limitation, press the lock icon again.
 
