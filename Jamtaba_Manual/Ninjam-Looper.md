@@ -22,8 +22,6 @@ NOTE: If the **BPM** changes, the looper will stop and extend (or shrink) the re
 
  Each layer will be recorded one by one (except for the **selected layer** mode, where only one layer will be recorded). You can set any maximum number of layer you want between one and eight. (The maximum number of available layers is determined by the **Max Layers combo box**).
 
-[IMG]
-
  To start recording just click the **REC** button (located in the upper left corner of the looper) at any point in the BPI cycle. The button will start blinking indicating you are in _waiting state_ (not recording yet). When the new cycle starts it will stop blinking and the audio will be actually recorded. Recording will stop when the last layer is recorded and play will start automatically.
 
 NOTES:
@@ -40,17 +38,20 @@ The Ninjam Looper has three modes you can use and depending on the **mode** used
 
 _Sequence Mode_: Layers will play one at a time starting from the upper most. Layers will be recorded one by one until the last layer is complete. After recording is complete, play mode will start automatically.
 
-NOTE: When _Random_ is selected, layers will play randomly, but recording will continue in order from top to bottom.
+ When _Random_ is selected, layers will play randomly, but recording will continue in order from top to bottom.
 
 * _All Layers Mode_: All Layers will play simultaneously. Recording will be one by one from up to bottom.
 
 * _Selected Layer Mode_: Only the selected layer will play/record.
 
-NOTE: It is possible to change the looper's mode while playing, but not during Recording/waiting state.
+NOTES:
+
+1.- It is possible to change the looper's mode while playing, but not during Recording/waiting state.
+2.- If you want to stop the looper you have two options: Click once to program the stop action for the next loop or click twice to stop immediately.
 
 * **_Layer Mutes (_All Layers_ mode only):_**
 
-[IMG]
+ If you need to mute one or more specific layers you can use the corresponding mute button. During play, click once to program the mute for the next cycle (on or off) or click twice to mute immediately.
 
 * **_Overdub:_**
 
@@ -70,6 +71,10 @@ This option is available in _Sequence_ and _Selected Layer_ modes and it works o
 
 [IMG]
 
+* **_Reset Menu:_**
+
+[[/images/Jamtaba_Manual/reset_menu.jpg|looper reset menu]]
+
 * **_Looper Configuration:_**
 
 [[/images/Jamtaba_Manual/looper_pref.jpg|looper preferences]]
@@ -80,13 +85,13 @@ To save your files in 16 bit WAV format:
 
 [[/images/Jamtaba_Manual/looper_16bits.jpg|looper 16bits]]
 
-NOTE: When using 16bit depth WAV files for saving loops, very loud signals will be truncated (hard clipped), so the file may not sound the same as the original loop. To avoid this use 32bit depth
+NOTE: When using 16bit depth WAV files for saving loops, very loud signals will be truncated (hard clipped), so the file may not sound the same as the original loop. To avoid this use 32bit depth:
 
 [[/images/Jamtaba_Manual/looper_32bits.jpg|looper 32bits]]
 
-[[/images/Jamtaba_Manual/looper_ogg.jpg|looper ogg]]
+ If you need to save space, choose ogg files:
 
-[[/images/Jamtaba_Manual/reset_menu.jpg|looper reset menu]]
+[[/images/Jamtaba_Manual/looper_ogg.jpg|looper ogg]]
 
  When you lock a layer, a big icon will appear on top of the layer indicating that the layer is not editable. To remove the lock, press the lock icon again.
 

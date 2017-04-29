@@ -66,34 +66,6 @@ NOTES:
 2. For versions 2.0.18 or earlier, the files are located in _[user]/AppData/Local/Jamtaba 2_.
 
 ***
-* _**Reaper Voice Chat and Session Mode:**_
-
-This are special modes Reaper uses for different purposes. Jamtaba can recognize users using these modes, but they will work the same as normal users.
-
-_Voice Chat_: This mode is used when you need the server to send the audio to the clients immediately after it's received. This will make it impossible for the user to jam normally because the latency will not be adjusted according to BPI. Others will hear the audio out of sync. The purpose of this mode is for telephone-like conversations over ninjam.
-
-_Session Mode_: This mode is designed for online collaborations using reaper. Users using Session Mode will be able to Jam with Jamtaba users, but Jamtaba will override session mode and they will be heard in the same way as if the were in normal mode.
-  
-***
-* _**RMS Meter:**_
-
-RMS (root mean square) is a type of measurement for a waveform equivalent to it's direct current that would produce the same power dissipation. It is used as an alternative to peak meters because it shows a more "natural" visual feedback.
-
-***
-* _**Jamtaba VST (Windows) and AU (MAC) Plugin Supported Hosts:**_
-
-Currently Jamtaba VST/AU has been fully tested to work in latest versions of Cubase, Live, Reaper, Studio One, Logic, Sonar, FL Studio and Energy XT . Some earlier versions of these hosts are not supported, so please use the latest one available.
-
-***
-* _**Unsupported VSTPlugins in Jamtaba Windows Standalone:**_
-
-Our tests have shown the following VST plugins are not working in Jamtaba Standalone at the moment:
-
- **Kontakt 4**, **Hypersonic 1**, **SampleTank 2**, **Eastwest - Quantum Leap Symphonic Orchestra**, **boost11**, **sonitus plugins**.
-
- For more information and reporting, please use this thread: https://github.com/elieserdejesus/JamTaba/issues/91
-
-***
 * **_Screen Saver Blocker (Mac & Windows only):_**
 
 In Windows while connected to a Server, Jamtaba will automatically avoid interruptions caused by the screen saver (if any). Normal operation will resume when leaving the room.
@@ -110,6 +82,33 @@ If you need a custom size for the plugin window, you'll need to edit the corresp
  These files are located under **_[user]/AppData/Roaming/JamTaba 2/VstPlugin_**. You can choose any value for **Height** from 600 up and for **Width** from 990 up (you can use almost any any resolution your screen supports). Save the .json file and relaunch your host.
 
 NOTE: Please close the host before changing these values. Every time you close Jamtaba standalone or the host D.A.W., these values are saved with the last ones used.
+***
+* _**Reaper Voice Chat and Session Mode:**_
+
+This are special modes Reaper uses for different purposes. Jamtaba can recognize users using these modes, but they will work the same as normal users.
+
+_Voice Chat_: This mode is used when you need the server to send the audio to the clients immediately after it's received. This will make it impossible for the user to jam normally because the latency will not be adjusted according to BPI. Others will hear the audio out of sync. The purpose of this mode is for telephone-like conversations over ninjam.
+
+_Session Mode_: This mode is designed for online collaborations using reaper. Users using Session Mode will be able to Jam with Jamtaba users, but Jamtaba will override session mode and they will be heard in the same way as if the were in normal mode.
+  
+***
+* _**RMS Meter:**_
+
+RMS (root mean square) is a type of measurement for a waveform equivalent to it's direct current that would produce the same power dissipation. It is used as an alternative to peak meters because it shows a more "natural" visual feedback.
+
+***
+* _**Jamtaba VST (Windows) and AU (MAC) Plugin Supported Hosts:**_
+
+Currently Jamtaba VST/AU has been fully tested to work in latest versions of Steinberg Cubase, Ableton Live, Presonus Studio One, Cakewalk Sonar, Cockos Reaper, Logic, MainStage, FL Studio and Energy XT. Some earlier versions of these hosts are not supported, so please use the latest one available.
+
+***
+* _**Unsupported VSTPlugins in Jamtaba Windows Standalone:**_
+
+Our tests have shown the following VST plugins are not working in Jamtaba Standalone at the moment:
+
+ **Kontakt 4**, **Hypersonic 1**, **Miroslav Philarmonik 1**, **SampleTank 2**, **Eastwest - Quantum Leap Symphonic Orchestra**, **boost11**, **sonitus plugins**.
+
+ For more information and reporting, please use this thread: https://github.com/elieserdejesus/JamTaba/issues/91
 ***
 * [[PREVIOUS: Jamtaba VST and AU Plugin|Jamtaba-VST-and-AU-Plugin-(Windows-and-Mac-only)]].
 
