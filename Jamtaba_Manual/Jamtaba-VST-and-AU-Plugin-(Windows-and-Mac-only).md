@@ -36,6 +36,7 @@ In case **Decrease** is the only option, then your screen is already at the maxi
 
  If you still want to change the plugin's window size, please go to the [[Appendix|appendix]] section for details on how to set a custom window size.
 
+NOTE:  width and height have independent settings, so maximum/minimum in the former does not mean a limitation on the latter and vice versa.
 
 * _**VST/AU Host Sync:**_
 
