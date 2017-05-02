@@ -69,14 +69,6 @@ This option is only available in _Sequence_ and _Selected Layer_ modes. If you n
 
 NOTE: When you lock a layer, a big icon will appear on top of the layer indicating that the layer is not editable. To remove the limitation, press the lock icon again.
 
-* **_Saving Loops:_**
-
-[IMG]
-
-* **_Loading Loops:_**
-
-[IMG]
-
 * **_Reset Menu:_**
 
 [[/images/Jamtaba_Manual/reset_menu.jpg|looper reset menu]]
