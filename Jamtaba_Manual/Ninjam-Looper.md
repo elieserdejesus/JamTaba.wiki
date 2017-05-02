@@ -73,7 +73,9 @@ NOTE: When you lock a layer, a big icon will appear on top of the layer indicati
 
 [[/images/Jamtaba_Manual/reset_menu.jpg|looper reset menu]]
 
-* **_Looper Configuration:_**
+* **_Looper Configuration (F10 in standalone):_**
+
+Accessible via Preferences menu gives you control over path and file type for saving:
 
 [[/images/Jamtaba_Manual/looper_pref.jpg|looper preferences]]
 
