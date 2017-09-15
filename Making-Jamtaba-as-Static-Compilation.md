@@ -1,4 +1,6 @@
-Static (to build the VST plugin):
+(to build the VST plugin):
+
+NOTE: if you already hve MSVC and QT compiling the standalone version, you can skip to step 3.
 ***
 **1.-** Download and install MSVC 2013 from here https://social.technet.microsoft.com/wiki/contents/articles/38006.visual-studio-how-to-download-older-versions.aspx
 
