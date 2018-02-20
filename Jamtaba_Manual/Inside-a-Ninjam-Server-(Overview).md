@@ -6,6 +6,12 @@ Let’s start with an overview of what you’ll see once you join any server (Pu
 
 Now let’s describe in detail what you will find inside the Jam Room.
 
+* **_collapse buttons:_**
+
+[[/images/Jamtaba_Manual/collapse_buttons.jpg|collapse_buttons]]
+
+These buttons allow you to manage the available screen space. If you need Jamtaba to remember it's state for future use, use the **remember** tab in the preferences menu.
+
 * **_Horizontal/Vertical/Grid Layout buttons:_**
 
 By default Jamtaba shows a Vertical Layout which means all other musicians' controls will appear just like a traditional mixing board:
