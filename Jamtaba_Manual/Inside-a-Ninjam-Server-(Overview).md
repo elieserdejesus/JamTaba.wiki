@@ -6,7 +6,7 @@ Let’s start with an overview of what you’ll see once you join any server (Pu
 
 Now let’s describe in detail what you will find inside the Jam Room.
 
-* **_Horizontal/Vertical Layout buttons:_**
+* **_Horizontal/Vertical/Grid Layout buttons:_**
 
 By default Jamtaba shows a Vertical Layout which means all other musicians' controls will appear just like a traditional mixing board:
 
@@ -15,6 +15,10 @@ By default Jamtaba shows a Vertical Layout which means all other musicians' cont
 But if you need them to be horizontal (as in reaNINJAM, for example), just click the Horizontal Tracks button and they should change to this:
 
 [[/images/Jamtaba_Manual/horizontal_layout.jpg|horizontal Layout]]
+
+If you need bigger video for the other players, select **Grid**:
+
+[[/images/Jamtaba_Manual/grid_layout.jpg|grid Layout]]
 
 * **_Wide/Narrow Tracks buttons:_**
 
