@@ -8,6 +8,8 @@ You can choose to record the session using the traditional 'clipsort' file or RP
 
 Now all your jams will be recorded automatically and stored in your local Hard Disk.
 
+NOTE: in version 2.1.4 recording video streams is disabled for all recorders!
+
 If you need to use them you will need another program like Reaper that can read the file that Jamtaba has created. Currently Jamtaba can not be used for offline remixing of your jams.
 
 Next we will explain how to enter a room and start to jam with other people. This is where the fun begins!
