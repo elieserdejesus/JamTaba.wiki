@@ -1,6 +1,6 @@
 + :bomb: **Minimum system requirements ?**
 (From what we know now from users ) : 
- + Windows :  Windows XP sp3+ (@) **Asio compatible sound card**
+ + Windows :  Windows 7+ (@) **Asio compatible sound card**
  + Mac Osx : Mac OSX 10.7+ (64 bits and Cocoa)
  + All systems : Internet Connection ( Fast if you can ... )
 
