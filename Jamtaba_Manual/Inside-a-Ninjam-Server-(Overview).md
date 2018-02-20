@@ -6,9 +6,7 @@ Let’s start with an overview of what you’ll see once you join any server (Pu
 
 Now let’s describe in detail what you will find inside the Jam Room.
 
-* **_collapse buttons:_**
-
-[[/images/Jamtaba_Manual/collapse_buttons.jpg|collapse_buttons]]
+* **_collapse chat/bottom area/local channels buttons:_**
 
 These buttons allow you to manage the available screen space. If you need Jamtaba to remember it's state for future use, use the **remember** tab in the preferences menu.
 
@@ -37,6 +35,10 @@ Press to show the terms of the license of the specific server you've joined:
 [[/images/Jamtaba_Manual/license_link_language.jpg|license link language]]
 
 The link inside will open the full license in your native language.
+
+* **_Bandwidth meter:_**
+
+Use to monitor the overall use of internet bandwidth during the jam in real time. Measured in _Kbps_.
 
 ***
 * [[PREVIOUS: Joining a Private Server|Joining-a-Private-Server]].
