@@ -14,6 +14,10 @@ Also called **High pass filter** will cut all frequencies below **120 Hz** if cl
 
 Use this button to completely stop receiving audio from the corresponding track. Works similar to the _mute button_ except that no data will be streamed to your computer saving download bandwidth. By default it's set to __ON__ for all tracks automatically. When pushed it will turn red so you can know which channel was turned off manually. This setting is not stored for later use in the cache, so it will be reset when leaving the room.
 
+* _**Download Speed (Kbps/s):**_
+
+This is the individual bandwidth a specific user is using and sending to the server.
+
 * _**Copy text from user's channel name to clipboard:**_
 
 To do this just select the parts of the text you want to copy and press **CTRL + C**. If you need the whole text, right-click on top of the channel text you want to copy and click **select all** or use **CTR + A**.
