@@ -10,7 +10,7 @@ Once you click OK Jamtaba will open the Server Window and you’re ready to play
 
 * _**Hosting a Private Server in your local machine:**_
 
-Jamtaba allows you to create your personal private server in your own computer. Just select **Hosting a Private Server in your local machine** in the Ninjam Menu:
+Jamtaba allows you to create your personal private server in your own computer. Just select **Host a Private Server in your local machine** in the Ninjam Menu:
 
 [[/images/Jamtaba_Manual/host private server menu.jpg|private server menu]]
 
