@@ -18,7 +18,7 @@ But if you need them to be horizontal (as in reaNINJAM, for example), just click
 
 If you need bigger video for the other players, select **Grid**:
 
-[[/images/Jamtaba_Manual/Grid_layout.jpg|grid Layout]]
+[[/images/Jamtaba_Manual/grid_layout.jpg|grid Layout]]
 
 * **_Wide/Narrow Tracks buttons:_**
 
