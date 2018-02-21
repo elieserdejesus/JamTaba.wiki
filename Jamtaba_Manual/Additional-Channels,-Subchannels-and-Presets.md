@@ -1,6 +1,6 @@
 In Jamtaba you can have up to two independent channels each of which can have two sub channels more plus a video stream. The two channels and video stream are sent to the jam room separate from each other so others in the room can adjust the mix in their local computers. 
 
-To add a second channel, just click on the wheel at the right side of the text box and select “Add Channel”. If you want to add sub channels, just click “Add sub channel”. To activate the video stream, just click the camera icon
+To add a second channel, just click on the wheel at the right side of the text box and select “Add Channel”. If you want to add sub channels, just click “Add sub channel”. To activate the video stream, just click the camera icon located at the bottom of the local channels.
 
 [[/images/Jamtaba_Manual/camera_icon.jpg|camera icon]]
 
