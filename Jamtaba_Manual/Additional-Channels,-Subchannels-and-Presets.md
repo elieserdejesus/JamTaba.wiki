@@ -1,18 +1,24 @@
-In Jamtaba you can have up to two independent channels each of which can have two sub channels more. The two channels are sent to the jam room separate from each other so others in the room can adjust the mix in their local computers. 
+In Jamtaba you can have up to two independent channels each of which can have two sub channels more plus a video stream. The two channels and video stream are sent to the jam room separate from each other so others in the room can adjust the mix in their local computers. 
 
-To add a second channel, just click on the wheel at the right side of the text box and select “Add Channel”. If you want to add sub channels, just click “Add sub channel”.
+To add a second channel, just click on the wheel at the right side of the text box and select “Add Channel”. If you want to add sub channels, just click “Add sub channel”. To activate the video stream, just click the camera icon
+
+[[/images/Jamtaba_Manual/camera_icon.jpg|camera icon]]
 
 There’s an option for removing channels and sub channels too!
 
 [[/images/Jamtaba_Manual/presets menu.jpg|presets menu]]
 
-NOTE: Sub channels are not available in the VST/AU Plugin version.  
+NOTES:
 
-When you start Jamtaba for the first time, the instrument name for one or two channels will be blank showing "channel name" in your local tracks. Just enter what's your instrument's name for others to see during a jam or anything you want (i.e Web Page, Twitter or facebook adress, etc).
+1. Sub channels are not available in the VST/AU Plugin version. 
+2. To stop sending video to the room just click the camera image again.
+3. If you have more than one camera available, Jamtaba will recognize all of them and allow you to choose the one you want to use during your jam session.
 
-Please remember that process of encoding the audio stream to be sent over the internet is a very CPU intensive process, so for slow computers the use of one channel (and one subchannel if you need) only is recommended.
+When you start Jamtaba for the first time, the instrument name for one or two channels will be blank showing "channel name" in your local tracks. Just enter what's your instrument's name for others to see during a jam or anything you want (i.e Web Page, Twitter or facebook adress, etc). The video stream is always turned off when Jamtaba starts.
 
-Another important thing to keep in mind is that the use of two channels doubles the amount of upload bandwidth required. This means that if you have a slow internet connection you should use one channel (plus one subchannel) only. For more information on this topic, please go to the item **Encoder Quality** in the [[Setting up Jamtaba|Setting-up-Jamtaba]] and [[Appendix|Appendix]] pages.
+Please remember that process of encoding the audio and video streams to be sent over the internet is a very CPU intensive process, so for slow computers the use of one channel (and one subchannel if you need) only and no video is recommended.
+
+Another important thing to keep in mind is that the use of two channels doubles the amount of upload bandwidth required. Video stream can be very demanding on the upstream side. This means that if you have a slow internet connection you should use one channel (plus one subchannel) only and no video stream. For more information on this topic, please go to the item **Encoder Quality** in the [[Setting up Jamtaba|Setting-up-Jamtaba]] and [[Appendix|Appendix]] pages.
 
 * _**Input Channel Presets:**_
 
