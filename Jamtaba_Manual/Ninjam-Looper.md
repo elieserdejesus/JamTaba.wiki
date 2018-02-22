@@ -40,9 +40,9 @@ _Sequence Mode_: Layers will play one at a time starting from the upper most. La
 
  When _Random_ is selected, layers will play randomly, but recording will continue in order from top to bottom.
 
-* _All Layers Mode_: All Layers will play simultaneously. Recording will be one by one from up to bottom.
+_All Layers Mode_: All Layers will play simultaneously. Recording will be one by one from up to bottom.
 
-* _Selected Layer Mode_: Only the selected layer will play/record.
+_Selected Layer Mode_: Only the selected layer will play/record.
 
 NOTES:
 
