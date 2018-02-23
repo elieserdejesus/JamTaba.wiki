@@ -8,7 +8,3 @@ NOTE: It's very important that the **system memory** indicator do not reach 100%
 * [[PREVIOUS: Installation|Installation]].
 
 * [[NEXT: Setting up Jamtaba (Standalone version only)|Setting-up-Jamtaba]].
-
-* [[Back to Jamtaba's user guide menu|Jamtaba's-user-guide]].
-
-* [[Back to Wiki|Home]].
