@@ -50,7 +50,3 @@ Select the item you want Jamtaba to save for future use when restarted.
 * [[PREVIOUS: Joining a Private Server|Joining-a-Private-Server]].
 
 * [[NEXT: The Metronome use Explained|The-Metronome-use-Explained]].
-
-* [[Back to Jamtaba's user guide menu|Jamtaba's-user-guide]].
-
-* [[Back to Wiki|Home]].
