@@ -50,7 +50,3 @@ NOTE: Other clients (reaninjam, wahjam, etc.) support private chatting too, but 
 * [[PREVIOUS: Remote Musicians Controls|Remote-Musicians-Controls]].
 
 * [[NEXT: Ninjam Looper|Ninjam-Looper]].
-
-* [[Back to Jamtaba's user guide menu|Jamtaba's-user-guide]].
-
-* [[Back to Wiki|Home]].
