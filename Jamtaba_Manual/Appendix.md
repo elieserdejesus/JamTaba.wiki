@@ -111,7 +111,3 @@ Our tests have shown the following VST plugins are not working in Jamtaba Standa
  For more information and reporting, please use this thread: https://github.com/elieserdejesus/JamTaba/issues/91
 ***
 * [[PREVIOUS: Jamtaba VST and AU Plugin|Jamtaba-VST-and-AU-Plugin-(Windows-and-Mac-only)]].
-
-* [[Back to Jamtaba's user guide menu|Jamtaba's-user-guide]].
-
-* [[Back to Wiki|Home]].
