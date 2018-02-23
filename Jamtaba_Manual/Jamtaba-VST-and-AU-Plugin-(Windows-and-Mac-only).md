@@ -60,7 +60,3 @@ NOTE: This feature works very similar to the sync function of the standalone ver
 * [[PREVIOUS: The Ninjam and Help Menus|The-Ninjam-and-Help-Menus]].
 
 * [[NEXT: Appendix|Appendix]].
-
-* [[Back to Jamtaba's user guide menu|Jamtaba's-user-guide]].
-
-* [[Back to Wiki|Home]].
