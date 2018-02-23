@@ -14,7 +14,3 @@ NOTE: the **_nm** suffix stands for "night mode" map type and it's used for some
 * [[PREVIOUS: Metering, Wave Drawing and View Modes|Metering,-Wave-Drawing-and-View-Modes]].
 
 * [[NEXT: The Ninjam and Help Menus|The-Ninjam-and-Help-Menus]].
-
-* [[Back to Jamtaba's user guide menu|Jamtaba's-user-guide]].
-
-* [[Back to Wiki|Home]].
