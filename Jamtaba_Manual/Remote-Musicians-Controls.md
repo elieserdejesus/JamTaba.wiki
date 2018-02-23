@@ -38,7 +38,3 @@ At the moment if other users are using Reaper in Voice Chat or Session Mode, the
 * [[PREVIOUS: Voting BPI/BPM|Voting-BPI-BPM]].
 
 * [[NEXT: The Chat Window|The-Chat-Window]].
-
-* [[Back to Jamtaba's user guide menu|Jamtaba's-user-guide]].
-
-* [[Back to Wiki|Home]].
