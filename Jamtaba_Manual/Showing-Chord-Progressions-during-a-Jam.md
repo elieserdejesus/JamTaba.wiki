@@ -22,7 +22,3 @@ When you enter a server and others have been using chord progressions in the las
 * [[PREVIOUS: Ninjam Looper|Ninjam-Looper]].
 
 * [[NEXT: Local automute entering a Room|Local-automute-entering-a-Room]].
-
-* [[Back to Jamtaba's user guide menu|Jamtaba's-user-guide]].
-
-* [[Back to Wiki|Home]].
