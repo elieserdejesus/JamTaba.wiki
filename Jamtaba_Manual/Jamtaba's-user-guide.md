@@ -27,6 +27,3 @@ Here you will find detailed information about all the powerful features you can 
 * [[Appendix|Appendix]].
 
 This manual explains all features up to version 2.1.4.
-
-***
-* [[Back to Wiki|Home]].
