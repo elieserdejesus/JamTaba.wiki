@@ -40,7 +40,7 @@ Jamtaba allows you to send private messages to any other user connected to the s
 
 A new tab will be created next to the other chat tabs where you will be able to chat comfortably.
 
-NOTE: Other clients (reaninjam, wahjam, etc.) support private chatting too, but it requires using some special coding when sending messages. This means communication with these other clients may not always be private! Using Jamtaba client is highly recommended for private chat to work correctly.
+NOTE: Other clients (reaninjam, wahjam, etc.) support private chatting too, but it requires using some special coding when sending messages. This means communication with these other clients may not always be private! Using Jamtaba client in both ends of the conversation is highly recommended!
 
 * _**New message notification:**_
 
