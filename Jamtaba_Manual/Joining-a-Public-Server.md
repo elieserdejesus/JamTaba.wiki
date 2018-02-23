@@ -21,7 +21,3 @@ Now before we explain what’s inside a Server, let’s check out another way to
 * [[PREVIOUS: Recording your Jams in multitracks|Recording-your-Jams-in-multitracks]].
 
 * [[NEXT: Joining a Private Server|Joining-a-Private-Server]].
-
-* [[Back to Jamtaba's user guide menu|Jamtaba's-user-guide]].
-
-* [[Back to Wiki|Home]].
