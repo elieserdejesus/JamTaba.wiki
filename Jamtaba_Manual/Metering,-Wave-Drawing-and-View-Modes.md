@@ -59,7 +59,3 @@ NOTE: Full Screen Mode is not available for the VST/AU plugin version.
 * [[PREVIOUS: The Language Menu|The-Language-Menu]].
 
 * [[NEXT: Themes|Themes]].
-
-* [[Back to Jamtaba's user guide menu|Jamtaba's-user-guide]].
-
-* [[Back to Wiki|Home]].
