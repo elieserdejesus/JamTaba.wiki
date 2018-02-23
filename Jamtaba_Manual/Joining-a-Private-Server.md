@@ -28,7 +28,3 @@ Now it’s time to learn the basics of the Jam Room. Let’s have a quick look!
 * [[PREVIOUS: Joining a Public Server|Joining-a-Public-Server]].
 
 * [[NEXT: Inside a Ninjam Server (Overview)|Inside-a-Ninjam-Server-(Overview)]].
-
-* [[Back to Jamtaba's user guide menu|Jamtaba's-user-guide]].
-
-* [[Back to Wiki|Home]].
