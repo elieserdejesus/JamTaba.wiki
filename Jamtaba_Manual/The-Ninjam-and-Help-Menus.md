@@ -18,7 +18,3 @@ Here Click this option to see the current version of Jamtaba.
 * [[PREVIOUS: Themes|Themes]].
 
 * [[NEXT: Jamtaba VST and AU Plugin|Jamtaba-VST-and-AU-Plugin-(Windows-and-Mac-only)]].
-
-* [[Back to Jamtaba's user guide menu|Jamtaba's-user-guide]].
-
-* [[Back to Wiki|Home]].
