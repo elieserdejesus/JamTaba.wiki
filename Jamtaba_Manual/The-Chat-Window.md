@@ -1,4 +1,12 @@
- Jamtaba comes with a very intuitive and useful Chat interface. It is mostly used by users inside the Server to talk about the jam and for voting too, but it can be used for anything you want.
+ Jamtaba comes with a very intuitive and useful Chat interface.
+
+* _**Public Chat:**_
+
+...under construction...
+
+* _**Ninjam Chat:**_
+
+ It is mostly used by users inside the Server to talk about the jam and for voting too, but it can be used for anything you want.
 
  Some servers allow guests (people listening to the jam via streaming, but not playing) to chat with the musicians during a Jam session. Here’s and example of how the chat works:
 
@@ -22,6 +30,20 @@ and a chat notification (only visible for the user that's actually making the bl
 **NOTE:** Some public server accept the same login names for more than one user. In this case blocking will apply to all users that share the same name. 
 
  Another case could be if your name is the same as the one you're trying to block. Here the **B** button will not appear in the chat next to the username, so to block the user you'll need to right click the corresponding channel and select **block user** instead.
+
+* _**Ninjam Private Chat:**_
+
+Jamtaba allows you to send private messages to any other user connected to the server. To do this, first right-click on the user you want to send the message to and select "Private chat with ...":
+
+[[/images/Jamtaba_Manual/private_chat send.jpg|private chat send]]
+
+A new tab will be created next to the other chat tabs where you will be able to chat comfortably.
+
+NOTE: Other clients (reaninjam, wahjam, etc.) support private chatting too, but it requires using some special coding when sending messages. This means communication with these other clients may not always be private! Using Jamtaba client is highly recommended for private chat to work correctly.
+
+* _**New message notification:**_
+
+...under construction...
 
 ***
 * [[PREVIOUS: Remote Musicians Controls|Remote-Musicians-Controls]].
