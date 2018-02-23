@@ -12,7 +12,3 @@ As a rule of thumb, when you enter a server you can be sure no one can hear what
 * [[PREVIOUS: Showing Chord Progressions during a Jam|Showing-Chord-Progressions-during-a-Jam]].
 
 * [[NEXT: The Language Menu|The-Language-Menu]].
-
-* [[Back to Jamtaba's user guide menu|Jamtaba's-user-guide]].
-
-* [[Back to Wiki|Home]].
