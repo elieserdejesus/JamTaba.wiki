@@ -18,7 +18,3 @@ Next we will explain how to enter a room and start to jam with other people. Thi
 * [[PREVIOUS: Additional Channels, Subchannels and Presets|Additional-Channels,-Subchannels-and-Presets]].
 
 * [[NEXT: Joining a Public Server|Joining-a-Public-Server]].
-
-* [[Back to Jamtaba's user guide menu|Jamtaba's-user-guide]].
-
-* [[Back to Wiki|Home]].
