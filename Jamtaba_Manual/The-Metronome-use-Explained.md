@@ -50,7 +50,3 @@ If your VSTi are capable of receiving sync information, then Jamtaba will automa
 * [[PREVIOUS: Inside a Ninjam Server (Overview)|Inside-a-Ninjam-Server-(Overview)]].
 
 * [[NEXT: Voting BPI/BPM|Voting-BPI-BPM]].
-
-* [[Back to Jamtaba's user guide menu|Jamtaba's-user-guide]].
-
-* [[Back to Wiki|Home]].
