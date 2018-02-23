@@ -38,7 +38,3 @@ NOTES:
 * [[PREVIOUS:Introduction|Introduction]].
 
 * [[NEXT: The Main Window (Overview)|The-Main-Window-(Overview)]].
-
-* [[Back to Jamtaba's user guide menu|Jamtaba's-user-guide]].
-
-* [[Back to Wiki|Home]].
