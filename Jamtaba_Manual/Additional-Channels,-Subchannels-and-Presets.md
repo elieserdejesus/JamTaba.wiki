@@ -56,7 +56,3 @@ NOTE: When using the routing midi function all audio realted controls for the se
 * [[PREVIOUS: Local Controls Section|Local-Controls-Section]].
 
 * [[NEXT:Recording your Jams in multitracks|Recording-your-Jams-in-multitracks]].
-
-* [[Back to Jamtaba's user guide menu|Jamtaba's-user-guide]].
-
-* [[Back to Wiki|Home]].
