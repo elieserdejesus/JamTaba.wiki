@@ -54,6 +54,14 @@ NOTE: Other clients (reaninjam, wahjam, etc.) support private chatting too, but 
 
 ...under construction...
 
+* _**Allowing server admin comands in chat:**_
+
+...under construction...
+
+* _**Showing unread chat messages when chat is collapsed:**_
+
+...under construction...
+
 ***
 * [[PREVIOUS: Remote Musicians Controls|Remote-Musicians-Controls]].
 
