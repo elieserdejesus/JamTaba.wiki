@@ -8,6 +8,10 @@
 
  If you are connected to a server it can be used to invite a musician that is not jamming or just chat without the need to use a server slot.
 
+ The Public chat is always off when Jamtaba is launched. To use it, first click the **ON** button and wait for a connection to be established. You can turn it off at any moment.
+
+[[/images/Jamtaba_Manual/public_chat_button.jpg|public chat button]]
+
  The public chat allows blocking/unblocking users too!
 
 * _**Ninjam Chat:**_
