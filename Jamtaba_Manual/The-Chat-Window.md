@@ -1,16 +1,20 @@
- Jamtaba comes with a very intuitive and useful Chat interface.
+ Jamtaba comes with a very intuitive and useful Chat interface. Here’s and example of how the chat works:
 
 [[/images/Jamtaba_Manual/chat wind new_full.jpg|chat window]]
 
 * _**Public Chat:**_
 
-...under construction...
+ Jamtaba's public chat makes communication between musicians possible when not connected to a server. It is hosted in heroku so it works outside the Ninjam ecosystem.
+
+ If you are connected to a server it can be used to invite a musician that is not jamming or just chat without the need to use a server slot.
+
+ The public chat allows blocking/unblocking users too!
 
 * _**Ninjam Chat:**_
 
- It is mostly used by users inside the Server to talk about the jam and for voting too, but it can be used for anything you want.
+ It is mostly used by users inside the Server to talk about the jam and for voting too, but it can be used for anything you want. You need to be connected to a server in order to use it.
 
- Some servers allow guests (people listening to the jam via streaming, but not playing) to chat with the musicians during a Jam session. Here’s and example of how the chat works:
+ Some servers allow guests (people listening to the jam via streaming, but not playing) to chat with the musicians during a Jam session.
 
  **NOTE:** Translated messages will appear in _italic_ for differentiation.
 
