@@ -4,6 +4,14 @@ In the image below, the green text box means you can click a button only and Red
 [[/images/Jamtaba_Manual/main window.jpg|main window]]
 
 NOTE: It's very important that the **system memory** indicator do not reach 100%. If this happens, close any other programs or unload any VST instruments that are not being used.
+
+* _**Crash Report (windows standalone only):**_
+
+If for some reason Jamtaba has a crash, it will show the following dialog when restarted again:
+
+[[/images/Jamtaba_Manual/crash_window.jpg|crash window]]
+
+The content may vary, but here you'll have specific information on the crash so the problem can be fixed!
 ***
 * [[PREVIOUS: Installation|Installation]].
 
