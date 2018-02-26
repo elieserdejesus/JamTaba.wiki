@@ -18,7 +18,7 @@ Here you will find detailed information about all the powerful features you can 
 * [[The Chat Window|The-Chat-Window]].
 * [[Ninjam Looper|Ninjam-Looper]].
 * [[Showing Chord Progressions during a Jam|Showing-Chord-Progressions-during-a-Jam]].
-* [[Local automute entering a Room|Local-automute-entering-a-Room]].
+* [[Local automute entering a Room and Reminder if not Transmitting|Local-automute-entering-a-Room-and-Reminder-if-not-Transmitting]].
 * [[The Language Menu|The-Language-Menu]].
 * [[Metering, Wave Drawing and View Modes|Metering,-Wave-Drawing-and-View-Modes]].
 * [[Themes|Themes]].
