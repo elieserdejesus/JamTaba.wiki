@@ -50,17 +50,11 @@ A new tab will be created next to the other chat tabs where you will be able to 
 
 NOTE: Other clients (reaninjam, wahjam, etc.) support private chatting too, but it requires using some special coding when sending messages. This means communication with these other clients may not always be private! Using Jamtaba client in both ends of the conversation is highly recommended!
 
-* _**New message notification:**_
-
-...under construction...
-
-* _**Allowing server admin comands in chat:**_
-
-...under construction...
-
 * _**Showing unread chat messages when chat is collapsed:**_
 
-...under construction...
+If the chat window is collapsed, a red notification will appear if new messages have been sent to you:
+
+[[/images/Jamtaba_Manual/chat_collapse_notif.jpg|chat collapse_notif]]
 
 ***
 * [[PREVIOUS: Remote Musicians Controls|Remote-Musicians-Controls]].
