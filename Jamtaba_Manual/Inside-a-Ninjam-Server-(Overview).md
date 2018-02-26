@@ -8,7 +8,7 @@ Now let’s describe in detail what you will find inside the Jam Room.
 
 * **_collapse chat/bottom area/local channels buttons:_**
 
-These buttons allow you to manage the available screen space. If you need Jamtaba to remember it's state for future use, use the **remember** tab in the preferences menu (see below).
+These buttons allow you to manage the available screen space. If you need Jamtaba to remember it's state for future use, use the **remember** tab in the preferences menu (see [[Remote Musicians Controls|Remote-Musicians-Controls]]).
 
 * **_Horizontal/Vertical/Grid Layout buttons:_**
 
