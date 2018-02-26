@@ -1,5 +1,4 @@
-This section describes the basic functions of the Main Window of Jamtaba. This screen appears when you launch the software.  It is very important that you learn what’s the name of each control, so you can communicate with others in the same language. 
-In the image below, the green text box means you can click a button only and Red text box means you can drag a knob or fader with the mouse. 
+This section describes the basic functions of the Main Window of Jamtaba. The following screen appears when you launch the software:
 
 [[/images/Jamtaba_Manual/main window.jpg|main window]]
 
