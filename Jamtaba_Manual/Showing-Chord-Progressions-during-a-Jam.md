@@ -21,4 +21,4 @@ When you enter a server and others have been using chord progressions in the las
 ***
 * [[PREVIOUS: Ninjam Looper|Ninjam-Looper]].
 
-* [[NEXT: Local automute entering a Room and Reminder if not Transmitting|Local-automute-entering-a-Room]].
+* [[NEXT: Local automute entering a Room and Reminder if not Transmitting|Local-automute-entering-a-Room-and-Reminder-if-not-Transmitting]].
