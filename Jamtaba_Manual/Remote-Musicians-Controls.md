@@ -4,7 +4,7 @@ This is useful because not everyone has the same perception of the different ins
 
 [[/images/Jamtaba_Manual/Musicians_FULL.jpg|other musicians]]
 
-Another great feature that comes with Jamtaba is that all the final positions of volume, pan, mute and boost of each individual track during a Jam are stored in a file for later use. This information is saved automatically.
+Another great feature that comes with Jamtaba is that all the final positions of volume, pan, mute and boost of each individual track during a Jam are stored in a file for later use. This information is saved automatically (or not) using the _Remember_ tab (see below).
 
 * _**Low Cut Filter:**_
 
@@ -29,6 +29,13 @@ If you do not select any text, then the copy command will be grayed out (only **
  Once your selection is made you can copy the text using the **Copy** menu or **CTRL + C**.
 
 [[/images/Jamtaba_Manual/copy_text_2.jpg|copy text]]
+
+* **_Remember preferences:_**
+
+[[/images/Jamtaba_Manual/pref_remember.jpg|pref remember]]
+
+Select the item you want Jamtaba to save for future use when restarted.
+
 
 * _**Reaper Voice Chat and Session Mode:**_
 
