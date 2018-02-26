@@ -14,6 +14,8 @@ If you turn off transmit for a long period of time while connected to a server, 
 
 [[/images/Jamtaba_Manual/xmit_blink.jpg|xmit blink]]
 
+Just click the XMIT button to transmit again and the bliking will stop.
+
 ***
 * [[PREVIOUS: Showing Chord Progressions during a Jam|Showing-Chord-Progressions-during-a-Jam]].
 
