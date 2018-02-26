@@ -8,6 +8,12 @@ As a rule of thumb, when you enter a server you can be sure no one can hear what
 
 [[/images/Jamtaba_Manual/preparing.jpg|preparing to transmit]]
 
+* _**Reminder if not transmitting for a long time:**_
+
+If you turn off transmit for a long period of time while connected to a server, Jamtaba will remind you of this in case you thought you were actually sending audio to the room by blinking the XMIT button:
+
+[[/images/Jamtaba_Manual/xmit_blink.jpg|xmit blink]]
+
 ***
 * [[PREVIOUS: Showing Chord Progressions during a Jam|Showing-Chord-Progressions-during-a-Jam]].
 
