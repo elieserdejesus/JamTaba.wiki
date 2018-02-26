@@ -4,7 +4,7 @@ This is useful because not everyone has the same perception of the different ins
 
 [[/images/Jamtaba_Manual/Musicians_FULL.jpg|other musicians]]
 
-Another great feature that comes with Jamtaba is that all the final positions of volume, pan, mute and boost of each individual track during a Jam are stored in a file for later use. This information is saved automatically (or not) using the _Remember_ tab (see below).
+Another great feature that comes with Jamtaba is that all the final positions of volume, pan, mute and boost of each individual track during a Jam are stored in a file for later use. This information is saved automatically (or not) using the _Remember_ tab in the preferences menu (see below).
 
 * _**Low Cut Filter:**_
 
