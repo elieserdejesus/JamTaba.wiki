@@ -13,7 +13,8 @@ Japanese:
 Portuguese:
 
 [[/images/Jamtaba_Manual/jamtaba_portuguese.png|jamtaba_español]]
+
 ***
-* [[PREVIOUS: Local automute entering a Room|Local-automute-entering-a-Room]].
+* [[PREVIOUS: Local automute entering a Room and Reminder if not Transmitting|Local-automute-entering-a-Room-and-Reminder-if-not-Transmitting]].
 
 * [[NEXT: Metering, Wave Drawing and View Modes|Metering,-Wave-Drawing-and-View-Modes]].
