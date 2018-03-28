@@ -18,7 +18,7 @@ It is possible to set any value between -0.1 and 0.3 directly in the Jamtaba.jso
 This values apply to each channel, so if you use two channels in Jamtaba, your bandwidth requirements will double. Overall our tests have shown that NORMAL is an adequate encoding quality for most instruments, but feel free to experiment with the HIGH setting if you feel you need an extra quality sound.
 
 
-Just open the corresponding **Jamtaba.json** or **Jamtaba64.json** file in a text editor and save. This files are located under **_[user]/AppData/Roaming/JamTaba 2_**.
+Just open the corresponding **Jamtaba.json** or **Jamtaba64.json** file in a text editor and save. This files are located under **_[user]/AppData/Roaming/JamTaba 2_ (windows)** or **_/Users/[user]/Library/Application Support/JamTaba 2/AUPlugin_ (mac)**.
 
 NOTES: The VST/AU plugin has a separate folder where there is another **Jamtaba.json** and **Jamtaba64.json** file that has independent settings, so be careful which one you're editing (standalone or VST/AU Plugin).
 
