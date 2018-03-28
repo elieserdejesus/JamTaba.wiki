@@ -20,10 +20,7 @@ This values apply to each channel, so if you use two channels in Jamtaba, your b
 
 Just open the corresponding **Jamtaba.json** or **Jamtaba64.json** file in a text editor and save. This files are located under **_[user]/AppData/Roaming/JamTaba 2_**.
 
-NOTES:
-
-1. The VST/AU plugin has a separate folder where there is another **Jamtaba.json** and **Jamtaba64.json** file that has independent settings, so be careful which one you're editing (standalone or VST/AU Plugin).
-2. For versions 2.0.18 or earlier, the files are located in _[user]/AppData/Local/Jamtaba 2_.
+NOTES: The VST/AU plugin has a separate folder where there is another **Jamtaba.json** and **Jamtaba64.json** file that has independent settings, so be careful which one you're editing (standalone or VST/AU Plugin).
 
 ***
 * _**CPU Optimization:**_
@@ -38,23 +35,21 @@ NOTES:
 
 1. Please close Jamtaba before changing this option for correct saving of the new option.
 2. Standalone and VST/AU versions have different .json files so each setting is independent from each other.
-3. For version 2.0.18, the files are located in _[user]/AppData/Local/Jamtaba 2_.
 
 ***
 * _**Editing Presets Names:**_
 
-In order to change a preset's name you need to locate the **Presets** or **Presets_x64** folder located under **_[user]/AppData/Roaming/JamTaba 2_** using a file manager application and edit or delete the **.json** file name corresponding to the preset you need to modify.
+In order to change a preset's name you need to locate the **Presets** or **Presets_x64** folder located under **_[user]/AppData/Roaming/JamTaba 2_ (windows)** or **_/Users/[user]/Library/Application Support/JamTaba 2/AUPlugin_ (mac)** using a file manager application and edit or delete the **.json** file name corresponding to the preset you need to modify.
 
 NOTES:
 
 1. The VST/AU plugin has a separate folder where there are additional **.json** Preset files that are independent from each other, so be careful which one you're editing (standalone or VST/AU Plugin).
 2. Presets for the Standalone x86 and x64 versions are incompatible with each other.
-3. For versions 2.0.18 or earlier, the files are located in _[user]/AppData/Local/Jamtaba 2_.
 
 ***
 * _**Editing the private servers list in combobox:**_
 
-If you need to edit the url or remove any server name from the list that appear in the private server combobox, you'll have to do it manually. This entry can be found in the corresponding **Jamtaba.json** or **Jamtaba64.json** file under **_[user]/AppData/Roaming/JamTaba 2_**:
+If you need to edit the url or remove any server name from the list that appear in the private server combobox, you'll have to do it manually. This entry can be found in the corresponding **Jamtaba.json** or **Jamtaba64.json** file under **_[user]/AppData/Roaming/JamTaba 2_ (windows)** or **_/Users/[user]/Library/Application Support/JamTaba 2/AUPlugin_ (mac)**:
 
 [[/images/Jamtaba_Manual/pr_serv_list.jpg|private server list]].
 
@@ -63,7 +58,6 @@ Remember that new servers are added automatically when typing new ones and conne
 NOTES:
 
 1. The VST/AU plugin has a separate folder where there is another **Jamtaba.json** and **Jamtaba64.json** file that has independent settings, so be careful which one you're editing (standalone or VST/AU Plugin).
-2. For versions 2.0.18 or earlier, the files are located in _[user]/AppData/Local/Jamtaba 2_.
 
 ***
 * **_Screen Saver Blocker (Mac & Windows only):_**
@@ -79,7 +73,7 @@ If you need a custom size for the plugin window, you'll need to edit the corresp
 
 [[/images/Jamtaba_Manual/height width.jpg|height width]].
 
- These files are located under **_[user]/AppData/Roaming/JamTaba 2/VstPlugin_**. You can choose any value for **Height** from 600 up and for **Width** from 990 up (you can use almost any any resolution your screen supports). Save the .json file and relaunch your host.
+ These files are located under **_[user]/AppData/Roaming/JamTaba 2_ (windows)** or **_/Users/[user]/Library/Application Support/JamTaba 2/AUPlugin_ (mac)**. You can choose any value for **Height** from 600 up and for **Width** from 990 up (you can use almost any any resolution your screen supports). Save the .json file and relaunch your host.
 
 NOTE: Please close the host before changing these values. Every time you close Jamtaba standalone or the host D.A.W., these values are saved with the last ones used.
 ***
