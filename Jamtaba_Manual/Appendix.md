@@ -30,7 +30,7 @@ NOTES:
 
 If you are running low on CPU resources (specially in old computers and monocore CPU systems) you can change the _refresh cycle time_ for all GUI proceses (i.e. peak meters, wave display).
 
-To do this, open the corresponding **Jamtaba.json**  or **Jamtaba64.json** file located under **_[user]/AppData/Roaming/JamTaba 2 (windows)_** or **_/Users/[user]/Library/Application Support/JamTaba 2/AUPlugin (MAC)_** and change the **refreshRate** value to any number greater than 0. The default setting is 30 (Hz), so a lower value here will require less CPU power for GUI drawing. The maximum refresh Rate value allowed is 60.
+To do this, open the corresponding **Jamtaba.json**  or **Jamtaba64.json** file located under **_[user]/AppData/Roaming/JamTaba 2_ (windows)** or **_/Users/[user]/Library/Application Support/JamTaba 2/AUPlugin_ (mac)** and change the **refreshRate** value to any number greater than 0. The default setting is 30 (Hz), so a lower value here will require less CPU power for GUI drawing. The maximum refresh Rate value allowed is 60.
 
 [[/images/Jamtaba_Manual/refresh_json.jpg|refresh rate]].
 
