@@ -13,6 +13,7 @@ NOTES:
 1. Sub channels are not available in the VST/AU Plugin version. 
 2. To stop sending video to the room just click the camera image again.
 3. If you have more than one camera available, Jamtaba will recognize all of them and allow you to choose the one you want to use during your jam session.
+4. In previous versions up to 2.1.4, video is streamed using channel 1. It is recommended to upgrade to 2.1.5 for best results and compatibility.
 
 When you start Jamtaba for the first time, the instrument name for one or two channels will be blank showing "channel name" in your local tracks. Just enter what's your instrument's name for others to see during a jam or anything you want (i.e Web Page, Twitter or facebook adress, etc). The video stream is always turned off when Jamtaba starts.
 
