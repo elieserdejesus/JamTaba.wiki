@@ -20,8 +20,4 @@ Thanks and good jams !
   
 [[/images/jamtaba_icon.jpg|jamtaba icon]].
 
-Jamtaba's Team
-
-***
-
-* [[Back to Wiki|Home]].
+The Jamtaba Team
