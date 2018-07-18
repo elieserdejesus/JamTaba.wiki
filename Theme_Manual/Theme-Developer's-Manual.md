@@ -11,5 +11,3 @@ In this section we will explain what Themes are for, what structure they use ins
 * [[Overview of the most important items for theme creation|Overview]] (under construction).
 
 This manual explores theme creation for Jamtaba 2.0.19
-***
-* [[Back to Wiki|Home]]
