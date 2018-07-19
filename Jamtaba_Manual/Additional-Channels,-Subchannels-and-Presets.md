@@ -15,7 +15,7 @@ NOTES:
 3. If you have more than one camera available, Jamtaba will recognize all of them and allow you to choose the one you want to use during your jam session.
 4. In previous versions up to 2.1.4, video is streamed using channel 1. It is recommended to upgrade to 2.1.5 for best results and compatibility.
 
-When you start Jamtaba for the first time, the instrument name for one or two channels will be blank showing a Jamtaba icon in your local tracks. Just choose what's your instrument of choice from the icons available for others to see during a jam. The video stream is always off when Jamtaba starts.
+When you start Jamtaba for the first time, the instrument name for one or two channels will be blank showing a Jamtaba icon in your local tracks. Just choose the correct icon depending on your instrument from the icons available for others to see during a jam.
 
 [[/images/Jamtaba_Manual/instrument_icons.jpg|instrument icons]]
 
