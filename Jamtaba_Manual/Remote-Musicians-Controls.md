@@ -18,18 +18,6 @@ Use this button to completely stop receiving audio from the corresponding track.
 
 This is the individual bandwidth a specific user is using and sending to the server.
 
-* _**Copy text from user's channel name to clipboard:**_
-
-To do this just select the parts of the text you want to copy and press **CTRL + C**. If you need the whole text, right-click on top of the channel text you want to copy and click **select all** or use **CTR + A**.
-
-If you do not select any text, then the copy command will be grayed out (only **select all** will be available in this case):
-
-[[/images/Jamtaba_Manual/copy_text_1.jpg|select all]]
-
- Once your selection is made you can copy the text using the **Copy** menu or **CTRL + C**.
-
-[[/images/Jamtaba_Manual/copy_text_2.jpg|copy text]]
-
 * **_Remember preferences:_**
 
 [[/images/Jamtaba_Manual/pref_remember.jpg|pref remember]]
