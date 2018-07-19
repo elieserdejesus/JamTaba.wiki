@@ -10,7 +10,7 @@ Now all your jams will be recorded automatically and stored in your local Hard D
 
 If you need to use them you will need another program like Reaper that can read the file that Jamtaba has created. Currently Jamtaba can not be used for offline remixing of your jams.
 
-NOTE: in version 2.1.4 recording video streams is disabled for all recorders!
+NOTE: versions 2.1.4 and superior have recording **video** streams disabled for all recorders!
 
 Next we will explain how to enter a room and start to jam with other people. This is where the fun begins!
 
