@@ -1,4 +1,4 @@
-This section describes the basic functions of the Main Window of Jamtaba. The following screen appears when you launch the software:
+This section describes the basic functions of the Main Window of Jamtaba. The main window's function is to show a real-time view of what's happening inside public servers and to allow local control to be prepared before joining a specific jam. The following screen appears when you launch the software:
 
 [[/images/Jamtaba_Manual/main window.jpg|main window]]
 
