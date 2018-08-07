@@ -1,4 +1,4 @@
-_The following explanation refers to Jamtaba's Standalone Version configuration only:_
+_The following explanation refers to Jamtaba's **Standalone Version** configuration only:_
 
 First go to the **Preferences** Menu. It is located in the upper left corner below the Jamtaba Icon.
 
