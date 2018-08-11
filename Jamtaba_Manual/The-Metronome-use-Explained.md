@@ -8,13 +8,13 @@ But before we continue it’s important for you to know how the jamming experien
 
 The best explanation of how this technology works is found in the ninjam website ( http://www.cockos.com/ninjam/ ). There we can read the following:
 
-“Since the inherent latency of the Internet prevents true realtime synchronization of the jam, and playing with latency is weird (and often uncomfortable), NINJAM provides a solution by making latency (and the weirdness) much longer.
+“_Since the inherent latency of the Internet prevents true realtime synchronization of the jam, and playing with latency is weird (and often uncomfortable), NINJAM provides a solution by making latency (and the weirdness) much longer.
 
 Latency in NINJAM is measured in measures, and that’s what makes it interesting.
 
 The NINJAM client records and streams synchronized intervals of music between participants. Just as the interval finishes recording, it begins playing on everyone else’s client. So when you play through an interval, you’re playing along with the previous interval of everybody else, and they’re playing along with your previous interval. 
 
-If this sounds pretty bizarre, it sort of is, until you get used to it, then it becomes pretty natural. In many ways, it can be more forgiving than a normal jam, because mistakes propagate differently.”
+If this sounds pretty bizarre, it sort of is, until you get used to it, then it becomes pretty natural. In many ways, it can be more forgiving than a normal jam, because mistakes propagate differently._”
 
 Jammin’ in a ninjam room is a unique experience, but is non real time playing which makes it possible for anyone to join, independent of where you are located around the world (or the galaxy :D). It’s called _Intervallic_ jamming.
 
