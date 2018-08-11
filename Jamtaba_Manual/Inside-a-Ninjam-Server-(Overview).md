@@ -1,4 +1,4 @@
-Now that you are familiarized with the overall structure of the software, we will explain in detail everything that can be done with each control in the Server Room, so you can enhance your jamming experience.
+Now that you are familiar with the overall structure of the software, we will explain in detail everything that can be done with each control in the Server Room, so you can enhance your jamming experience.
  
 Let’s start with an overview of what you’ll see once you join any server (Public or Private).
 
