@@ -26,6 +26,12 @@ The important thing to remember is that every player **HAS** to follow the metro
 
 [[/images/Jamtaba_Manual/metro3_full.jpg|metronome3]]
 
+* _**Custom Accents:**_
+
+ Choose any accent(s) you need (separated by a space if several)
+
+[[/images/Jamtaba_Manual/custom_accents.jpg|custom accents]]
+
 * _**Custom Metronome Sounds:**_
 
 If you ‘re tired of click sounds for the metronome, Jamtaba has two ways to make it sound better.
