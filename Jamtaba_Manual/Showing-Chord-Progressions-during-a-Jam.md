@@ -14,7 +14,7 @@ Experimentation with combinations of chords and separators can be very interesti
 
 [[/images/Jamtaba_Manual/chord_dialog.jpg|chord dialog]]
 
-Use this feature to create chord progressions easily. To activate it just click on the chord icon:
+Use this feature to create chord progressions easily. To activate it just click on the chord icon (available only when connected to a server):
 
 [[/images/Jamtaba_Manual/chord_icon.jpg|chord icon]]
 
