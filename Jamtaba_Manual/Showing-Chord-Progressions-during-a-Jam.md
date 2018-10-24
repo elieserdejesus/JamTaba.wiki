@@ -8,8 +8,6 @@ If you type the chords separated by I, l, !, | (or space) in the chat window or 
 
 Transposing the whole progression is also possible. Just use the ‘#’ and ‘b’ buttons and press the chat icon to post for others to see or use in the chat. Individual chords are editable once loaded. You can change any chord if you double click thecorresponding text in the timeline directly and press enter.
 
-Experimentation with combinations of chords and separators can be very interesting as shown above.
-
 * _**Chord progression creation dialog:**_
 
 [[/images/Jamtaba_Manual/chord_dialog.jpg|chord dialog]]
