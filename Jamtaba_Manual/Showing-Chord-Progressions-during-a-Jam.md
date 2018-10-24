@@ -10,11 +10,13 @@ Transposing the whole progression is also possible. Just use the ‘#’ and ‘
 
 Experimentation with combinations of chords and separators can be very interesting as shown above.
 
-* _**Chord progression creation dialog**_
+* _**Chord progression creation dialog:**_
 
 [[/images/Jamtaba_Manual/chord_dialog.jpg|chord dialog]]
 
-Use this feature to create chord progressions easily.
+Use this feature to create chord progressions easily. To activate it just click on the chord icon:
+
+[[/images/Jamtaba_Manual/chord_icon.jpg|chord icon]]
 
 * _**Showing last used chords (if available):**_
 
