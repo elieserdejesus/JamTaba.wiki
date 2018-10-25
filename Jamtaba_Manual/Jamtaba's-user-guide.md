@@ -1,4 +1,4 @@
-Welcome to the Jamtaba Experience User's Guide..
+Welcome to Jamtaba's User Guide.
 
 Here you will find detailed information about all the powerful features you can access using Jamtaba. Click on any specific topic or [[take the whole tour|Introduction]] and start from the beginning. Happy reading!
 
