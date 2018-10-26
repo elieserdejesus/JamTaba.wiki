@@ -2,9 +2,7 @@ Themes are an easy way to change how Jamtaba will look like. Currently there are
 
 [[/images/Jamtaba_Manual/theme menu.jpg|theme menu]]
 
-A theme folder will be created the first time Jamtaba is launched where the four theme files will be located. This folder is located under **_[user]/AppData/Roaming/Jamtaba 2/Themes_**. 
-
- You can freely edit the parameters inside the .css files to further customize any one of them. For more information on how to create a theme, see the [[Theme Developer's Manual|Theme-Developer's-Manual]].
+A theme folder will be created the first time Jamtaba is launched where the four theme files will be located. This folder is located under **_[user]/AppData/Roaming/Jamtaba 2/Themes_**.
 
  If you create a new folder with the correct .css files inside, then a new theme will appear in Jamtaba's **Theme Menu**.
 
