@@ -1,8 +1,8 @@
-+ :bomb: **Minimum system requirements ?**
-(From what we know now from users ) : 
+**Minimum system requirements**
+
  + Windows :  Windows 7+ (@) **Asio compatible sound card**
  + Mac Osx : Mac OSX 10.7+ (64 bits and Cocoa)
- + All systems : Internet Connection ( Fast if you can ... )
+ + All systems : Internet Connection
 
  (@)If your soundcard is not powered by an Asio Driver , don't worry ! Use [Asio4All](http://www.asio4all.com/) .
 
