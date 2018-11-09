@@ -1,19 +1,18 @@
 In Jamtaba you can have up to two independent channels each of which can have one additional sub channel (standalone version only) or one channel plus a video stream. The two channels and video stream are sent to the jam room separate from each other so others in the room can adjust the mix in their local computers. 
 
-To add a second channel, just click on the wheel at the right side of the text box and select “Add Channel”. If you want to add sub channels, just click “Add sub channel”. To activate the video stream, just click the camera icon located at the bottom of the local channels. Video will always use the second channel.
-
-[[/images/Jamtaba_Manual/camera_icon.jpg|camera icon]]
-
-There’s an option for removing channels and sub channels too!
+To add a second channel, just click on the wheel at the right side of the text box and select “Add Channel”. If you want to add sub channels, just click “Add sub channel”.
 
 [[/images/Jamtaba_Manual/presets menu.jpg|presets menu]]
+
+ To activate the video stream, just click the camera icon located at the bottom of the local channels. Video will always use the second channel (jamtaba 2.1.5 and above).
+
+[[/images/Jamtaba_Manual/camera_icon.jpg|camera icon]]
 
 NOTES:
 
 1. Sub channels are not available in the VST/AU Plugin version. 
 2. To stop sending video to the room just click the camera image again.
 3. If you have more than one camera available, Jamtaba will recognize all of them and allow you to choose the one you want to use during your jam session.
-4. In previous versions up to 2.1.4, video is streamed using channel 1. It is recommended to upgrade to 2.1.5 or later for best results and compatibility.
 
 When you start Jamtaba for the first time, the instrument name for one or two channels will be blank showing a Jamtaba icon in your local tracks. Just choose the correct icon depending on your instrument from the icons available for others to see during a jam.
 
