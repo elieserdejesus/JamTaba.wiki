@@ -55,9 +55,7 @@ If you need to edit the url or remove any server name from the list that appear 
 
 Remember that new servers are added automatically when typing new ones and connecting. No need to edit in this case.
 
-NOTES:
-
-1. The VST/AU plugin has a separate folder where there is another **Jamtaba.json** and **Jamtaba64.json** file that has independent settings, so be careful which one you're editing (standalone or VST/AU Plugin).
+NOTE: The VST/AU plugin has a separate folder where there is another **Jamtaba.json** and **Jamtaba64.json** file that has independent settings, so be careful which one you're editing (standalone or VST/AU Plugin).
 
 ***
 * **_Screen Saver Blocker (Mac & Windows only):_**
