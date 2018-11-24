@@ -10,7 +10,7 @@ Now Jamtaba needs to know what Audio Device to use. You can use any USB and FIRE
 
 **Audio Device:** This is your soundcard. Prefer ASIO drivers if possible. You can use ASIO4ALL if your souncard doesn’t have ASIO drivers.
 
-NOTE: _non-windows systems_ allow input/output selection independently from each other:
+NOTE: _non-windows systems_ allow input/output selection independent from each other:
 
  [[/images/Jamtaba_Manual/nowin-audiodevice.jpg|nowin audiodevice]]
 
