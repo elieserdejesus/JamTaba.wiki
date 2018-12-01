@@ -6,13 +6,15 @@
 
  Jamtaba's public chat makes communication between musicians possible when not connected to a server. It is hosted in heroku so it works outside the Ninjam ecosystem.
 
- If you are connected to a server it can be used to invite a musician that is not jamming or just chat without the need to use a server slot.
+ If you are connected to a server it can be used to invite a musician that is not jamming:
 
- The Public chat is always ON when Jamtaba is launched for the first time. To disable it click on the **POWER** button:
+[[/images/Jamtaba_Manual/public_chat_invite.jpg|public chat invite]]
+
+ or just chat without the need to use a server slot. The Public chat is always ON when Jamtaba is launched for the first time. To disable it click on the **POWER** button:
 
 [[/images/Jamtaba_Manual/public_chat_button.jpg|public chat button]]
 
- The ON/OFF status is always saved for future use when closing Jamtaba. The public chat allows blocking/unblocking users too!
+ The ON/OFF status is always saved for future use when closing Jamtaba. The public chat allows blocking/unblocking users too! (see **block chat** below)
 
 * _**Ninjam Chat:**_
 
