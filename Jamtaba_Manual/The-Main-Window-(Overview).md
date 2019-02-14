@@ -10,7 +10,7 @@ If for some reason Jamtaba has a crash, it will show the following dialog when r
 
 [[/images/Jamtaba_Manual/crash_window.jpg|crash window]]
 
-The content may vary, but here you'll have specific information on the crash so the problem can be fixed!
+The content may vary, but here you'll have specific information about the previous crash so the problem can be fixed in future releases!
 ***
 * [[PREVIOUS: Installation|Installation]].
 
