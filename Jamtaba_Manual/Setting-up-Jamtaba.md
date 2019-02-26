@@ -4,7 +4,7 @@ First go to the **Preferences** Menu. It is located in the upper left corner bel
 
 [[/images/Jamtaba_Manual/pref menu 2.0.14.jpg|preferences menu]]
 
-Now Jamtaba needs to know what Audio Device to use. You can use any USB and FIREWIRE interface on the market or your computer’s built in soundcard. Select the **Audio** option to continue (or press **F5** in standalone version).
+Now Jamtaba needs to know what Audio Device to use. You can use any external interface on the market or your computer’s built in soundcard. Select the **Audio** option to continue (or press **F5** in standalone version).
 
 [[/images/Jamtaba_Manual/audio fref 2.0.14.jpg|audio preferences]]
 
