@@ -24,10 +24,13 @@ This is the individual bandwidth a specific user is using and sending to the ser
 
 Select the item you want Jamtaba to save for future use when restarted.
 
+* _**Receiving Voice chat streams:**_
 
-* _**Reaper Voice Chat and Session Mode:**_
+As of version 2.1.11 you can hear voice chat streams as soon as they reach the server. 
 
-At the moment if other users are using Reaper in Voice Chat or Session Mode, they will appear in Jamtaba, but they will sound the same as normal mode. See [[Appendix|Appendix]] for more information on this topic.
+* _**Reaper's Session Mode:**_
+
+At the moment if other users are using Reaper in Session Mode, they will appear in Jamtaba, but they will sound the same as normal mode. See [[Appendix|Appendix]] for more information on this topic.
 
 ***
 * [[PREVIOUS: Voting BPI/BPM|Voting-BPI-BPM]].
