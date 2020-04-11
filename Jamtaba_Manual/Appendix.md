@@ -75,13 +75,9 @@ If you need a custom size for the plugin window, you'll need to edit the corresp
 
 NOTE: Please close the host before changing these values. Every time you close Jamtaba standalone or the host D.A.W., these values are saved with the last ones used.
 ***
-* _**Reaper Voice Chat and Session Mode:**_
+* _**Reaper's Session Mode:**_
 
-This are special modes Reaper uses for different purposes. Jamtaba can recognize users using these modes, but they will work the same as normal users.
-
-_Voice Chat_: This mode is used when you need the server to send the audio to the clients immediately after it's received. This will make it impossible for the user to jam normally because the latency will not be adjusted according to BPI. Others will hear the audio out of sync. The purpose of this mode is for telephone-like conversations over ninjam.
-
-_Session Mode_: This mode is designed for online collaborations using reaper. Users using Session Mode will be able to Jam with Jamtaba users, but Jamtaba will override session mode and they will be heard in the same way as if the were in normal mode.
+This mode is designed for online collaborations using Reaper. Users using Session Mode will be able to Jam with Jamtaba users, but Jamtaba will override session mode and they will be heard in the same way as if the were in normal ninjam mode.
   
 ***
 * _**RMS Meter:**_
@@ -93,13 +89,5 @@ RMS (root mean square) is a type of measurement for a waveform equivalent to it'
 
 Currently Jamtaba VST/AU has been fully tested to work in latest versions of Steinberg Cubase, Ableton Live, Presonus Studio One, Cakewalk Sonar, Cockos Reaper, Logic, MainStage, FL Studio and Energy XT. Some earlier versions of these hosts are not supported, so please use the latest one available.
 
-***
-* _**Unsupported VSTPlugins in Jamtaba Windows Standalone:**_
-
-Our tests have shown the following VST plugins are not working in Jamtaba Standalone at the moment:
-
- **Kontakt 4**, **Hypersonic 1**, **Miroslav Philarmonik 1**, **SampleTank 2**, **Eastwest - Quantum Leap Symphonic Orchestra**, **boost11**, **sonitus plugins**.
-
- For more information and reporting, please use this thread: https://github.com/elieserdejesus/JamTaba/issues/91
 ***
 * [[PREVIOUS: Jamtaba VST and AU Plugin|Jamtaba-VST-and-AU-Plugin-(Windows-and-Mac-only)]].
