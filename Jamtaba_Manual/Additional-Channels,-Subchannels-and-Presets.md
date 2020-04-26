@@ -18,7 +18,9 @@ When you start Jamtaba for the first time, the instrument name for one or two ch
 
 [[/images/Jamtaba_Manual/instrument_icons.jpg|instrument icons]]
 
-Please remember that process of encoding the audio and video streams to be sent over the internet is a very CPU intensive process, so for slow computers the use of one channel (and one subchannel if you need) only and no video is recommended.
+Please remember the process of encoding the audio and video streams to be sent over the internet is a very CPU intensive process, so for slow computers the use of one channel (and one subchannel if you need) only and no video is recommended.
+
+NOTE: see [[appendix|appendix]] for CPU optimization on slow computers.
 
 Another important thing to keep in mind is that the use of two channels doubles the amount of upload bandwidth required. Video stream can be very demanding on the upstream side too. This means that if you have a slow internet connection you should use one channel (plus one subchannel) only and no video stream. For more information on this topic, please go to the item **Encoder Quality** in the [[Setting up Jamtaba|Setting-up-Jamtaba]] and [[Appendix|Appendix]] pages.
 
