@@ -26,7 +26,9 @@ Select the item you want Jamtaba to save for future use when restarted.
 
 * _**Receiving Voice chat streams:**_
 
-As of version 2.1.11 you can hear voice chat streams as soon as they reach the server. 
+As of version 2.1.11 Voice chat is supported. This means you can hear voice chat streams sent by Reaper or Jamtaba as soon as they reach the server. This mode is intended for near real-time conversations within a jam only. The quality is low and not suitable for jamming.
+
+NOTE: when using voice chat, the button will blink so don't forget to turn it off when you resume jamming.
 
 * _**Reaper's Session Mode:**_
 
