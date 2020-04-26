@@ -16,14 +16,6 @@ Use this feature to create chord progressions easily. To activate it just click 
 
 [[/images/Jamtaba_Manual/chord_icon.jpg|chord icon]]
 
-* _**Showing last used chords (if available):**_
-
-When you enter a server and others have been using chord progressions in the last hour, a message showing you the same chords will appear in the chat window a the top.
-
-[[/images/Jamtaba_Manual/last_chords_used.jpg|last chords used]]
-
- You can click the button and "download" the progression to your local client. In this case, as explained above, the progression will be in sync with the whole jam.
-
 ***
 * [[PREVIOUS: Ninjam Looper|Ninjam-Looper]].
 
