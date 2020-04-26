@@ -24,6 +24,10 @@ This is the individual bandwidth a specific user is using and sending to the ser
 
 Select the item you want Jamtaba to save for future use when restarted.
 
+* _**Automute remote channel for loud signals:**_
+
+When a user is too loud the channel will be automatically muted for protection. Jamtaba is using a -3 db threshold level in the RMS meter for detection (see [[appendix|appendix]] for details on RMS meter).
+
 * _**Receiving Voice chat streams:**_
 
 As of version 2.1.11 Voice chat is supported. This means you can hear voice chat streams sent by Reaper or Jamtaba as soon as they reach the server. This mode is intended for near real-time conversations within a jam only. The quality is low and not suitable for jamming.
