@@ -26,7 +26,7 @@ Select the item you want Jamtaba to save for future use when restarted.
 
 * _**Automute remote channel for loud signals:**_
 
-When a user is too loud the channel will be automatically muted for protection. Jamtaba is using a -3 db threshold level in the RMS meter for detection (see [[appendix|appendix]] for details on RMS meter).
+When a user is too loud the channel will be automatically muted for protection. Jamtaba is using a -3 db threshold level in the RMS meter for detection (see [[Metering, Wave Drawing and View Modes|Metering,-Wave-Drawing-and-View-Modes]] for details on RMS meter).
 
 * _**Receiving Voice chat streams:**_
 
