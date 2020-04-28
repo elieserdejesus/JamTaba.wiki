@@ -28,7 +28,7 @@ Select the item you want Jamtaba to save for future use when restarted.
 
 When a user is too loud the channel will be automatically lowered by 12db using the gain boost button. Jamtaba is using a -3 db threshold level in the RMS meter for detection (see [[Metering, Wave Drawing and View Modes|Metering,-Wave-Drawing-and-View-Modes]] for details on RMS meter).
 
- If the level is still high and reaches 0 db RMS then the automute function will trigger the mute button. This works as a last resort for protection for spammers mainly.
+ If the level is still high and reaches 0 db RMS then the automute function will trigger the mute button. This works as a last resort protection for spammers.
 
 * _**Receiving Voice chat streams:**_
 
