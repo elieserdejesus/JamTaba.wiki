@@ -2,6 +2,7 @@
 
  + Windows :  Windows 7+ (@) **Asio compatible sound card**
  + Mac Osx : Mac OSX 10.7+ (64 bits and Cocoa)
+ + Linux (64 bits)
  + All systems : Internet Connection
 
  (@)If your soundcard is not powered by an Asio Driver , don't worry ! Use [Asio4All](http://www.asio4all.com/) .
