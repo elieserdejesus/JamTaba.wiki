@@ -102,7 +102,7 @@ Currently Jamtaba VST/AU has been fully tested to work in latest versions of Ste
 
 Using value 0 will disable the warning.
 
-**json files are located under **_[user]/AppData/Roaming/JamTaba 2_ (windows)** or **_/Users/[user]/Library/Application Support/JamTaba 2/AUPlugin_ (mac)**.
+NOTE: json files are located under **_[user]/AppData/Roaming/JamTaba 2_ (windows)** or **_/Users/[user]/Library/Application Support/JamTaba 2/AUPlugin_ (mac)**.
 
 ***
 * [[PREVIOUS: Jamtaba VST and AU Plugin|Jamtaba-VST-and-AU-Plugin-(Windows-and-Mac-only)]].
