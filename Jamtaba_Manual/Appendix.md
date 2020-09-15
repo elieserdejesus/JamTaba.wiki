@@ -78,6 +78,18 @@ If you need a custom size for the plugin window, you'll need to edit the corresp
  These files are located under **_[user]/AppData/Roaming/JamTaba 2_ (windows)** or **_/Users/[user]/Library/Application Support/JamTaba 2/AUPlugin_ (mac)**. You can choose any value for **Height** from 600 up and for **Width** from 990 up (you can use almost any any resolution your screen supports). Save the .json file and relaunch your host.
 
 NOTE: Please close the host before changing these values. Every time you close Jamtaba standalone or the host D.A.W., these values are saved with the last ones used.
+
+***
+* _**Customize inactivity monitor warning interval:**_
+
+ The blinking timer is set to 5 intervals as default. This parameter can be changed in json file here:
+
+`intervalsBeforeInactivityWarning = 5`
+
+Using value 0 will disable the warning.
+
+NOTE: json files are located under **_[user]/AppData/Roaming/JamTaba 2_ (windows)** or **_/Users/[user]/Library/Application Support/JamTaba 2/AUPlugin_ (mac)**.
+
 ***
 * _**Reaper's Session Mode:**_
 
@@ -92,17 +104,6 @@ RMS (root mean square) is a type of measurement for a waveform equivalent to it'
 * _**Jamtaba VST (Windows) and AU (MAC) Plugin Supported Hosts:**_
 
 Currently Jamtaba VST/AU has been fully tested to work in latest versions of Steinberg Cubase, Ableton Live, Presonus Studio One, Cakewalk Sonar, Cockos Reaper, Logic, MainStage, FL Studio and Energy XT. Some earlier versions of these hosts are not supported, so please use the latest one available.
-
-***
-* _**Customize inactivity monitor warning interval:**_
-
- The blinking timer is set to 5 intervals as default. This parameter can be changed in json file here:
-
-`intervalsBeforeInactivityWarning = 5`
-
-Using value 0 will disable the warning.
-
-NOTE: json files are located under **_[user]/AppData/Roaming/JamTaba 2_ (windows)** or **_/Users/[user]/Library/Application Support/JamTaba 2/AUPlugin_ (mac)**.
 
 ***
 * [[PREVIOUS: Jamtaba VST and AU Plugin|Jamtaba-VST-and-AU-Plugin-(Windows-and-Mac-only)]].
