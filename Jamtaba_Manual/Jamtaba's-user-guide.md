@@ -20,6 +20,7 @@ Here you will find detailed information about all the powerful features you can 
 * [[Showing Chord Progressions during a Jam|Showing-Chord-Progressions-during-a-Jam]].
 * [[Local automute entering a Room and Reminder if not Transmitting|Local-automute-entering-a-Room-and-Reminder-if-not-Transmitting]].
 * [[Listing private servers from a json file|Listing-private-servers-from-a-json-file]].
+* [[MIDI clock synchronization for external hardware|MIDI-clock-synchronization-for-external-hardware]].
 * [[The Language Menu|The-Language-Menu]].
 * [[Metering, Wave Drawing and View Modes|Metering,-Wave-Drawing-and-View-Modes]].
 * [[Themes|Themes]].
@@ -27,4 +28,4 @@ Here you will find detailed information about all the powerful features you can 
 * [[Jamtaba VST and AU Plugin|Jamtaba-VST-and-AU-Plugin-(Windows-and-Mac-only)]].
 * [[Appendix|Appendix]].
 
-This manual explains all features up to version 2.1.13 .
+This manual explains all features up to version 2.1.15 .
