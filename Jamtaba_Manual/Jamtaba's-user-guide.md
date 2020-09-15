@@ -19,6 +19,7 @@ Here you will find detailed information about all the powerful features you can 
 * [[Ninjam Looper|Ninjam-Looper]].
 * [[Showing Chord Progressions during a Jam|Showing-Chord-Progressions-during-a-Jam]].
 * [[Local automute entering a Room and Reminder if not Transmitting|Local-automute-entering-a-Room-and-Reminder-if-not-Transmitting]].
+* [[Listing private servers from a json file|Listing-private-servers-from-a-json-file]].
 * [[The Language Menu|The-Language-Menu]].
 * [[Metering, Wave Drawing and View Modes|Metering,-Wave-Drawing-and-View-Modes]].
 * [[Themes|Themes]].
