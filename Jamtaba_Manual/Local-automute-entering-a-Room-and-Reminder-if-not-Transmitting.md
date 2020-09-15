@@ -16,7 +16,7 @@ If you turn off transmit for a long period of time while connected to a server, 
 
 Just click the XMIT button to transmit again and the bliking will stop.
 
-NOTE: To disable the warning see [[Appendix|appendix]]
+NOTE: To disable the warning or change the default interval see [[Appendix|appendix]]
 
 ***
 * [[PREVIOUS: Showing Chord Progressions during a Jam|Showing-Chord-Progressions-during-a-Jam]].
