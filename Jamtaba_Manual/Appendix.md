@@ -39,6 +39,7 @@ NOTES:
 
 1. Please close Jamtaba before changing this option for correct saving of the new option.
 2. Standalone and VST/AU versions have different .json files so each setting is independent from each other.
+3. Remote video fps decoding is degraded noticeably when refresh rate is set below 10.
 
 ***
 * _**Editing Presets Names:**_
