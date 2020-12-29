@@ -24,7 +24,7 @@ NOTES:
 
 1. The VST/AU plugin has a separate folder where there is another **Jamtaba.json** and **Jamtaba64.json** file that has independent settings, so be careful which one you're editing (standalone or VST/AU Plugin).
 
-2. Video quality is fixed at 96 Kbps.
+2. Video quality is fixed at 96 Kbps since version 2.1.16 .
 
 ***
 * _**CPU Optimization:**_
